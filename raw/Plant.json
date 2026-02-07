@@ -1,0 +1,3039 @@
+[
+  {
+    "id": "plants_tree",
+    "name": "Tree",
+    "aliases": [
+      "shade maker",
+      "climbing tree",
+      "big plant",
+      "sapling"
+    ],
+    "domain": "plants",
+    "category": [
+      "plant",
+      "tall plant",
+      "nature"
+    ],
+    "visual_features": {
+      "colors": [
+        "brown",
+        "green",
+        "gray",
+        "yellow",
+        "red",
+        "orange"
+      ],
+      "shapes": [
+        "tall",
+        "round",
+        "pointy",
+        "long and thin",
+        "bumpy"
+      ],
+      "size": "Taller than a person, some are taller than a house",
+      "textures": [
+        "rough",
+        "bumpy",
+        "hard",
+        "smooth",
+        "spiky"
+      ],
+      "distinctive_parts": [
+        "trunk",
+        "branches",
+        "leaves",
+        "roots",
+        "bark"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Let's learn about trees.",
+        "Do you see the big tree?",
+        "Look at all the trees.",
+        "Trees are all around us.",
+        "Tell me about a tree."
+      ],
+      "facts": [
+        {
+          "id": "trees_tier1_f1",
+          "text": "Trees have green leaves.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "trees_tier1_f2",
+          "text": "A tree has a big trunk.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "trees_tier1_f3",
+          "text": "Birds sit on tree branches.",
+          "category": "relationship",
+          "wonder_score": 4
+        },
+        {
+          "id": "trees_tier1_f4",
+          "text": "Some trees are very tall.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "trees_tier1_f5",
+          "text": "Trees have roots in the ground.",
+          "category": "body",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "trees_tier1_q1",
+          "text": "What color are the leaves on a tree?",
+          "type": "direct_recall",
+          "expected_answer": "Green",
+          "hint": "It is the same color as grass."
+        },
+        {
+          "id": "trees_tier1_q2",
+          "text": "What is the big part of a tree?",
+          "type": "direct_recall",
+          "expected_answer": "A trunk",
+          "hint": "It is the thick part you can hug."
+        },
+        {
+          "id": "trees_tier1_q3",
+          "text": "What sits on the tree branches?",
+          "type": "direct_recall",
+          "expected_answer": "Birds",
+          "hint": "These little friends can fly."
+        },
+        {
+          "id": "trees_tier1_q4",
+          "text": "Are some trees very tall?",
+          "type": "yes_no",
+          "expected_answer": "Yes",
+          "hint": "Look up, up, up at a big tree."
+        },
+        {
+          "id": "trees_tier1_q5",
+          "text": "Where are the roots of a tree?",
+          "type": "direct_recall",
+          "expected_answer": "In the ground",
+          "hint": "They are deep down under the dirt."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn about big, tall trees!",
+        "Have you seen a tree in a park?",
+        "Trees are homes for many cute animals.",
+        "Some trees give us yummy, sweet fruit.",
+        "What do you know about green trees?"
+      ],
+      "facts": [
+        {
+          "id": "trees_tier2_f1",
+          "text": "Trees give homes to birds and squirrels.",
+          "category": "relationship",
+          "wonder_score": 4
+        },
+        {
+          "id": "trees_tier2_f2",
+          "text": "Some trees have big leaves, and some have small needles.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "trees_tier2_f3",
+          "text": "Big trees can give us cool shade on a hot day.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "trees_tier2_f4",
+          "text": "A tree has a big, strong trunk to help it stand tall.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "trees_tier2_f5",
+          "text": "Many yummy fruits, like apples, grow on trees.",
+          "category": "function",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "trees_tier2_q1",
+          "text": "What little animals can make their homes in trees?",
+          "type": "open_ended",
+          "expected_answer": "Birds and squirrels",
+          "hint": "Think of an animal that flies and one that climbs."
+        },
+        {
+          "id": "trees_tier2_q2",
+          "text": "Besides leaves, what small, pointy things grow on some trees?",
+          "type": "open_ended",
+          "expected_answer": "Needles",
+          "hint": "You might see these on a Christmas tree."
+        },
+        {
+          "id": "trees_tier2_q3",
+          "text": "What do big trees give us on a very sunny day?",
+          "type": "open_ended",
+          "expected_answer": "Cool shade",
+          "hint": "It helps you stay cool when the sun is bright."
+        },
+        {
+          "id": "trees_tier2_q4",
+          "text": "What is the big, strong part that helps a tree stand up?",
+          "type": "open_ended",
+          "expected_answer": "The trunk",
+          "hint": "It is the wide part at the bottom of the tree."
+        },
+        {
+          "id": "trees_tier2_q5",
+          "text": "What is a yummy, red fruit that grows on a tree?",
+          "type": "open_ended",
+          "expected_answer": "Apples",
+          "hint": "This fruit can be red or green and is very crunchy."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Did you know trees are some of the biggest living things on our planet?",
+        "Imagine a world with no trees! They give us many important things.",
+        "Let's learn about the amazing, tall giants of the plant world called trees.",
+        "Trees are like big, woody plants that can live for a very long time.",
+        "Have you ever hugged a tree? They are very important friends to our Earth."
+      ],
+      "facts": [
+        {
+          "id": "trees_tier3_f1",
+          "text": "Trees make their own food using sunlight, water, and air from around them.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "trees_tier3_f2",
+          "text": "You can tell a tree's age by counting the dark rings inside its trunk.",
+          "category": "body",
+          "wonder_score": 5
+        },
+        {
+          "id": "trees_tier3_f3",
+          "text": "Many animals, like squirrels and birds, build their cozy homes in tree branches.",
+          "category": "relationship",
+          "wonder_score": 3
+        },
+        {
+          "id": "trees_tier3_f4",
+          "text": "Some trees lose all their leaves in the fall to save energy for winter.",
+          "category": "ability",
+          "wonder_score": 4
+        },
+        {
+          "id": "trees_tier3_f5",
+          "text": "Tree roots act like straws to drink water and hold the tree steady.",
+          "category": "function",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "trees_tier3_q1",
+          "text": "What do trees use to make their own special food?",
+          "type": "open_ended",
+          "expected_answer": "Sunlight, water, and air.",
+          "hint": "Think about what a plant needs when it's outside all day long."
+        },
+        {
+          "id": "trees_tier3_q2",
+          "text": "How can you find out how old a tree is after it has been cut?",
+          "type": "open_ended",
+          "expected_answer": "By counting the rings inside its trunk.",
+          "hint": "Look for the circles on the flat, cut part of the tree."
+        },
+        {
+          "id": "trees_tier3_q3",
+          "text": "Why are trees important homes for animals like birds and squirrels?",
+          "type": "open_ended",
+          "expected_answer": "They build their homes in the tree branches.",
+          "hint": "Where do you often see a bird's nest or a squirrel's drey?"
+        },
+        {
+          "id": "trees_tier3_q4",
+          "text": "Why do some trees drop all of their leaves during the autumn season?",
+          "type": "open_ended",
+          "expected_answer": "To save energy for the cold winter.",
+          "hint": "They are getting ready for a long, cold rest, like a nap."
+        },
+        {
+          "id": "trees_tier3_q5",
+          "text": "What part of a tree helps it drink water and stay standing up tall?",
+          "type": "open_ended",
+          "expected_answer": "The roots.",
+          "hint": "This important part is usually hidden deep under the ground."
+        }
+      ]
+    }
+  },
+  {
+    "id": "plants_flower",
+    "name": "Flower",
+    "aliases": [
+      "blossom",
+      "bloom",
+      "bud"
+    ],
+    "domain": "plants",
+    "category": [
+      "plant",
+      "part of a plant"
+    ],
+    "visual_features": {
+      "colors": [
+        "red",
+        "yellow",
+        "pink",
+        "purple",
+        "white",
+        "orange",
+        "blue"
+      ],
+      "shapes": [
+        "round",
+        "star-shaped",
+        "bell-shaped",
+        "cup-shaped"
+      ],
+      "size": "From as small as a button to as big as a dinner plate",
+      "textures": [
+        "soft",
+        "smooth",
+        "waxy",
+        "velvety"
+      ],
+      "distinctive_parts": [
+        "petals",
+        "stem",
+        "leaves",
+        "fuzzy center"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Let's learn about flowers.",
+        "Wow, look at the flowers!",
+        "Do you see the pretty flowers?",
+        "Flowers are so nice to see.",
+        "Here are some fun flower facts."
+      ],
+      "facts": [
+        {
+          "id": "flowers_tier1_f1",
+          "text": "Flowers have many bright colors.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "flowers_tier1_f2",
+          "text": "A flower has soft petals.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "flowers_tier1_f3",
+          "text": "Flowers grow in a green garden.",
+          "category": "fact",
+          "wonder_score": 2
+        },
+        {
+          "id": "flowers_tier1_f4",
+          "text": "Some flowers smell very sweet.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "flowers_tier1_f5",
+          "text": "A flower has a long stem.",
+          "category": "body",
+          "wonder_score": 1
+        }
+      ],
+      "questions": [
+        {
+          "id": "flowers_tier1_q1",
+          "text": "What do flowers have a lot of?",
+          "type": "open-ended",
+          "expected_answer": "Many bright colors",
+          "hint": "Like red, blue, and yellow."
+        },
+        {
+          "id": "flowers_tier1_q2",
+          "text": "What soft parts does a flower have?",
+          "type": "open-ended",
+          "expected_answer": "Petals",
+          "hint": "They are the pretty, soft parts."
+        },
+        {
+          "id": "flowers_tier1_q3",
+          "text": "Where do flowers like to grow?",
+          "type": "open-ended",
+          "expected_answer": "In a green garden",
+          "hint": "It is a place with grass and plants."
+        },
+        {
+          "id": "flowers_tier1_q4",
+          "text": "How do some flowers smell?",
+          "type": "open-ended",
+          "expected_answer": "Very sweet",
+          "hint": "It is a yummy smell, like candy."
+        },
+        {
+          "id": "flowers_tier1_q5",
+          "text": "What long part does a flower have?",
+          "type": "open-ended",
+          "expected_answer": "A long stem",
+          "hint": "It holds the flower up to the sun."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn all about pretty flowers today!",
+        "Flowers are colorful plants that grow outside.",
+        "Do you like to look at pretty flowers?",
+        "Flowers can be found in gardens and in parks.",
+        "Some flowers smell very sweet and very nice."
+      ],
+      "facts": [
+        {
+          "id": "flowers_tier2_f1",
+          "text": "Flowers come in many bright colors like red and yellow.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "flowers_tier2_f2",
+          "text": "Flowers help plants make seeds to grow new plants.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "flowers_tier2_f3",
+          "text": "Bees and butterflies like to drink sweet flower nectar.",
+          "category": "relationship",
+          "wonder_score": 5
+        },
+        {
+          "id": "flowers_tier2_f4",
+          "text": "Some flowers are big and some flowers are very small.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "flowers_tier2_f5",
+          "text": "People give flowers as a gift to show they care.",
+          "category": "function",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "flowers_tier2_q1",
+          "text": "What are some bright colors that flowers can be?",
+          "type": "open_ended",
+          "expected_answer": "Red and yellow",
+          "hint": "Think of a fire truck and a school bus."
+        },
+        {
+          "id": "flowers_tier2_q2",
+          "text": "What do flowers help plants make to grow new plants?",
+          "type": "open_ended",
+          "expected_answer": "Seeds",
+          "hint": "They are little things that you plant in the ground."
+        },
+        {
+          "id": "flowers_tier2_q3",
+          "text": "What little animals like to drink nectar from the flowers?",
+          "type": "open_ended",
+          "expected_answer": "Bees and butterflies",
+          "hint": "One is yellow and black, the other has colorful wings."
+        },
+        {
+          "id": "flowers_tier2_q4",
+          "text": "Can flowers be different sizes, like big and small?",
+          "type": "yes_no",
+          "expected_answer": "Yes",
+          "hint": "Think about a big sunflower and a small daisy."
+        },
+        {
+          "id": "flowers_tier2_q5",
+          "text": "Why do people give flowers as a gift to someone?",
+          "type": "open_ended",
+          "expected_answer": "To show they care",
+          "hint": "It is a nice way to show you are a good friend."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Did you know that flowers are not just pretty to look at?",
+        "Let's learn about the amazing world of colorful flowers all around us.",
+        "Flowers have secret jobs that help plants, bees, and even us.",
+        "Have you ever wondered why flowers have so many different shapes and smells?",
+        "Come discover some surprising and fun facts about beautiful flowers."
+      ],
+      "facts": [
+        {
+          "id": "flowers_tier3_f1",
+          "text": "Flowers help plants make seeds so new plants can grow.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "flowers_tier3_f2",
+          "text": "Bright colors and sweet smells attract bees and butterflies to the flower.",
+          "category": "relationship",
+          "wonder_score": 4
+        },
+        {
+          "id": "flowers_tier3_f3",
+          "text": "Some flowers, like dandelions, can be eaten in salads or teas.",
+          "category": "fact",
+          "wonder_score": 5
+        },
+        {
+          "id": "flowers_tier3_f4",
+          "text": "A sunflower's head is made of hundreds of tiny little flowers.",
+          "category": "body",
+          "wonder_score": 5
+        },
+        {
+          "id": "flowers_tier3_f5",
+          "text": "Some flowers, like tulips, close their petals up at night to rest.",
+          "category": "behavior",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "flowers_tier3_q1",
+          "text": "What important job do flowers do to help make new plants?",
+          "type": "",
+          "expected_answer": "They help plants make seeds.",
+          "hint": "It is how a plant makes babies so more can grow."
+        },
+        {
+          "id": "flowers_tier3_q2",
+          "text": "Why do flowers have bright colors and nice smells?",
+          "type": "",
+          "expected_answer": "To attract bees and butterflies.",
+          "hint": "They want to invite some flying friends over for a sweet treat."
+        },
+        {
+          "id": "flowers_tier3_q3",
+          "text": "Can you name a flower that people can sometimes eat?",
+          "type": "",
+          "expected_answer": "Dandelions.",
+          "hint": "It is a yellow flower that often grows in the grass."
+        },
+        {
+          "id": "flowers_tier3_q4",
+          "text": "What is a sunflower's big head really made of?",
+          "type": "",
+          "expected_answer": "Hundreds of tiny little flowers.",
+          "hint": "It is not just one big flower, but many small ones together."
+        },
+        {
+          "id": "flowers_tier3_q5",
+          "text": "What do some flowers like tulips do when it gets dark outside?",
+          "type": "",
+          "expected_answer": "They close their petals to rest.",
+          "hint": "It is like they are going to sleep for the night."
+        }
+      ]
+    }
+  },
+  {
+    "id": "plants_grass",
+    "name": "Grass",
+    "aliases": [
+      "lawn",
+      "yard",
+      "turf",
+      "blades"
+    ],
+    "domain": "plants",
+    "category": [
+      "plant",
+      "ground cover",
+      "outdoor plant"
+    ],
+    "visual_features": {
+      "colors": [
+        "green",
+        "yellow",
+        "brown"
+      ],
+      "shapes": [
+        "thin blade",
+        "long line",
+        "pointy top"
+      ],
+      "size": "Short like a new haircut or tall like your knees",
+      "textures": [
+        "soft",
+        "smooth",
+        "pokey",
+        "wet"
+      ],
+      "distinctive_parts": [
+        "blades",
+        "roots",
+        "seeds on top"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look at the green grass.",
+        "Grass grows on the ground.",
+        "Let's learn all about grass.",
+        "I can see the tall grass.",
+        "We can play on the grass."
+      ],
+      "facts": [
+        {
+          "id": "grass_tier1_f1",
+          "text": "Grass is the color green.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "grass_tier1_f2",
+          "text": "Grass has long, thin leaves.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "grass_tier1_f3",
+          "text": "Grass grows in the dirt.",
+          "category": "relationship",
+          "wonder_score": 2
+        },
+        {
+          "id": "grass_tier1_f4",
+          "text": "A cow eats green grass.",
+          "category": "relationship",
+          "wonder_score": 4
+        },
+        {
+          "id": "grass_tier1_f5",
+          "text": "Many bugs live in grass.",
+          "category": "relationship",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "grass_tier1_q1",
+          "text": "What color is the grass?",
+          "type": "direct_recall",
+          "expected_answer": "Green",
+          "hint": "It's the same color as a frog."
+        },
+        {
+          "id": "grass_tier1_q2",
+          "text": "What does grass have?",
+          "type": "direct_recall",
+          "expected_answer": "Long, thin leaves",
+          "hint": "They are like green strings."
+        },
+        {
+          "id": "grass_tier1_q3",
+          "text": "Where does grass grow?",
+          "type": "direct_recall",
+          "expected_answer": "In the dirt",
+          "hint": "It grows in the brown stuff."
+        },
+        {
+          "id": "grass_tier1_q4",
+          "text": "What animal eats the grass?",
+          "type": "direct_recall",
+          "expected_answer": "A cow",
+          "hint": "This farm friend says moo."
+        },
+        {
+          "id": "grass_tier1_q5",
+          "text": "What lives in the grass?",
+          "type": "direct_recall",
+          "expected_answer": "Many bugs",
+          "hint": "Look for ants and small friends."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn all about the green grass.",
+        "Have you ever played on the soft grass?",
+        "Grass is a plant that grows outside.",
+        "Many animals love to eat lots of grass.",
+        "We can see grass in parks and in yards."
+      ],
+      "facts": [
+        {
+          "id": "grass_tier2_f1",
+          "text": "Grass is a plant that is usually green.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "grass_tier2_f2",
+          "text": "Many animals like cows and sheep eat grass.",
+          "category": "relationship",
+          "wonder_score": 3
+        },
+        {
+          "id": "grass_tier2_f3",
+          "text": "We can play fun games on the soft grass.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "grass_tier2_f4",
+          "text": "Grass has long, thin leaves called blades.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "grass_tier2_f5",
+          "text": "The roots of grass help to hold dirt down.",
+          "category": "function",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "grass_tier2_q1",
+          "text": "What color is most grass that we see outside?",
+          "type": "text",
+          "expected_answer": "Green",
+          "hint": "It is the same color as a leaf on a tree."
+        },
+        {
+          "id": "grass_tier2_q2",
+          "text": "What do animals like cows and sheep eat?",
+          "type": "text",
+          "expected_answer": "Grass",
+          "hint": "It is a green plant that grows in fields."
+        },
+        {
+          "id": "grass_tier2_q3",
+          "text": "What can we do on the soft grass outside?",
+          "type": "text",
+          "expected_answer": "Play games",
+          "hint": "You can run and jump while you do it."
+        },
+        {
+          "id": "grass_tier2_q4",
+          "text": "What are the long, thin leaves of grass called?",
+          "type": "text",
+          "expected_answer": "Blades",
+          "hint": "This word also means the sharp part of a skate."
+        },
+        {
+          "id": "grass_tier2_q5",
+          "text": "What part of the grass helps to hold dirt down?",
+          "type": "text",
+          "expected_answer": "The roots",
+          "hint": "This part of the plant grows under the ground."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Did you know the green carpet covering the Earth is a plant called grass?",
+        "Let's explore the super important and interesting world of grass together.",
+        "Grass is much more than just the green stuff growing in your backyard.",
+        "Have you ever laid down in soft grass and looked up at the clouds?",
+        "Grass helps both people and animals in many surprising and amazing ways."
+      ],
+      "facts": [
+        {
+          "id": "grass_tier3_f1",
+          "text": "Grass is green because a part inside it helps it make food from sunlight.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "grass_tier3_f2",
+          "text": "The roots of grass grow underground and hold the soil tightly in place.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "grass_tier3_f3",
+          "text": "Many large farm animals, such as cows and sheep, eat grass all day long.",
+          "category": "relationship",
+          "wonder_score": 2
+        },
+        {
+          "id": "grass_tier3_f4",
+          "text": "Bamboo is a special type of giant grass that can grow as tall as a house.",
+          "category": "fact",
+          "wonder_score": 5
+        },
+        {
+          "id": "grass_tier3_f5",
+          "text": "People plant special kinds of grass to make soft fields for playing sports.",
+          "category": "function",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "grass_tier3_q1",
+          "text": "Why is grass the color green?",
+          "type": "open_ended",
+          "expected_answer": "Because a part inside it helps it make food from sunlight.",
+          "hint": "Think about how plants get their energy from the sun."
+        },
+        {
+          "id": "grass_tier3_q2",
+          "text": "What important job do the roots of grass do for the soil?",
+          "type": "open_ended",
+          "expected_answer": "They hold the soil tightly in place.",
+          "hint": "The roots work like a strong net under the ground."
+        },
+        {
+          "id": "grass_tier3_q3",
+          "text": "What kind of animals are known for eating grass?",
+          "type": "open_ended",
+          "expected_answer": "Many large farm animals, such as cows and sheep.",
+          "hint": "You often see these animals in fields on a farm."
+        },
+        {
+          "id": "grass_tier3_q4",
+          "text": "Can you name a type of grass that grows to be as tall as a house?",
+          "type": "open_ended",
+          "expected_answer": "Bamboo.",
+          "hint": "This is the favorite food of panda bears."
+        },
+        {
+          "id": "grass_tier3_q5",
+          "text": "Why is grass planted on fields used for playing sports?",
+          "type": "open_ended",
+          "expected_answer": "To make soft fields for playing sports.",
+          "hint": "It's much nicer to fall on than hard dirt."
+        }
+      ]
+    }
+  },
+  {
+    "id": "plants_sunflower",
+    "name": "Sunflower",
+    "aliases": [
+      "tall flower",
+      "sun flower",
+      "happy flower",
+      "big yellow flower"
+    ],
+    "domain": "plants",
+    "category": [
+      "plant",
+      "flower",
+      "garden plant"
+    ],
+    "visual_features": {
+      "colors": [
+        "yellow",
+        "brown",
+        "green",
+        "black"
+      ],
+      "shapes": [
+        "big circle",
+        "long stem",
+        "oval petals",
+        "heart-shaped leaves"
+      ],
+      "size": "Can be taller than a person",
+      "textures": [
+        "soft petals",
+        "bumpy center",
+        "fuzzy stem",
+        "rough leaves"
+      ],
+      "distinctive_parts": [
+        "big yellow flower head",
+        "dark, seedy middle",
+        "very tall, thick stem"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look at the big sun-flow-er.",
+        "Let's learn a-bout sun-flow-ers.",
+        "Sun-flow-ers are so tall.",
+        "Do you see the bright sun-flow-er?",
+        "Here is a yel-low sun-flow-er."
+      ],
+      "facts": [
+        {
+          "id": "sunflowers_tier1_f1",
+          "text": "Sunflowers are yellow and brown.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "sunflowers_tier1_f2",
+          "text": "Sunflowers have a long, green stem.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "sunflowers_tier1_f3",
+          "text": "Many small seeds are in the head.",
+          "category": "fact",
+          "wonder_score": 4
+        },
+        {
+          "id": "sunflowers_tier1_f4",
+          "text": "Sunflowers look up at the sun.",
+          "category": "relationship",
+          "wonder_score": 5
+        },
+        {
+          "id": "sunflowers_tier1_f5",
+          "text": "A sunflower has many big petals.",
+          "category": "body",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "sunflowers_tier1_q1",
+          "text": "What colors are on a sunflower?",
+          "type": "free_text",
+          "expected_answer": "Yellow and brown",
+          "hint": "One color is bright like the sun."
+        },
+        {
+          "id": "sunflowers_tier1_q2",
+          "text": "What part is long and green?",
+          "type": "free_text",
+          "expected_answer": "The stem",
+          "hint": "It holds the flower up high."
+        },
+        {
+          "id": "sunflowers_tier1_q3",
+          "text": "What is in the sunflower head?",
+          "type": "free_text",
+          "expected_answer": "Many small seeds",
+          "hint": "You can eat these little things."
+        },
+        {
+          "id": "sunflowers_tier1_q4",
+          "text": "What does the sunflower look at?",
+          "type": "free_text",
+          "expected_answer": "The sun",
+          "hint": "It is big and bright in the sky."
+        },
+        {
+          "id": "sunflowers_tier1_q5",
+          "text": "Are the petals big or small?",
+          "type": "free_text",
+          "expected_answer": "Big",
+          "hint": "They are not tiny like your toe."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn about big, yellow sunflowers!",
+        "Do you know about the sunny flower?",
+        "A sunflower is a plant with many seeds.",
+        "Have you seen a flower that loves the sun?",
+        "Sunflowers are tall and very bright flowers."
+      ],
+      "facts": [
+        {
+          "id": "sunflowers_tier2_f1",
+          "text": "Sunflowers have bright yellow petals like the sun.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "sunflowers_tier2_f2",
+          "text": "Young sunflowers turn their heads to face the sun.",
+          "category": "behavior",
+          "wonder_score": 5
+        },
+        {
+          "id": "sunflowers_tier2_f3",
+          "text": "We can eat the yummy seeds from the sunflower head.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "sunflowers_tier2_f4",
+          "text": "A sunflower can be taller than your mom or dad.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "sunflowers_tier2_f5",
+          "text": "The middle of a sunflower is big and round.",
+          "category": "body",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "sunflowers_tier2_q1",
+          "text": "What color are the petals on a sunflower?",
+          "type": "multiple_choice",
+          "expected_answer": "Bright yellow",
+          "hint": "They look like the color of the sun."
+        },
+        {
+          "id": "sunflowers_tier2_q2",
+          "text": "What do young sunflowers turn their heads to face?",
+          "type": "multiple_choice",
+          "expected_answer": "The sun",
+          "hint": "It is a big, bright star in the sky."
+        },
+        {
+          "id": "sunflowers_tier2_q3",
+          "text": "What part of a sunflower can we eat?",
+          "type": "multiple_choice",
+          "expected_answer": "The seeds",
+          "hint": "They are small and come from the flower's head."
+        },
+        {
+          "id": "sunflowers_tier2_q4",
+          "text": "Can a sunflower grow taller than a grown-up?",
+          "type": "true_or_false",
+          "expected_answer": "Yes",
+          "hint": "Think about if they are short or very tall."
+        },
+        {
+          "id": "sunflowers_tier2_q5",
+          "text": "What shape is the middle of a sunflower?",
+          "type": "multiple_choice",
+          "expected_answer": "Big and round",
+          "hint": "It is not a square or a triangle."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Have you ever seen a flower that looks just like the sun?",
+        "Let's learn about the big, bright, and beautiful sunflower plant.",
+        "Sunflowers are famous flowers that can grow much taller than you!",
+        "These amazing flowers have a special connection with the sun.",
+        "Imagine a field of giant yellow flowers all looking one way."
+      ],
+      "facts": [
+        {
+          "id": "sunflowers_tier3_f1",
+          "text": "Young sunflowers turn their heads to follow the sun across the sky.",
+          "category": "behavior",
+          "wonder_score": 5
+        },
+        {
+          "id": "sunflowers_tier3_f2",
+          "text": "A sunflower's big head is made of thousands of tiny little flowers.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "sunflowers_tier3_f3",
+          "text": "We can eat the tasty seeds that grow inside the sunflower's head.",
+          "category": "relationship",
+          "wonder_score": 3
+        },
+        {
+          "id": "sunflowers_tier3_f4",
+          "text": "Some sunflowers can grow as tall as a house in one summer.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "sunflowers_tier3_f5",
+          "text": "Sunflowers originally came from North America a very long time ago.",
+          "category": "fact",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "sunflowers_tier3_q1",
+          "text": "What do young sunflowers do as the sun moves across the sky?",
+          "type": "open_question",
+          "expected_answer": "They turn their heads to follow the sun.",
+          "hint": "Think about how they got their name, 'sun'-flower."
+        },
+        {
+          "id": "sunflowers_tier3_q2",
+          "text": "What is a sunflower's big, round head actually made of?",
+          "type": "open_question",
+          "expected_answer": "Thousands of tiny little flowers.",
+          "hint": "It is not just one big flower part, but many small ones."
+        },
+        {
+          "id": "sunflowers_tier3_q3",
+          "text": "What part of the sunflower can we eat as a tasty snack?",
+          "type": "open_question",
+          "expected_answer": "The seeds.",
+          "hint": "These are small and are sometimes sold in bags at the store."
+        },
+        {
+          "id": "sunflowers_tier3_q4",
+          "text": "How tall can some special sunflowers grow in just one summer?",
+          "type": "open_question",
+          "expected_answer": "As tall as a house.",
+          "hint": "It is much, much taller than a person!"
+        },
+        {
+          "id": "sunflowers_tier3_q5",
+          "text": "Where did sunflowers first grow a very long time ago?",
+          "type": "open_question",
+          "expected_answer": "North America.",
+          "hint": "It's the continent where the United States and Canada are."
+        }
+      ]
+    }
+  },
+  {
+    "id": "plants_rose",
+    "name": "Rose",
+    "aliases": [
+      "blossom",
+      "rose bush",
+      "pretty flower",
+      "flower"
+    ],
+    "domain": "plants",
+    "category": [
+      "plant",
+      "flower",
+      "garden plant"
+    ],
+    "visual_features": {
+      "colors": [
+        "red",
+        "pink",
+        "white",
+        "yellow",
+        "orange"
+      ],
+      "shapes": [
+        "round flower",
+        "swirly petals",
+        "long stem",
+        "oval leaves"
+      ],
+      "size": "As small as your hand or as tall as a small person",
+      "textures": [
+        "soft",
+        "smooth",
+        "sharp",
+        "pointy"
+      ],
+      "distinctive_parts": [
+        "many soft petals",
+        "pointy thorns on the stem",
+        "green leaves"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Let's learn about a rose.",
+        "Do you know about roses?",
+        "A rose is a pretty flower.",
+        "Look at the nice red rose.",
+        "See the soft, pink rose."
+      ],
+      "facts": [
+        {
+          "id": "roses_tier1_f1",
+          "text": "A rose can be red or pink.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "roses_tier1_f2",
+          "text": "Roses have lots of soft petals.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "roses_tier1_f3",
+          "text": "A rose has a long green stem.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "roses_tier1_f4",
+          "text": "The stem can have sharp points.",
+          "category": "body",
+          "wonder_score": 5
+        },
+        {
+          "id": "roses_tier1_f5",
+          "text": "Roses have a very sweet smell.",
+          "category": "appearance",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "roses_tier1_q1",
+          "text": "What color can a rose be?",
+          "type": "free_text",
+          "expected_answer": "red or pink",
+          "hint": "Think of a fire truck's color."
+        },
+        {
+          "id": "roses_tier1_q2",
+          "text": "What soft parts do roses have?",
+          "type": "free_text",
+          "expected_answer": "petals",
+          "hint": "They are the pretty, colored parts on top."
+        },
+        {
+          "id": "roses_tier1_q3",
+          "text": "What is the long green part?",
+          "type": "free_text",
+          "expected_answer": "the stem",
+          "hint": "It holds the flower up high."
+        },
+        {
+          "id": "roses_tier1_q4",
+          "text": "What is on the rose's stem?",
+          "type": "free_text",
+          "expected_answer": "sharp points",
+          "hint": "Be careful! You should not touch."
+        },
+        {
+          "id": "roses_tier1_q5",
+          "text": "What do roses smell like?",
+          "type": "free_text",
+          "expected_answer": "sweet",
+          "hint": "It is a nice smell, like candy."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn all about pretty roses.",
+        "Roses are a beautiful type of flower.",
+        "Do you want to know about roses?",
+        "Here are some fun facts about roses.",
+        "Roses smell very, very good."
+      ],
+      "facts": [
+        {
+          "id": "roses_tier2_f1",
+          "text": "Roses can be red, pink, yellow, or white.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "roses_tier2_f2",
+          "text": "Roses have a sweet smell that many people love.",
+          "category": "fact",
+          "wonder_score": 4
+        },
+        {
+          "id": "roses_tier2_f3",
+          "text": "A rose stem has sharp little points called thorns.",
+          "category": "body",
+          "wonder_score": 5
+        },
+        {
+          "id": "roses_tier2_f4",
+          "text": "A rose is a flower that grows on a green bush.",
+          "category": "relationship",
+          "wonder_score": 2
+        },
+        {
+          "id": "roses_tier2_f5",
+          "text": "People give roses to friends to say 'I like you'.",
+          "category": "function",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "roses_tier2_q1",
+          "text": "What are some colors that a pretty rose can be?",
+          "type": "open_ended",
+          "expected_answer": "Red, pink, yellow, or white.",
+          "hint": "Think about the colors you might see in a garden."
+        },
+        {
+          "id": "roses_tier2_q2",
+          "text": "What does a rose smell like to many people?",
+          "type": "open_ended",
+          "expected_answer": "A sweet smell.",
+          "hint": "It is not a stinky or a sour smell."
+        },
+        {
+          "id": "roses_tier2_q3",
+          "text": "What are the sharp little points on a rose stem?",
+          "type": "open_ended",
+          "expected_answer": "Thorns.",
+          "hint": "Be careful! You do not want to touch them."
+        },
+        {
+          "id": "roses_tier2_q4",
+          "text": "Where does a rose flower like to grow?",
+          "type": "open_ended",
+          "expected_answer": "On a green bush.",
+          "hint": "It is a big plant with lots of green leaves."
+        },
+        {
+          "id": "roses_tier2_q5",
+          "text": "Why do people give roses to their friends?",
+          "type": "open_ended",
+          "expected_answer": "To say 'I like you'.",
+          "hint": "It is a nice way to show you care for someone."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Did you know that roses are more than just pretty flowers?",
+        "Let's explore the beautiful and interesting world of roses.",
+        "Roses are some of the most famous flowers in the whole world.",
+        "What secrets do you think a sweet-smelling rose is hiding?",
+        "You can find roses in gardens, parks, and even in stories."
+      ],
+      "facts": [
+        {
+          "id": "roses_tier3_f1",
+          "text": "Roses have sharp thorns on their stems to keep animals from eating them.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "roses_tier3_f2",
+          "text": "After a rose flower fades, it can grow a small, round fruit called a rose hip.",
+          "category": "body",
+          "wonder_score": 5
+        },
+        {
+          "id": "roses_tier3_f3",
+          "text": "The lovely smell of a rose comes from tiny, special oils made in its petals.",
+          "category": "fact",
+          "wonder_score": 3
+        },
+        {
+          "id": "roses_tier3_f4",
+          "text": "Roses are very old plants that have been growing for millions of years.",
+          "category": "fact",
+          "wonder_score": 4
+        },
+        {
+          "id": "roses_tier3_f5",
+          "text": "Most roses have five petals, but gardeners have grown roses with many more.",
+          "category": "appearance",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "roses_tier3_q1",
+          "text": "Why do roses have sharp thorns growing on their stems?",
+          "type": "open_question",
+          "expected_answer": "The thorns are there to protect the rose and stop animals from eating it.",
+          "hint": "It's like a tiny fence to keep the flower safe from hungry creatures."
+        },
+        {
+          "id": "roses_tier3_q2",
+          "text": "What is the small, round fruit that grows after a rose flower fades?",
+          "type": "open_question",
+          "expected_answer": "A rose hip.",
+          "hint": "The name of the fruit sounds a little like a part of your body."
+        },
+        {
+          "id": "roses_tier3_q3",
+          "text": "Where does the wonderful smell of a rose come from?",
+          "type": "open_question",
+          "expected_answer": "The smell comes from special oils made in the petals.",
+          "hint": "It's a special liquid made in the soft, colorful parts of the flower."
+        },
+        {
+          "id": "roses_tier3_q4",
+          "text": "Have roses been on Earth for a short time or a very long time?",
+          "type": "open_question",
+          "expected_answer": "Roses have been on Earth for a very long time, millions of years.",
+          "hint": "These flowers existed even when dinosaurs were alive."
+        },
+        {
+          "id": "roses_tier3_q5",
+          "text": "How many petals do most roses in the wild have?",
+          "type": "open_question",
+          "expected_answer": "Most roses have five petals.",
+          "hint": "You can count them on one hand."
+        }
+      ]
+    }
+  },
+  {
+    "id": "plants_bamboo",
+    "name": "Bamboo",
+    "aliases": [
+      "bamboo plant",
+      "bamboo stalk",
+      "giant grass",
+      "bamboo stick"
+    ],
+    "domain": "plants",
+    "category": [
+      "plant",
+      "tall grass",
+      "jungle plant"
+    ],
+    "visual_features": {
+      "colors": [
+        "green",
+        "yellow",
+        "brown"
+      ],
+      "shapes": [
+        "long pole",
+        "round tube",
+        "pointy leaves"
+      ],
+      "size": "Very tall and thin, taller than a grown-up",
+      "textures": [
+        "smooth",
+        "hard",
+        "bumpy"
+      ],
+      "distinctive_parts": [
+        "rings around the stalk",
+        "hollow inside",
+        "skinny green leaves"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look, a tall bamboo plant.",
+        "This plant is called bamboo.",
+        "Let's learn all about bamboo.",
+        "What do you see right here?",
+        "Wow, look at the tall stalks."
+      ],
+      "facts": [
+        {
+          "id": "bamboo_tier1_f1",
+          "text": "Bamboo is green and very tall.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "bamboo_tier1_f2",
+          "text": "Bamboo has long, thin stalks.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "bamboo_tier1_f3",
+          "text": "It has small leaves on top.",
+          "category": "body",
+          "wonder_score": 1
+        },
+        {
+          "id": "bamboo_tier1_f4",
+          "text": "A big panda eats the bamboo.",
+          "category": "relationship",
+          "wonder_score": 5
+        },
+        {
+          "id": "bamboo_tier1_f5",
+          "text": "Bamboo grows up, up, up high.",
+          "category": "behavior",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "bamboo_tier1_q1",
+          "text": "What color is the tall bamboo?",
+          "type": "direct_question",
+          "expected_answer": "Green",
+          "hint": "It is the same color as grass."
+        },
+        {
+          "id": "bamboo_tier1_q2",
+          "text": "Does bamboo have short, fat stalks?",
+          "type": "yes_no",
+          "expected_answer": "No",
+          "hint": "Look at the stalks. Are they short?"
+        },
+        {
+          "id": "bamboo_tier1_q3",
+          "text": "Does bamboo have big or small leaves?",
+          "type": "direct_question",
+          "expected_answer": "Small leaves",
+          "hint": "Look at the little leaves way up high."
+        },
+        {
+          "id": "bamboo_tier1_q4",
+          "text": "What animal likes to eat bamboo?",
+          "type": "direct_question",
+          "expected_answer": "Panda",
+          "hint": "It is a big black and white bear."
+        },
+        {
+          "id": "bamboo_tier1_q5",
+          "text": "Which way does the bamboo grow?",
+          "type": "direct_question",
+          "expected_answer": "Up",
+          "hint": "It grows toward the sun in the sky."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn about a tall plant called bamboo.",
+        "Have you ever seen a green plant called bamboo?",
+        "Bamboo is a very special kind of grass.",
+        "Some cute bears love to eat lots of bamboo.",
+        "Let's find out about the strong plant, bamboo."
+      ],
+      "facts": [
+        {
+          "id": "bamboo_tier2_f1",
+          "text": "Bamboo is a type of very tall, strong grass.",
+          "category": "fact",
+          "wonder_score": 3
+        },
+        {
+          "id": "bamboo_tier2_f2",
+          "text": "Bamboo can grow much taller than a big person.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "bamboo_tier2_f3",
+          "text": "People use bamboo to build homes and make chairs.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "bamboo_tier2_f4",
+          "text": "Panda bears love to eat the leaves of bamboo.",
+          "category": "relationship",
+          "wonder_score": 5
+        },
+        {
+          "id": "bamboo_tier2_f5",
+          "text": "Bamboo stalks are hollow and empty on the inside.",
+          "category": "appearance",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "bamboo_tier2_q1",
+          "text": "What kind of plant is bamboo?",
+          "type": "",
+          "expected_answer": "A type of tall grass",
+          "hint": "It is not a tree, but it is very tall."
+        },
+        {
+          "id": "bamboo_tier2_q2",
+          "text": "How tall can bamboo grow?",
+          "type": "",
+          "expected_answer": "Taller than a big person",
+          "hint": "Think about how tall a grown-up is."
+        },
+        {
+          "id": "bamboo_tier2_q3",
+          "text": "What do people use strong bamboo for?",
+          "type": "",
+          "expected_answer": "To build homes and make chairs",
+          "hint": "You can live in one and sit on the other."
+        },
+        {
+          "id": "bamboo_tier2_q4",
+          "text": "What animal loves to eat bamboo leaves?",
+          "type": "",
+          "expected_answer": "Panda bears",
+          "hint": "This animal is black and white and very fluffy."
+        },
+        {
+          "id": "bamboo_tier2_q5",
+          "text": "What is special about the inside of a bamboo stalk?",
+          "type": "",
+          "expected_answer": "It is hollow and empty",
+          "hint": "It is not solid like a log from a tree."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Have you ever seen a tall, green plant that looks like a giant straw?",
+        "Let's learn about a super strong plant that giant pandas love to eat.",
+        "Imagine a plant that can grow taller than a person in just one day!",
+        "This amazing plant is actually a type of very, very tall grass.",
+        "People can build houses and make paper using this special plant."
+      ],
+      "facts": [
+        {
+          "id": "bamboo_tier3_f1",
+          "text": "Bamboo is a type of giant grass and is not actually a tree.",
+          "category": "fact",
+          "wonder_score": 4
+        },
+        {
+          "id": "bamboo_tier3_f2",
+          "text": "Some bamboo grows so fast it can get taller than a person overnight.",
+          "category": "ability",
+          "wonder_score": 5
+        },
+        {
+          "id": "bamboo_tier3_f3",
+          "text": "Giant pandas spend almost their entire day eating tasty bamboo shoots and leaves.",
+          "category": "relationship",
+          "wonder_score": 3
+        },
+        {
+          "id": "bamboo_tier3_f4",
+          "text": "The long, green stalks of the bamboo plant are hollow on the inside.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "bamboo_tier3_f5",
+          "text": "People can use the strong, hollow stems to build houses and furniture.",
+          "category": "function",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "bamboo_tier3_q1",
+          "text": "Even though it looks like a tree, what type of plant is bamboo?",
+          "type": "open_ended",
+          "expected_answer": "A giant grass",
+          "hint": "You can find a smaller version of this plant on a backyard lawn."
+        },
+        {
+          "id": "bamboo_tier3_q2",
+          "text": "How tall can some bamboo grow in just one single day?",
+          "type": "open_ended",
+          "expected_answer": "Taller than a person",
+          "hint": "It grows much faster than any person or animal that you know."
+        },
+        {
+          "id": "bamboo_tier3_q3",
+          "text": "What animal loves to eat bamboo for almost all of its meals?",
+          "type": "open_ended",
+          "expected_answer": "The giant panda",
+          "hint": "It's a big, cuddly-looking bear that is black and white."
+        },
+        {
+          "id": "bamboo_tier3_q4",
+          "text": "What is special about the inside of a bamboo stalk?",
+          "type": "open_ended",
+          "expected_answer": "It is hollow",
+          "hint": "It's empty inside, like a tube or a straw you might drink from."
+        },
+        {
+          "id": "bamboo_tier3_q5",
+          "text": "What are two things people can build using strong bamboo stems?",
+          "type": "open_ended",
+          "expected_answer": "Houses and furniture",
+          "hint": "One is a place to live, and the other is something to sit on."
+        }
+      ]
+    }
+  },
+  {
+    "id": "food_mushroom",
+    "name": "Mushroom",
+    "aliases": [
+      "shroom",
+      "toadstool",
+      "fairy house",
+      "little umbrella"
+    ],
+    "domain": "food",
+    "category": [
+      "food",
+      "vegetable",
+      "fungus"
+    ],
+    "visual_features": {
+      "colors": [
+        "white",
+        "brown",
+        "red",
+        "tan",
+        "gray"
+      ],
+      "shapes": [
+        "round top",
+        "long stem",
+        "umbrella shape"
+      ],
+      "size": "As small as a button or as big as a plate",
+      "textures": [
+        "smooth",
+        "spongy",
+        "soft",
+        "slimy"
+      ],
+      "distinctive_parts": [
+        "cap",
+        "stem",
+        "gills",
+        "spots"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look, a mushroom!",
+        "Wow, a small mushroom.",
+        "Let's see the mushrooms.",
+        "A mushroom grows outside.",
+        "Do you see the mushroom?"
+      ],
+      "facts": [
+        {
+          "id": "mushrooms_tier1_f1",
+          "text": "A mushroom has a hat and a stem.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "mushrooms_tier1_f2",
+          "text": "Some mushrooms are red with white dots.",
+          "category": "appearance",
+          "wonder_score": 5
+        },
+        {
+          "id": "mushrooms_tier1_f3",
+          "text": "They grow low on the ground.",
+          "category": "relationship",
+          "wonder_score": 2
+        },
+        {
+          "id": "mushrooms_tier1_f4",
+          "text": "They look like little umbrellas.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "mushrooms_tier1_f5",
+          "text": "Many mushrooms grow in a group.",
+          "category": "behavior",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "mushrooms_tier1_q1",
+          "text": "What parts does a mushroom have?",
+          "type": "open-ended",
+          "expected_answer": "A hat and a stem",
+          "hint": "One part is on top, one is on the bottom."
+        },
+        {
+          "id": "mushrooms_tier1_q2",
+          "text": "What colors are on some mushrooms?",
+          "type": "open-ended",
+          "expected_answer": "Red and white",
+          "hint": "One color is like a stop sign. The other is like snow."
+        },
+        {
+          "id": "mushrooms_tier1_q3",
+          "text": "Where do mushrooms grow?",
+          "type": "open-ended",
+          "expected_answer": "On the ground",
+          "hint": "Look down, down, down to find them."
+        },
+        {
+          "id": "mushrooms_tier1_q4",
+          "text": "What do mushrooms look like?",
+          "type": "open-ended",
+          "expected_answer": "Little umbrellas",
+          "hint": "You use one when it rains."
+        },
+        {
+          "id": "mushrooms_tier1_q5",
+          "text": "How do many mushrooms grow?",
+          "type": "open-ended",
+          "expected_answer": "In a group",
+          "hint": "They like to be with their friends."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn all about the fungi called mushrooms.",
+        "Have you ever seen a mushroom growing in the grass?",
+        "Some mushrooms look like little umbrellas on the ground.",
+        "Mushrooms like to grow on old logs and tree trunks.",
+        "A mushroom is not a plant and it is not an animal."
+      ],
+      "facts": [
+        {
+          "id": "mushrooms_tier2_f1",
+          "text": "Mushrooms have a little cap on top and a tall stem.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "mushrooms_tier2_f2",
+          "text": "Some mushrooms are a yummy food for us to eat.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "mushrooms_tier2_f3",
+          "text": "Mushrooms grow in damp, shady places on the ground.",
+          "category": "behavior",
+          "wonder_score": 3
+        },
+        {
+          "id": "mushrooms_tier2_f4",
+          "text": "You should never eat a mushroom that you find outside.",
+          "category": "fact",
+          "wonder_score": 5
+        },
+        {
+          "id": "mushrooms_tier2_f5",
+          "text": "Mushrooms can be many colors, like bright red or white.",
+          "category": "appearance",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "mushrooms_tier2_q1",
+          "text": "What two parts does a mushroom have on its body?",
+          "type": "direct_answer",
+          "expected_answer": "A cap and a stem",
+          "hint": "One part is like a hat, and the other part holds it up."
+        },
+        {
+          "id": "mushrooms_tier2_q2",
+          "text": "What can we do with some special kinds of mushrooms?",
+          "type": "direct_answer",
+          "expected_answer": "Eat them",
+          "hint": "We can put them on pizza or in soup for a meal."
+        },
+        {
+          "id": "mushrooms_tier2_q3",
+          "text": "Where do mushrooms like to grow?",
+          "type": "direct_answer",
+          "expected_answer": "In damp, shady places",
+          "hint": "They don't like bright sun, they like it cool and wet."
+        },
+        {
+          "id": "mushrooms_tier2_q4",
+          "text": "Is it safe to eat a mushroom you find in the park?",
+          "type": "direct_answer",
+          "expected_answer": "No",
+          "hint": "Some wild ones can make your tummy feel very sick."
+        },
+        {
+          "id": "mushrooms_tier2_q5",
+          "text": "What are some colors that a mushroom can be?",
+          "type": "direct_answer",
+          "expected_answer": "Red or white",
+          "hint": "Think of the mushrooms you see in fairy tale books."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Have you ever seen a little umbrella popping up from the ground?",
+        "Mushrooms are a special kind of living thing that is not a plant.",
+        "Some mushrooms look like tiny houses for fairies and gnomes in stories.",
+        "These cool fungi can grow very quickly, sometimes even overnight!",
+        "Mushrooms come in many different shapes, sizes, and bright colors."
+      ],
+      "facts": [
+        {
+          "id": "mushrooms_tier3_f1",
+          "text": "Mushrooms are not plants because they do not use sunlight to make food.",
+          "category": "fact",
+          "wonder_score": 4
+        },
+        {
+          "id": "mushrooms_tier3_f2",
+          "text": "Some special types of mushrooms can actually glow softly in the dark.",
+          "category": "ability",
+          "wonder_score": 5
+        },
+        {
+          "id": "mushrooms_tier3_f3",
+          "text": "The mushroom you see is just the fruit of a much larger hidden part.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "mushrooms_tier3_f4",
+          "text": "Mushrooms help clean the forest by eating dead leaves and wood on the ground.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "mushrooms_tier3_f5",
+          "text": "While some mushrooms are tasty food, many wild ones are very dangerous to eat.",
+          "category": "fact",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "mushrooms_tier3_q1",
+          "text": "Why are mushrooms different from plants like flowers and trees?",
+          "type": "open_question",
+          "expected_answer": "Mushrooms are different because they do not need sunlight to make their food.",
+          "hint": "Think about what plants need from the sky to grow."
+        },
+        {
+          "id": "mushrooms_tier3_q2",
+          "text": "What amazing thing can some special mushrooms do when it gets dark?",
+          "type": "open_question",
+          "expected_answer": "Some special mushrooms can glow in the dark.",
+          "hint": "It is something you might also see on a firefly at night."
+        },
+        {
+          "id": "mushrooms_tier3_q3",
+          "text": "Is the mushroom we see above the ground the whole living thing?",
+          "type": "open_question",
+          "expected_answer": "No, the mushroom we see is only the fruit of a much larger hidden part.",
+          "hint": "Think about an apple on a tree. Is the apple the whole tree?"
+        },
+        {
+          "id": "mushrooms_tier3_q4",
+          "text": "How do mushrooms help keep forests and woods tidy and clean?",
+          "type": "open_question",
+          "expected_answer": "They clean the forest by eating dead leaves and wood on the ground.",
+          "hint": "They act like nature's little cleanup crew by munching on old things."
+        },
+        {
+          "id": "mushrooms_tier3_q5",
+          "text": "Is it safe to eat any mushroom that you find growing outside?",
+          "type": "open_question",
+          "expected_answer": "No, because many wild mushrooms are very dangerous to eat.",
+          "hint": "Remember, only grown-ups can tell which mushrooms are safe to eat."
+        }
+      ]
+    }
+  },
+  {
+    "id": "plants_cactus",
+    "name": "Cactus",
+    "aliases": [
+      "desert plant",
+      "spiky plant",
+      "cacti",
+      "prickly plant"
+    ],
+    "domain": "plants",
+    "category": [
+      "plant",
+      "desert plant",
+      "houseplant"
+    ],
+    "visual_features": {
+      "colors": [
+        "green",
+        "brown",
+        "white",
+        "pink",
+        "yellow"
+      ],
+      "shapes": [
+        "round",
+        "tall",
+        "paddle shape",
+        "arm shape"
+      ],
+      "size": "As small as your hand or as tall as a house",
+      "textures": [
+        "sharp",
+        "prickly",
+        "bumpy",
+        "waxy"
+      ],
+      "distinctive_parts": [
+        "spines",
+        "needles",
+        "flowers",
+        "thick stems"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look! It is a cactus.",
+        "Let's learn about cacti.",
+        "Do you see this plant?",
+        "A cactus is a green plant.",
+        "This plant has pointy parts."
+      ],
+      "facts": [
+        {
+          "id": "cacti_tier1_f1",
+          "text": "Cacti are green plants.",
+          "category": "appearance",
+          "wonder_score": 1
+        },
+        {
+          "id": "cacti_tier1_f2",
+          "text": "Cacti have sharp, pointy parts.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "cacti_tier1_f3",
+          "text": "Some cacti are round and short.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "cacti_tier1_f4",
+          "text": "Some cacti grow pretty flowers.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "cacti_tier1_f5",
+          "text": "The flowers can be red or pink.",
+          "category": "appearance",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "cacti_tier1_q1",
+          "text": "What color are most cacti?",
+          "type": "open_ended",
+          "expected_answer": "Green",
+          "hint": "It is the same color as grass."
+        },
+        {
+          "id": "cacti_tier1_q2",
+          "text": "What do cacti have that is pointy?",
+          "type": "open_ended",
+          "expected_answer": "Sharp, pointy parts",
+          "hint": "Be careful! You should not touch them."
+        },
+        {
+          "id": "cacti_tier1_q3",
+          "text": "What shape are some cacti?",
+          "type": "open_ended",
+          "expected_answer": "Round and short",
+          "hint": "They look a little like a ball."
+        },
+        {
+          "id": "cacti_tier1_q4",
+          "text": "What can grow on some cacti?",
+          "type": "open_ended",
+          "expected_answer": "Pretty flowers",
+          "hint": "They are soft and have nice colors."
+        },
+        {
+          "id": "cacti_tier1_q5",
+          "text": "What color can the flowers be?",
+          "type": "open_ended",
+          "expected_answer": "Red or pink",
+          "hint": "Think of a heart or a cute pig."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn all about the amazing cacti plants.",
+        "Cacti are special plants that live in the desert.",
+        "Have you ever seen a prickly green cactus?",
+        "Cacti are plants that can hold a lot of water.",
+        "Some cacti have very beautiful flowers on them."
+      ],
+      "facts": [
+        {
+          "id": "cacti_tier2_f1",
+          "text": "Cacti are plants with sharp spines instead of soft leaves.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "cacti_tier2_f2",
+          "text": "Cacti can store a lot of water inside their bodies.",
+          "category": "ability",
+          "wonder_score": 5
+        },
+        {
+          "id": "cacti_tier2_f3",
+          "text": "Some cacti grow pretty flowers in many bright colors.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "cacti_tier2_f4",
+          "text": "Their sharp spines help keep hungry animals away from them.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "cacti_tier2_f5",
+          "text": "Cacti are different from trees because they have no bark.",
+          "category": "relationship",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "cacti_tier2_q1",
+          "text": "What do cacti have instead of soft leaves?",
+          "type": "short_answer",
+          "expected_answer": "Sharp spines",
+          "hint": "They are pointy and can feel like a little poke."
+        },
+        {
+          "id": "cacti_tier2_q2",
+          "text": "What can cacti store a lot of inside their bodies?",
+          "type": "short_answer",
+          "expected_answer": "Water",
+          "hint": "It is something you drink when you are very thirsty."
+        },
+        {
+          "id": "cacti_tier2_q3",
+          "text": "What pretty things can grow on some cacti?",
+          "type": "short_answer",
+          "expected_answer": "Flowers",
+          "hint": "They are colorful and might smell very nice."
+        },
+        {
+          "id": "cacti_tier2_q4",
+          "text": "What helps keep animals away from the cactus?",
+          "type": "short_answer",
+          "expected_answer": "Their sharp spines",
+          "hint": "They are pointy and not soft like leaves."
+        },
+        {
+          "id": "cacti_tier2_q5",
+          "text": "What do trees have that cacti do not have?",
+          "type": "short_answer",
+          "expected_answer": "Bark",
+          "hint": "It is the hard, woody skin on the outside of a tree."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Let's learn about spiky plants that live in hot, dry deserts.",
+        "Cacti are special plants that can store lots of water inside them.",
+        "Some cacti look like tall green arms reaching for the big blue sky.",
+        "These prickly plants have sharp spines to protect them from hungry animals.",
+        "Did you know that many cacti grow beautiful, bright flowers in the spring?"
+      ],
+      "facts": [
+        {
+          "id": "cacti_tier3_f1",
+          "text": "A cactus's sharp spines are actually its leaves, which protect it from animals.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "cacti_tier3_f2",
+          "text": "Cacti have thick, waxy stems that store water for long, dry periods.",
+          "category": "ability",
+          "wonder_score": 5
+        },
+        {
+          "id": "cacti_tier3_f3",
+          "text": "Many cacti bloom with big, colorful flowers, but only for a short time.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "cacti_tier3_f4",
+          "text": "Cacti have long roots that spread out wide to quickly soak up rainwater.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "cacti_tier3_f5",
+          "text": "Some birds, like woodpeckers, carve holes in tall cacti to make their nests.",
+          "category": "relationship",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "cacti_tier3_q1",
+          "text": "What part of a cactus protects it from hungry animals?",
+          "type": "",
+          "expected_answer": "Its sharp spines.",
+          "hint": "They are pointy and used to be leaves."
+        },
+        {
+          "id": "cacti_tier3_q2",
+          "text": "What do cacti store inside their thick, waxy stems?",
+          "type": "",
+          "expected_answer": "Water.",
+          "hint": "It is something all living things need to drink to survive."
+        },
+        {
+          "id": "cacti_tier3_q3",
+          "text": "What beautiful things grow on cacti for only a short time?",
+          "type": "",
+          "expected_answer": "Big, colorful flowers.",
+          "hint": "Bees and other insects love to visit these."
+        },
+        {
+          "id": "cacti_tier3_q4",
+          "text": "How do cacti quickly drink water from the ground after it rains?",
+          "type": "",
+          "expected_answer": "They use their long roots that spread out wide.",
+          "hint": "This part of the plant is hidden under the dirt."
+        },
+        {
+          "id": "cacti_tier3_q5",
+          "text": "What do some birds do to tall cacti to make a safe home?",
+          "type": "",
+          "expected_answer": "They carve holes in them to make nests.",
+          "hint": "Think about where a bird might build a house in the desert."
+        }
+      ]
+    }
+  },
+  {
+    "id": "plants_lotus_flower",
+    "name": "Lotus Flower",
+    "aliases": [
+      "water lily",
+      "pink flower",
+      "pond flower",
+      "water flower"
+    ],
+    "domain": "plants",
+    "category": [
+      "plant",
+      "flower",
+      "water plant"
+    ],
+    "visual_features": {
+      "colors": [
+        "pink",
+        "white",
+        "light yellow"
+      ],
+      "shapes": [
+        "cup shape",
+        "pointed petals",
+        "round leaves",
+        "long stem"
+      ],
+      "size": "As big as your hand or a dinner plate",
+      "textures": [
+        "soft",
+        "smooth",
+        "waxy"
+      ],
+      "distinctive_parts": [
+        "big floating leaves",
+        "yellow center with little holes",
+        "many soft petals",
+        "long stem under the water"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Let's see the lo-tus flow-er.",
+        "Do you see the pret-ty flow-er?",
+        "Look at the flow-er on wa-ter.",
+        "This is a lo-tus flow-er.",
+        "See the big pink lo-tus."
+      ],
+      "facts": [
+        {
+          "id": "lotus_flowers_tier1_f1",
+          "text": "Lo-tus flow-ers are pink or white.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "lotus_flowers_tier1_f2",
+          "text": "Lo-tus flow-ers grow in the wa-ter.",
+          "category": "relationship",
+          "wonder_score": 4
+        },
+        {
+          "id": "lotus_flowers_tier1_f3",
+          "text": "It has big, round, green leaves.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "lotus_flowers_tier1_f4",
+          "text": "The flow-er o-pens in the sun.",
+          "category": "behavior",
+          "wonder_score": 5
+        },
+        {
+          "id": "lotus_flowers_tier1_f5",
+          "text": "A lo-tus has ma-ny pe-tals.",
+          "category": "body",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "lotus_flowers_tier1_q1",
+          "text": "What col-or are lo-tus flow-ers?",
+          "type": "open_ended",
+          "expected_answer": "pink or white",
+          "hint": "Think of a pig and a cloud."
+        },
+        {
+          "id": "lotus_flowers_tier1_q2",
+          "text": "Where do lo-tus flow-ers grow?",
+          "type": "open_ended",
+          "expected_answer": "in the water",
+          "hint": "Ducks like to swim here."
+        },
+        {
+          "id": "lotus_flowers_tier1_q3",
+          "text": "What shape are the big leaves?",
+          "type": "open_ended",
+          "expected_answer": "round",
+          "hint": "They are shaped like a ball."
+        },
+        {
+          "id": "lotus_flowers_tier1_q4",
+          "text": "When does the flow-er o-pen?",
+          "type": "open_ended",
+          "expected_answer": "in the sun",
+          "hint": "It o-pens when the sky is bright."
+        },
+        {
+          "id": "lotus_flowers_tier1_q5",
+          "text": "Does a lo-tus have one or ma-ny pe-tals?",
+          "type": "choice",
+          "expected_answer": "many petals",
+          "hint": "There are more than all your fin-gers."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn all about the pretty lotus flower.",
+        "Have you ever seen a floating lotus flower?",
+        "The lotus is a very special kind of flower.",
+        "Lotus flowers grow in ponds and calm rivers.",
+        "This flower has big leaves and pretty pink petals."
+      ],
+      "facts": [
+        {
+          "id": "lotus_flowers_tier2_f1",
+          "text": "Lotus flowers have big, round leaves that float on water.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "lotus_flowers_tier2_f2",
+          "text": "The flower closes its petals at night and opens at sunrise.",
+          "category": "behavior",
+          "wonder_score": 5
+        },
+        {
+          "id": "lotus_flowers_tier2_f3",
+          "text": "Some people eat parts of the lotus plant for food.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "lotus_flowers_tier2_f4",
+          "text": "Lotus flowers can be pink, white, blue, or yellow.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "lotus_flowers_tier2_f5",
+          "text": "The lotus flower looks a little bit like a water lily.",
+          "category": "relationship",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "lotus_flowers_tier2_q1",
+          "text": "What part of the lotus plant floats on the water?",
+          "type": "direct_answer",
+          "expected_answer": "Big, round leaves",
+          "hint": "They are large and shaped like a circle."
+        },
+        {
+          "id": "lotus_flowers_tier2_q2",
+          "text": "When does the lotus flower close all its petals?",
+          "type": "direct_answer",
+          "expected_answer": "At night",
+          "hint": "It closes when the moon and stars are out."
+        },
+        {
+          "id": "lotus_flowers_tier2_q3",
+          "text": "Why do some people use the lotus plant?",
+          "type": "direct_answer",
+          "expected_answer": "For food",
+          "hint": "You can eat some parts of it."
+        },
+        {
+          "id": "lotus_flowers_tier2_q4",
+          "text": "What are some colors a lotus flower can be?",
+          "type": "direct_answer",
+          "expected_answer": "Pink, white, blue, or yellow",
+          "hint": "One color is like a pig, another is like the sun."
+        },
+        {
+          "id": "lotus_flowers_tier2_q5",
+          "text": "What other flower looks a bit like the lotus?",
+          "type": "direct_answer",
+          "expected_answer": "A water lily",
+          "hint": "This flower's name has the word 'water' in it."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Have you ever seen a pretty flower growing in a muddy pond?",
+        "Let's learn about the amazing lotus flower that floats on the water.",
+        "Some flowers have a special trick to stay clean, like the lotus.",
+        "Imagine a big, beautiful flower that opens up in the morning sun.",
+        "Discover the lotus, a plant that is special to many people."
+      ],
+      "facts": [
+        {
+          "id": "lotus_flowers_tier3_f1",
+          "text": "Lotus flowers grow from mud but always bloom looking clean and pretty.",
+          "category": "ability",
+          "wonder_score": 5
+        },
+        {
+          "id": "lotus_flowers_tier3_f2",
+          "text": "The leaves have a special waxy coat that keeps them dry and clean.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "lotus_flowers_tier3_f3",
+          "text": "Long stems connect the flower to its roots deep down in the mud.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "lotus_flowers_tier3_f4",
+          "text": "Lotus seeds can wait for hundreds of years before they start to grow.",
+          "category": "ability",
+          "wonder_score": 5
+        },
+        {
+          "id": "lotus_flowers_tier3_f5",
+          "text": "This flower is very important to people in many parts of the world.",
+          "category": "relationship",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "lotus_flowers_tier3_q1",
+          "text": "Even though a lotus grows in mud, how does the flower look when it blooms?",
+          "type": "open_ended",
+          "expected_answer": "It looks clean and pretty.",
+          "hint": "Think about what is surprising for a flower that lives in a muddy pond."
+        },
+        {
+          "id": "lotus_flowers_tier3_q2",
+          "text": "What special thing about lotus leaves helps them stay dry all the time?",
+          "type": "open_ended",
+          "expected_answer": "They have a special waxy coat.",
+          "hint": "It's like the leaf is wearing a tiny, invisible raincoat."
+        },
+        {
+          "id": "lotus_flowers_tier3_q3",
+          "text": "What connects the lotus flower to its roots at the bottom of the pond?",
+          "type": "open_ended",
+          "expected_answer": "Long stems.",
+          "hint": "It is a long, thin part of the plant that reaches down through the water."
+        },
+        {
+          "id": "lotus_flowers_tier3_q4",
+          "text": "For how long can some amazing lotus seeds wait before they grow?",
+          "type": "open_ended",
+          "expected_answer": "Hundreds of years.",
+          "hint": "It's a very, very long time, much longer than a person lives."
+        },
+        {
+          "id": "lotus_flowers_tier3_q5",
+          "text": "Why is the lotus flower special to humans?",
+          "type": "open_ended",
+          "expected_answer": "It is very important to people in many parts of the world.",
+          "hint": "Think about if this flower means something to people in different countries."
+        }
+      ]
+    }
+  },
+  {
+    "id": "plants_dandelion",
+    "name": "Dandelion",
+    "aliases": [
+      "weed",
+      "puffball",
+      "yellow flower",
+      "wish flower"
+    ],
+    "domain": "plants",
+    "category": [
+      "plant",
+      "flower",
+      "weed"
+    ],
+    "visual_features": {
+      "colors": [
+        "yellow",
+        "white",
+        "green"
+      ],
+      "shapes": [
+        "round flower",
+        "round puffball",
+        "long stem",
+        "pointy leaves"
+      ],
+      "size": "About as tall as your ankle or shin",
+      "textures": [
+        "soft petals",
+        "fluffy seeds",
+        "smooth stem"
+      ],
+      "distinctive_parts": [
+        "bright yellow flower head",
+        "white puffball seed head",
+        "long hollow stem",
+        "jagged green leaves"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look! A small yellow flower.",
+        "Do you see this plant?",
+        "I see a fun flower.",
+        "This plant has a yellow top.",
+        "It grows low in the grass."
+      ],
+      "facts": [
+        {
+          "id": "dandelions_tier1_f1",
+          "text": "The flower part is bright yellow.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "dandelions_tier1_f2",
+          "text": "It has one long green stem.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "dandelions_tier1_f3",
+          "text": "The flower turns to a white puff.",
+          "category": "behavior",
+          "wonder_score": 5
+        },
+        {
+          "id": "dandelions_tier1_f4",
+          "text": "The white puff has lots of seeds.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "dandelions_tier1_f5",
+          "text": "The leaves look like small teeth.",
+          "category": "appearance",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "dandelions_tier1_q1",
+          "text": "What color is the flower part?",
+          "type": "direct_answer",
+          "expected_answer": "Bright yellow",
+          "hint": "It is the same color as the sun."
+        },
+        {
+          "id": "dandelions_tier1_q2",
+          "text": "How many stems does it have?",
+          "type": "direct_answer",
+          "expected_answer": "One",
+          "hint": "Count the long green parts."
+        },
+        {
+          "id": "dandelions_tier1_q3",
+          "text": "What does the flower turn into?",
+          "type": "direct_answer",
+          "expected_answer": "A white puff",
+          "hint": "It is not yellow now. It is soft."
+        },
+        {
+          "id": "dandelions_tier1_q4",
+          "text": "What is inside the white puff?",
+          "type": "direct_answer",
+          "expected_answer": "Lots of seeds",
+          "hint": "They are tiny things that can fly."
+        },
+        {
+          "id": "dandelions_tier1_q5",
+          "text": "What do the leaves look like?",
+          "type": "direct_answer",
+          "expected_answer": "Small teeth",
+          "hint": "Look at the green parts on the ground."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn about a common yellow flower.",
+        "Have you ever seen a fluffy white puffball?",
+        "We can find this plant in fields and parks.",
+        "This little flower is called a dandelion.",
+        "Look at the bright yellow dandelion plant."
+      ],
+      "facts": [
+        {
+          "id": "dandelions_tier2_f1",
+          "text": "A dandelion flower is a very bright yellow color.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "dandelions_tier2_f2",
+          "text": "The yellow flower turns into a white, fluffy puffball.",
+          "category": "appearance",
+          "wonder_score": 5
+        },
+        {
+          "id": "dandelions_tier2_f3",
+          "text": "Little white seeds can fly far away on the wind.",
+          "category": "ability",
+          "wonder_score": 5
+        },
+        {
+          "id": "dandelions_tier2_f4",
+          "text": "The dandelion plant has a very long root.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "dandelions_tier2_f5",
+          "text": "Rabbits and bees like to eat the dandelion plant.",
+          "category": "relationship",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "dandelions_tier2_q1",
+          "text": "What color is the little dandelion flower?",
+          "type": "",
+          "expected_answer": "a very bright yellow color",
+          "hint": "Think of the sun or a yellow crayon."
+        },
+        {
+          "id": "dandelions_tier2_q2",
+          "text": "What does the yellow flower turn into later?",
+          "type": "",
+          "expected_answer": "a white, fluffy puffball",
+          "hint": "It looks like a little piece of cloud."
+        },
+        {
+          "id": "dandelions_tier2_q3",
+          "text": "How do the little white seeds travel so far?",
+          "type": "",
+          "expected_answer": "They fly on the wind",
+          "hint": "Something invisible helps them float and fly."
+        },
+        {
+          "id": "dandelions_tier2_q4",
+          "text": "What part of the dandelion grows very long?",
+          "type": "",
+          "expected_answer": "the root",
+          "hint": "It is the part that is under the ground."
+        },
+        {
+          "id": "dandelions_tier2_q5",
+          "text": "What animals like to eat dandelions?",
+          "type": "",
+          "expected_answer": "Rabbits and bees",
+          "hint": "One animal hops and one animal buzzes."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Have you ever seen a field full of bright yellow dandelions?",
+        "Let's learn about the sunny flowers that turn into fluffy puffballs.",
+        "Did you know dandelions are more than just a common weed?",
+        "You can find these bright yellow flowers almost everywhere you look.",
+        "Have you ever made a wish on a fluffy white dandelion seed head?"
+      ],
+      "facts": [
+        {
+          "id": "dandelions_tier3_f1",
+          "text": "Its name means 'lion's tooth' because the leaves have pointy edges.",
+          "category": "fact",
+          "wonder_score": 5
+        },
+        {
+          "id": "dandelions_tier3_f2",
+          "text": "A dandelion's yellow head is made of many tiny flowers packed together.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "dandelions_tier3_f3",
+          "text": "Dandelion flowers open in the sunshine and close up when it gets dark.",
+          "category": "behavior",
+          "wonder_score": 3
+        },
+        {
+          "id": "dandelions_tier3_f4",
+          "text": "Bees and butterflies love drinking the sweet nectar from dandelion flowers.",
+          "category": "relationship",
+          "wonder_score": 4
+        },
+        {
+          "id": "dandelions_tier3_f5",
+          "text": "Dandelion seeds have fluffy white hairs that help them fly on the wind.",
+          "category": "function",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "dandelions_tier3_q1",
+          "text": "Why is this plant called a dandelion, or 'lion's tooth'?",
+          "type": "open_ended",
+          "expected_answer": "Its name means 'lion's tooth' because the leaves have pointy edges.",
+          "hint": "Look at the shape of the green parts of the plant, not the flower."
+        },
+        {
+          "id": "dandelions_tier3_q2",
+          "text": "Is a dandelion's yellow top one big flower or something else?",
+          "type": "open_ended",
+          "expected_answer": "A dandelion's yellow head is made of many tiny flowers packed together.",
+          "hint": "It's not just one flower, but a whole crowd of them."
+        },
+        {
+          "id": "dandelions_tier3_q3",
+          "text": "What does a dandelion flower do when the sun goes down?",
+          "type": "open_ended",
+          "expected_answer": "Dandelion flowers close up when it gets dark.",
+          "hint": "It's like the flower is going to sleep for the night."
+        },
+        {
+          "id": "dandelions_tier3_q4",
+          "text": "Why do bees and butterflies like to visit dandelions?",
+          "type": "open_ended",
+          "expected_answer": "Bees and butterflies love drinking the sweet nectar from dandelion flowers.",
+          "hint": "The insects are looking for a sweet, sugary drink."
+        },
+        {
+          "id": "dandelions_tier3_q5",
+          "text": "How do dandelion seeds travel so far away from the plant?",
+          "type": "open_ended",
+          "expected_answer": "Dandelion seeds have fluffy white hairs that help them fly on the wind.",
+          "hint": "They use a natural force to float like tiny parachutes."
+        }
+      ]
+    }
+  },
+  {
+    "id": "plants_pine_tree",
+    "name": "Pine Tree",
+    "aliases": [
+      "christmas tree",
+      "evergreen tree",
+      "pinecone tree"
+    ],
+    "domain": "plants",
+    "category": [
+      "plant",
+      "tree",
+      "nature"
+    ],
+    "visual_features": {
+      "colors": [
+        "green",
+        "brown",
+        "gray"
+      ],
+      "shapes": [
+        "triangle shape",
+        "cone shape",
+        "tall line"
+      ],
+      "size": "Much taller than a grown-up",
+      "textures": [
+        "rough",
+        "bumpy",
+        "poky"
+      ],
+      "distinctive_parts": [
+        "thin green needles",
+        "brown pinecones",
+        "sticky sap"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look! A tall, green pine tree.",
+        "Do you see the big pine tree?",
+        "Let's learn all about pine trees.",
+        "I spy some tall pine trees.",
+        "Here are some things 'bout pine trees."
+      ],
+      "facts": [
+        {
+          "id": "pine_trees_tier1_f1",
+          "text": "Pine trees have long green needles.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "pine_trees_tier1_f2",
+          "text": "The trunk is hard and brown.",
+          "category": "body",
+          "wonder_score": 1
+        },
+        {
+          "id": "pine_trees_tier1_f3",
+          "text": "Pine trees grow bumpy pine cones.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "pine_trees_tier1_f4",
+          "text": "Pine trees are green in the snow.",
+          "category": "appearance",
+          "wonder_score": 5
+        },
+        {
+          "id": "pine_trees_tier1_f5",
+          "text": "The pine tree has a pointy top.",
+          "category": "appearance",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "pine_trees_tier1_q1",
+          "text": "What are the pointy green leaves called?",
+          "type": "open_question",
+          "expected_answer": "needles",
+          "hint": "They are not soft like other leaves."
+        },
+        {
+          "id": "pine_trees_tier1_q2",
+          "text": "What color is the tree trunk?",
+          "type": "open_question",
+          "expected_answer": "brown",
+          "hint": "It is the same color as mud."
+        },
+        {
+          "id": "pine_trees_tier1_q3",
+          "text": "What bumpy things grow on pine trees?",
+          "type": "open_question",
+          "expected_answer": "pine cones",
+          "hint": "You can find them on the ground."
+        },
+        {
+          "id": "pine_trees_tier1_q4",
+          "text": "What color are pine trees in the snow?",
+          "type": "open_question",
+          "expected_answer": "green",
+          "hint": "They do not change color with the seasons."
+        },
+        {
+          "id": "pine_trees_tier1_q5",
+          "text": "What shape is the top of the tree?",
+          "type": "open_question",
+          "expected_answer": "pointy",
+          "hint": "It looks like the tip of a star."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn about tall pine trees.",
+        "Do you know about the trees with needles?",
+        "Pine trees grow in the big forest.",
+        "Let's talk about trees that smell so good.",
+        "Pine trees have a special cone that they grow."
+      ],
+      "facts": [
+        {
+          "id": "pine_trees_tier2_f1",
+          "text": "Pine trees have long, thin leaves called needles.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "pine_trees_tier2_f2",
+          "text": "Pine trees grow hard, woody things called pinecones.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "pine_trees_tier2_f3",
+          "text": "People use pine wood to build homes and chairs.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "pine_trees_tier2_f4",
+          "text": "Pine trees stay green all year, even in the snow.",
+          "category": "fact",
+          "wonder_score": 5
+        },
+        {
+          "id": "pine_trees_tier2_f5",
+          "text": "Pine trees are very tall, taller than a house.",
+          "category": "appearance",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "pine_trees_tier2_q1",
+          "text": "What are the long, thin leaves on a pine tree called?",
+          "type": "short_answer",
+          "expected_answer": "Needles",
+          "hint": "It is something you use to sew with."
+        },
+        {
+          "id": "pine_trees_tier2_q2",
+          "text": "What are the hard, woody things that grow on pine trees?",
+          "type": "short_answer",
+          "expected_answer": "Pinecones",
+          "hint": "It is a cone that grows on a pine."
+        },
+        {
+          "id": "pine_trees_tier2_q3",
+          "text": "What do people build with the wood from pine trees?",
+          "type": "short_answer",
+          "expected_answer": "Homes and chairs",
+          "hint": "You live in one and sit on the other."
+        },
+        {
+          "id": "pine_trees_tier2_q4",
+          "text": "What color are pine trees in the winter?",
+          "type": "short_answer",
+          "expected_answer": "Green",
+          "hint": "It is the same color as a frog."
+        },
+        {
+          "id": "pine_trees_tier2_q5",
+          "text": "Are pine trees short or are they very tall?",
+          "type": "short_answer",
+          "expected_answer": "Very tall",
+          "hint": "They are bigger than your home."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Did you know that pine trees have special leaves that are called needles?",
+        "Let's learn about the tall, pointy trees we all know as pine trees.",
+        "Have you ever smelled the fresh and clean scent that comes from a pine tree?",
+        "Pine trees are well known for their spiky needles and their woody pinecones.",
+        "These amazing evergreen trees are able to stay green during the entire year."
+      ],
+      "facts": [
+        {
+          "id": "pine_trees_tier3_f1",
+          "text": "Pine trees have long, thin leaves that actually look like pointy needles.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "pine_trees_tier3_f2",
+          "text": "Pine trees grow hard, woody pinecones to help protect their tiny seeds.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "pine_trees_tier3_f3",
+          "text": "They are called evergreen trees because their needles stay green all year round.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "pine_trees_tier3_f4",
+          "text": "Some very ancient pine trees can live for hundreds or even thousands of years.",
+          "category": "fact",
+          "wonder_score": 5
+        },
+        {
+          "id": "pine_trees_tier3_f5",
+          "text": "The sticky sap from a pine tree helps the tree to heal its own cuts.",
+          "category": "ability",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "pine_trees_tier3_q1",
+          "text": "What do the special leaves on a pine tree look like?",
+          "type": "direct",
+          "expected_answer": "They look like long, thin, pointy needles.",
+          "hint": "Think about something sharp you use to sew clothes."
+        },
+        {
+          "id": "pine_trees_tier3_q2",
+          "text": "Why do pine trees grow hard and woody pinecones?",
+          "type": "direct",
+          "expected_answer": "They grow pinecones to protect their tiny seeds.",
+          "hint": "The pinecone is like a little house for something that grows a new tree."
+        },
+        {
+          "id": "pine_trees_tier3_q3",
+          "text": "What does it mean for a pine tree to be an evergreen?",
+          "type": "direct",
+          "expected_answer": "It means their needles stay green all year round.",
+          "hint": "Think about the color of the tree in both winter and summer."
+        },
+        {
+          "id": "pine_trees_tier3_q4",
+          "text": "How long can some of the oldest pine trees live?",
+          "type": "direct",
+          "expected_answer": "They can live for hundreds or even thousands of years.",
+          "hint": "It is much, much longer than a person or a pet can live."
+        },
+        {
+          "id": "pine_trees_tier3_q5",
+          "text": "What does the sticky sap do for a pine tree?",
+          "type": "direct",
+          "expected_answer": "The sticky sap helps the tree to heal its own cuts.",
+          "hint": "It works like a bandage that the tree makes for itself."
+        }
+      ]
+    }
+  }
+]

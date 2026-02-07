@@ -1,0 +1,16 @@
+[
+  {
+    "problem_id": "ice_cream_tier1_q5",
+    "original_question": "How many scoops can you get?",
+    "original_answer": "one or two",
+    "new_question": "Can you get one scoop or two scoops?",
+    "new_answer": "One scoop."
+  },
+  {
+    "problem_id": "ice_cream_tier2_q5",
+    "original_question": "What things are used to make ice cream?",
+    "original_answer": "Ice cream is made with milk, cream, and sugar.",
+    "new_question": "What white drink is in ice cream?",
+    "new_answer": "Milk is in ice cream."
+  }
+]

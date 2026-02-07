@@ -1,0 +1,37 @@
+[
+  {
+    "problem_id": "motorcycle_tier2_q1",
+    "original_question": "What does a motorcycle have that is also on a bicycle?",
+    "original_answer": "Two wheels",
+    "new_question": "How many wheels does each bike have?",
+    "new_answer": "Two"
+  },
+  {
+    "problem_id": "subway_tier2_q1",
+    "original_question": "What does a subway do for people in a big city?",
+    "original_answer": "It carries people around the city.",
+    "new_question": "What does the train carry?",
+    "new_answer": "It carries people."
+  },
+  {
+    "problem_id": "skateboard_tier1_q3",
+    "original_question": "What do you do on a skateboard?",
+    "original_answer": "Stand on it",
+    "new_question": "What do you stand on?",
+    "new_answer": "The board"
+  },
+  {
+    "problem_id": "ambulance_tier1_q2",
+    "original_question": "How many wheels does it have?",
+    "original_answer": "four",
+    "new_question": "Does it have four wheels?",
+    "new_answer": "Yes"
+  },
+  {
+    "problem_id": "police_car_tier1_q4",
+    "original_question": "How many wheels does it have?",
+    "original_answer": "Four",
+    "new_question": "I see four wheels. How many wheels?",
+    "new_answer": "Four wheels."
+  }
+]

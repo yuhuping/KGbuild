@@ -1,0 +1,9 @@
+[
+  {
+    "problem_id": "lion_tier1_q5",
+    "original_question": "What do we call a baby lion?",
+    "original_answer": "A cub",
+    "new_question": "A baby lion is a cub. Is the baby lion a cub or a kitten?",
+    "new_answer": "A cub"
+  }
+]

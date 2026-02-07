@@ -1,0 +1,51 @@
+[
+  {
+    "problem_id": "apple_tier3_q1",
+    "original_question": "Where did the very first apples grow a long, long time ago?",
+    "original_answer": "They grew in faraway mountains.",
+    "new_question": "What place had the first apples?",
+    "new_answer": "Big mountains."
+  },
+  {
+    "problem_id": "banana_tier3_q5",
+    "original_question": "On which continent did people first start to grow bananas?",
+    "original_answer": "People first started growing them in Asia.",
+    "new_question": "Where did the first bananas grow?",
+    "new_answer": "They grew in Asia."
+  },
+  {
+    "problem_id": "carrot_tier3_q2",
+    "original_question": "Which part of the carrot plant do we eat that grows underground?",
+    "original_answer": "The root",
+    "new_question": "Does the carrot we eat grow up high or down low?",
+    "new_answer": "Down low"
+  },
+  {
+    "problem_id": "bread_tier3_q1",
+    "original_question": "What tiny living thing helps bread become big and fluffy?",
+    "original_answer": "Yeast",
+    "new_question": "Does milk or yeast make bread big?",
+    "new_answer": "Yeast"
+  },
+  {
+    "problem_id": "rice_tier3_q4",
+    "original_question": "What is the difference between brown rice and white rice?",
+    "original_answer": "White rice has its outer shell taken off.",
+    "new_question": "What does the brown rice have on?",
+    "new_answer": "A brown coat."
+  },
+  {
+    "problem_id": "ice_cream_tier1_q5",
+    "original_question": "How many scoops can you get?",
+    "original_answer": "one or two",
+    "new_question": "One scoop or two scoops?",
+    "new_answer": "one"
+  },
+  {
+    "problem_id": "noodles_tier2_q4",
+    "original_question": "What do some curly noodles look like?",
+    "original_answer": "Little yummy springs.",
+    "new_question": "What shape are twisty noodles?",
+    "new_answer": "Curly"
+  }
+]

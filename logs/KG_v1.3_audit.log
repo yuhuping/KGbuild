@@ -1,0 +1,434 @@
+2026-01-30 16:52:55,934 - __main__ - INFO - Auditing domain file: ./raw/Animal.json
+2026-01-30 16:52:55,936 - __main__ - INFO - Auditing entity: Dog
+2026-01-30 16:55:47,717 - __main__ - INFO - Auditing entity: Cat
+2026-01-30 16:58:56,135 - __main__ - INFO - Auditing entity: Rabbit
+2026-01-30 17:02:04,286 - __main__ - INFO - Auditing entity: Elephant
+2026-01-30 17:05:28,786 - __main__ - INFO - Auditing entity: Lion
+2026-01-30 17:06:24,171 - __main__ - WARNING - Question failed audit: Lion - tier1 - lion_tier1_q5
+2026-01-30 17:06:24,171 - __main__ - WARNING -   Question: What do we call a baby lion?
+2026-01-30 17:06:24,173 - __main__ - WARNING -   Expected: A cub
+2026-01-30 17:06:24,173 - __main__ - WARNING -   Child said: Baby lion!
+2026-01-30 17:06:24,173 - __main__ - WARNING -   Reason: INCORRECT - The child repeated the subject of the question instead of providing the answer.
+2026-01-30 17:08:28,026 - __main__ - INFO - Real-time saved 1 problems for entity: Lion
+2026-01-30 17:08:28,027 - __main__ - INFO - Auditing entity: Giraffe
+2026-01-30 17:11:25,662 - __main__ - INFO - Auditing entity: Monkey
+2026-01-30 17:14:17,737 - __main__ - INFO - Auditing entity: Panda
+2026-01-30 17:17:14,655 - __main__ - INFO - Auditing entity: Cow
+2026-01-30 17:19:56,539 - __main__ - INFO - Auditing entity: Horse
+2026-01-30 17:22:50,507 - __main__ - INFO - Auditing entity: Sheep
+2026-01-30 17:25:39,207 - __main__ - INFO - Auditing entity: Pig
+2026-01-30 17:28:24,582 - __main__ - INFO - Auditing entity: Duck
+2026-01-30 17:31:25,578 - __main__ - INFO - Auditing entity: Chicken
+2026-01-30 17:34:24,788 - __main__ - INFO - Auditing entity: Bird
+2026-01-30 17:37:20,975 - __main__ - INFO - Auditing entity: Tiger
+2026-01-30 17:40:14,406 - __main__ - INFO - Audit complete. Total problems saved to: Animal_audit_problems.json
+2026-01-30 17:40:14,406 - __main__ - INFO - ./raw/Animal.json audit complete, found 1 problems
+2026-01-30 17:40:14,406 - __main__ - INFO - Auditing domain file: ./raw/Food.json
+2026-01-30 17:40:14,408 - __main__ - INFO - Auditing entity: Apple
+2026-01-30 17:42:35,253 - __main__ - WARNING - Question failed audit: Apple - tier3 - apple_tier3_q1
+2026-01-30 17:42:35,253 - __main__ - WARNING -   Question: Where did the very first apples grow a long, long time ago?
+2026-01-30 17:42:35,253 - __main__ - WARNING -   Expected: They grew in faraway mountains.
+2026-01-30 17:42:35,254 - __main__ - WARNING -   Child said: Big tree!
+2026-01-30 17:42:35,254 - __main__ - WARNING -   Reason: INCORRECT - The child's answer describes what apples grow on, not the location mentioned in the fact.
+2026-01-30 17:43:22,229 - __main__ - INFO - Real-time saved 1 problems for entity: Apple
+2026-01-30 17:43:22,230 - __main__ - INFO - Auditing entity: Banana
+2026-01-30 17:46:13,577 - __main__ - WARNING - Question failed audit: Banana - tier3 - banana_tier3_q5
+2026-01-30 17:46:13,577 - __main__ - WARNING -   Question: On which continent did people first start to grow bananas?
+2026-01-30 17:46:13,577 - __main__ - WARNING -   Expected: People first started growing them in Asia.
+2026-01-30 17:46:13,578 - __main__ - WARNING -   Child said: Big place!
+2026-01-30 17:46:13,578 - __main__ - WARNING -   Reason: INCORRECT - The answer is too generic and does not contain the key concept of "Asia" or a related location.
+2026-01-30 17:46:13,578 - __main__ - INFO - Real-time saved 1 problems for entity: Banana
+2026-01-30 17:46:13,579 - __main__ - INFO - Auditing entity: Carrot
+2026-01-30 17:48:47,342 - __main__ - WARNING - Question failed audit: Carrot - tier3 - carrot_tier3_q2
+2026-01-30 17:48:47,343 - __main__ - WARNING -   Question: Which part of the carrot plant do we eat that grows underground?
+2026-01-30 17:48:47,343 - __main__ - WARNING -   Expected: The root
+2026-01-30 17:48:47,343 - __main__ - WARNING -   Child said: Carrot.
+2026-01-30 17:48:47,344 - __main__ - WARNING -   Reason: INCORRECT - The child named the vegetable itself, not the part of the plant it is (the root).
+2026-01-30 17:49:22,469 - __main__ - INFO - Real-time saved 1 problems for entity: Carrot
+2026-01-30 17:49:22,469 - __main__ - INFO - Auditing entity: Egg
+2026-01-30 17:52:13,811 - __main__ - INFO - Auditing entity: Bread
+2026-01-30 17:54:22,150 - __main__ - WARNING - Question failed audit: Bread - tier3 - bread_tier3_q1
+2026-01-30 17:54:22,150 - __main__ - WARNING -   Question: What tiny living thing helps bread become big and fluffy?
+2026-01-30 17:54:22,150 - __main__ - WARNING -   Expected: Yeast
+2026-01-30 17:54:22,151 - __main__ - WARNING -   Child said: Magic!
+2026-01-30 17:54:22,151 - __main__ - WARNING -   Reason: INCORRECT - The child's answer does not contain the key concept of "yeast" or refer to a living thing.
+2026-01-30 17:55:12,623 - __main__ - INFO - Real-time saved 1 problems for entity: Bread
+2026-01-30 17:55:12,624 - __main__ - INFO - Auditing entity: Milk
+2026-01-30 17:57:58,741 - __main__ - INFO - Auditing entity: Strawberry
+2026-01-30 18:00:51,095 - __main__ - INFO - Auditing entity: Rice
+2026-01-30 18:03:41,589 - __main__ - WARNING - Question failed audit: Rice - tier3 - rice_tier3_q4
+2026-01-30 18:03:41,590 - __main__ - WARNING -   Question: What is the difference between brown rice and white rice?
+2026-01-30 18:03:41,590 - __main__ - WARNING -   Expected: White rice has its outer shell taken off.
+2026-01-30 18:03:41,590 - __main__ - WARNING -   Child said: Brown is brown.
+2026-01-30 18:03:41,590 - __main__ - WARNING -   Reason: INCORRECT - The child's answer only refers to the color and does not mention the key concept of the outer shell.
+2026-01-30 18:03:52,940 - __main__ - INFO - Real-time saved 1 problems for entity: Rice
+2026-01-30 18:03:52,940 - __main__ - INFO - Auditing entity: Noodle
+2026-01-30 18:06:46,086 - __main__ - INFO - Auditing entity: Fish
+2026-01-30 18:09:43,095 - __main__ - INFO - Auditing entity: Watermelon
+2026-01-30 18:12:24,333 - __main__ - INFO - Auditing entity: Cake
+2026-01-30 18:15:18,967 - __main__ - INFO - Auditing entity: Ice Cream
+2026-01-30 18:16:11,970 - __main__ - WARNING - Question failed audit: Ice Cream - tier1 - ice_cream_tier1_q5
+2026-01-30 18:16:11,970 - __main__ - WARNING -   Question: How many scoops can you get?
+2026-01-30 18:16:11,970 - __main__ - WARNING -   Expected: one or two
+2026-01-30 18:16:11,970 - __main__ - WARNING -   Child said: Me get five!
+2026-01-30 18:16:11,971 - __main__ - WARNING -   Reason: INCORRECT - The child's answer of "five" does not contain the correct options of "one" or "two".
+2026-01-30 18:18:25,313 - __main__ - INFO - Real-time saved 1 problems for entity: Ice Cream
+2026-01-30 18:18:25,314 - __main__ - INFO - Auditing entity: Tomato
+2026-01-30 18:21:45,374 - __main__ - INFO - Auditing entity: Corn
+2026-01-30 18:24:49,621 - __main__ - INFO - Auditing entity: Dumpling
+2026-01-30 18:28:08,814 - __main__ - INFO - Auditing entity: Noodles
+2026-01-30 18:30:02,740 - __main__ - WARNING - Question failed audit: Noodles - tier2 - noodles_tier2_q4
+2026-01-30 18:30:02,740 - __main__ - WARNING -   Question: What do some curly noodles look like?
+2026-01-30 18:30:02,740 - __main__ - WARNING -   Expected: Little yummy springs.
+2026-01-30 18:30:02,741 - __main__ - WARNING -   Child said: Round balls!
+2026-01-30 18:30:02,741 - __main__ - WARNING -   Reason: INCORRECT - The child's answer describes a different shape (spherical) than the fact (curly/springs).
+2026-01-30 18:31:30,476 - __main__ - INFO - Real-time saved 1 problems for entity: Noodles
+2026-01-30 18:31:30,476 - __main__ - INFO - Audit complete. Total problems saved to: Food_audit_problems.json
+2026-01-30 18:31:30,477 - __main__ - INFO - ./raw/Food.json audit complete, found 7 problems
+2026-01-30 18:31:30,477 - __main__ - INFO - Auditing domain file: ./raw/Plant.json
+2026-01-30 18:31:30,478 - __main__ - INFO - Auditing entity: Tree
+2026-01-30 18:34:28,543 - __main__ - INFO - Auditing entity: Flower
+2026-01-30 18:38:02,235 - __main__ - INFO - Auditing entity: Grass
+2026-01-30 18:40:46,727 - __main__ - INFO - Auditing entity: Sunflower
+2026-01-30 18:43:48,668 - __main__ - INFO - Auditing entity: Rose
+2026-01-30 18:46:57,761 - __main__ - INFO - Auditing entity: Bamboo
+2026-01-30 18:49:49,213 - __main__ - INFO - Auditing entity: Mushroom
+2026-01-30 18:52:59,746 - __main__ - INFO - Auditing entity: Cactus
+2026-01-30 18:56:03,599 - __main__ - INFO - Auditing entity: Lotus Flower
+2026-01-30 18:56:34,478 - google_genai._api_client - INFO - Retrying google.genai._api_client.BaseApiClient._request_once in 1.833016994356549 seconds as it raised ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.', 'status': 'RESOURCE_EXHAUSTED'}}.
+2026-01-30 18:59:25,517 - __main__ - WARNING - Question failed audit: Lotus Flower - tier3 - lotus_flowers_tier3_q5
+2026-01-30 18:59:25,518 - __main__ - WARNING -   Question: Why is the lotus flower special to humans?
+2026-01-30 18:59:25,518 - __main__ - WARNING -   Expected: It is very important to people in many parts of the world.
+2026-01-30 18:59:25,518 - __main__ - WARNING -   Child said: So pretty!
+2026-01-30 18:59:25,518 - __main__ - WARNING -   Reason: INCORRECT - The child's answer is an observation about the flower's appearance, but it does not mention the key concept of its importance.
+2026-01-30 18:59:25,519 - __main__ - INFO - Real-time saved 1 problems for entity: Lotus Flower
+2026-01-30 18:59:25,519 - __main__ - INFO - Auditing entity: Dandelion
+2026-01-30 18:59:45,989 - __main__ - WARNING - Question failed audit: Dandelion - tier1 - dandelions_tier1_q2
+2026-01-30 18:59:45,989 - __main__ - WARNING -   Question: How many stems does it have?
+2026-01-30 18:59:45,989 - __main__ - WARNING -   Expected: One
+2026-01-30 18:59:45,989 - __main__ - WARNING -   Child said: Two! Two!
+2026-01-30 18:59:45,990 - __main__ - WARNING -   Reason: INCORRECT - The child's answer is a different number from the one in the fact.
+2026-01-30 19:00:11,574 - __main__ - WARNING - Question failed audit: Dandelion - tier1 - dandelions_tier1_q4
+2026-01-30 19:00:11,574 - __main__ - WARNING -   Question: What is inside the white puff?
+2026-01-30 19:00:11,574 - __main__ - WARNING -   Expected: Lots of seeds
+2026-01-30 19:00:11,574 - __main__ - WARNING -   Child said: Little seeds.
+2026-01-30 19:00:11,575 - __main__ - WARNING -   Reason: INCORRECT - The child described the size of the seeds ("little"), not the quantity ("lots of"), which was the main idea of the fact.
+2026-01-30 19:00:21,198 - __main__ - WARNING - Question failed audit: Dandelion - tier1 - dandelions_tier1_q5
+2026-01-30 19:00:21,199 - __main__ - WARNING -   Question: What do the leaves look like?
+2026-01-30 19:00:21,199 - __main__ - WARNING -   Expected: Small teeth
+2026-01-30 19:00:21,199 - __main__ - WARNING -   Child said: Green, green!
+2026-01-30 19:00:21,199 - __main__ - WARNING -   Reason: INCORRECT - The child described the color of the leaves, not their shape, which was the key concept in the fact.
+2026-01-30 19:02:25,810 - __main__ - INFO - Real-time saved 3 problems for entity: Dandelion
+2026-01-30 19:02:25,811 - __main__ - INFO - Auditing entity: Pine Tree
+2026-01-30 19:05:07,806 - __main__ - INFO - Audit complete. Total problems saved to: Plant_audit_problems.json
+2026-01-30 19:05:07,807 - __main__ - INFO - ./raw/Plant.json audit complete, found 4 problems
+2026-01-30 19:05:07,807 - __main__ - INFO - Auditing domain file: ./raw/test.json
+2026-01-30 19:05:07,808 - __main__ - INFO - Auditing entity: Dog
+2026-01-30 19:07:47,494 - __main__ - INFO - Audit complete. No problems found for domain: ./raw/test.json
+2026-01-30 19:07:47,494 - __main__ - INFO - ./raw/test.json audit complete, found 0 problems
+2026-01-30 19:07:47,494 - __main__ - INFO - Auditing domain file: ./raw/Vehicle.json
+2026-01-30 19:07:47,496 - __main__ - INFO - Auditing entity: Car
+2026-01-30 19:10:47,826 - __main__ - INFO - Auditing entity: Bus
+2026-01-30 19:13:51,728 - __main__ - INFO - Auditing entity: Bicycle
+2026-01-30 19:16:58,298 - __main__ - INFO - Auditing entity: Train
+2026-01-30 19:20:34,065 - __main__ - INFO - Auditing entity: Plane
+2026-01-30 19:23:57,718 - __main__ - INFO - Auditing entity: Boat
+2026-01-30 19:26:56,793 - __main__ - INFO - Auditing entity: Motorcycle
+2026-01-30 19:28:07,697 - __main__ - WARNING - Question failed audit: Motorcycle - tier2 - motorcycle_tier2_q1
+2026-01-30 19:28:07,697 - __main__ - WARNING -   Question: What does a motorcycle have that is also on a bicycle?
+2026-01-30 19:28:07,697 - __main__ - WARNING -   Expected: Two wheels
+2026-01-30 19:28:07,697 - __main__ - WARNING -   Child said: Round wheels!
+2026-01-30 19:28:07,697 - __main__ - WARNING -   Reason: INCORRECT - The child described the shape of the wheels, not the quantity, which was the key concept from the fact.
+2026-01-30 19:29:54,772 - __main__ - INFO - Real-time saved 1 problems for entity: Motorcycle
+2026-01-30 19:29:54,772 - __main__ - INFO - Auditing entity: Subway
+2026-01-30 19:31:12,752 - __main__ - WARNING - Question failed audit: Subway - tier2 - subway_tier2_q1
+2026-01-30 19:31:12,752 - __main__ - WARNING -   Question: What does a subway do for people in a big city?
+2026-01-30 19:31:12,752 - __main__ - WARNING -   Expected: It carries people around the city.
+2026-01-30 19:31:12,753 - __main__ - WARNING -   Child said: Go fast!
+2026-01-30 19:31:12,753 - __main__ - WARNING -   Reason: INCORRECT - The child's answer describes a characteristic of a subway (speed), but does not mention the key concept from the fact, which is that it carries people.
+2026-01-30 19:33:21,770 - __main__ - INFO - Real-time saved 1 problems for entity: Subway
+2026-01-30 19:33:21,771 - __main__ - INFO - Auditing entity: Truck
+2026-01-30 19:36:31,169 - __main__ - INFO - Auditing entity: Helicopter
+2026-01-30 19:39:56,760 - __main__ - INFO - Auditing entity: Streetcar
+2026-01-30 19:43:03,524 - __main__ - INFO - Auditing entity: Scooter
+2026-01-30 19:45:58,534 - __main__ - INFO - Auditing entity: Skateboard
+2026-01-30 19:46:33,592 - __main__ - WARNING - Question failed audit: Skateboard - tier1 - skateboard_tier1_q3
+2026-01-30 19:46:33,592 - __main__ - WARNING -   Question: What do you do on a skateboard?
+2026-01-30 19:46:33,592 - __main__ - WARNING -   Expected: Stand on it
+2026-01-30 19:46:33,593 - __main__ - WARNING -   Child said: Push, push!
+2026-01-30 19:46:33,593 - __main__ - WARNING -   Reason: INCORRECT - The child's answer describes pushing the board, which is a different action from standing on it.
+2026-01-30 19:48:53,776 - __main__ - INFO - Real-time saved 1 problems for entity: Skateboard
+2026-01-30 19:48:53,777 - __main__ - INFO - Auditing entity: Ambulance
+2026-01-30 19:49:15,537 - __main__ - WARNING - Question failed audit: Ambulance - tier1 - ambulance_tier1_q2
+2026-01-30 19:49:15,537 - __main__ - WARNING -   Question: How many wheels does it have?
+2026-01-30 19:49:15,537 - __main__ - WARNING -   Expected: four
+2026-01-30 19:49:15,537 - __main__ - WARNING -   Child said: Two wheels!
+2026-01-30 19:49:15,538 - __main__ - WARNING -   Reason: INCORRECT - The child's answer is a specific number that is factually different from the correct number.
+2026-01-30 19:51:53,178 - __main__ - INFO - Real-time saved 1 problems for entity: Ambulance
+2026-01-30 19:51:53,179 - __main__ - INFO - Auditing entity: Police Car
+2026-01-30 19:52:43,728 - __main__ - WARNING - Question failed audit: Police Car - tier1 - police_car_tier1_q4
+2026-01-30 19:52:43,728 - __main__ - WARNING -   Question: How many wheels does it have?
+2026-01-30 19:52:43,728 - __main__ - WARNING -   Expected: Four
+2026-01-30 19:52:43,728 - __main__ - WARNING -   Child said: Two!
+2026-01-30 19:52:43,729 - __main__ - WARNING -   Reason: INCORRECT - The child's answer is a different number and does not contain the key concept of 'four'.
+2026-01-30 19:55:04,072 - __main__ - INFO - Real-time saved 1 problems for entity: Police Car
+2026-01-30 19:55:04,072 - __main__ - INFO - Auditing entity: Fire Engine
+2026-01-30 19:58:02,850 - __main__ - INFO - Auditing entity: Taxi
+2026-01-30 20:00:59,016 - __main__ - INFO - Auditing entity: Ferry
+2026-01-30 20:03:58,298 - __main__ - INFO - Audit complete. Total problems saved to: Vehicle_audit_problems.json
+2026-01-30 20:03:58,298 - __main__ - INFO - ./raw/Vehicle.json audit complete, found 5 problems
+2026-01-30 20:03:58,299 - __main__ - INFO - All domains audited, total problems found: 17
+2026-01-30 20:03:58,699 - __main__ - INFO - Correcting questions from: Animal_audit_problems.json
+2026-01-30 20:03:58,699 - __main__ - INFO - Loaded 1 problems from Animal_audit_problems.json
+2026-01-30 20:03:58,700 - __main__ - ERROR - Could not find source file for Animal_audit_problems.json
+2026-01-30 20:03:58,701 - __main__ - INFO - Correction results for Animal_audit_problems.json:
+2026-01-30 20:03:58,701 - __main__ - INFO -   Corrected: 0
+2026-01-30 20:03:58,701 - __main__ - INFO -   Failed: 0
+2026-02-03 09:44:43,983 - __main__ - INFO - Correcting questions from: Animal_audit_problems.json
+2026-02-03 09:44:43,984 - __main__ - INFO - Loaded 1 problems from Animal_audit_problems.json
+2026-02-03 09:44:43,985 - __main__ - INFO - Loaded source data from ./raw/animal.json
+2026-02-03 09:44:43,985 - __main__ - INFO - Generating correction for: lion_tier1_q5
+2026-02-03 09:45:08,402 - __main__ - INFO - Corrected: lion_tier1_q5
+2026-02-03 09:45:08,407 - __main__ - INFO - Saved corrected data to: .\ready\animal_corrected.json
+2026-02-03 09:45:08,407 - __main__ - INFO - Saved correction records to: .\ready\Animal_audit_problems_correctionRecords.json
+2026-02-03 09:45:08,408 - __main__ - INFO - Correction results for Animal_audit_problems.json:
+2026-02-03 09:45:08,408 - __main__ - INFO -   Corrected: 1
+2026-02-03 09:45:08,408 - __main__ - INFO -   Failed: 0
+2026-02-03 09:45:08,408 - __main__ - INFO -   Total problems: 1
+2026-02-03 09:45:08,409 - __main__ - INFO - Correcting questions from: Food_audit_problems.json
+2026-02-03 09:45:08,409 - __main__ - INFO - Loaded 7 problems from Food_audit_problems.json
+2026-02-03 09:45:08,411 - __main__ - INFO - Loaded source data from ./raw/food.json
+2026-02-03 09:45:08,411 - __main__ - INFO - Generating correction for: apple_tier3_q1
+2026-02-03 09:45:30,831 - __main__ - INFO - Corrected: apple_tier3_q1
+2026-02-03 09:45:30,831 - __main__ - INFO - Generating correction for: banana_tier3_q5
+2026-02-03 09:45:51,798 - __main__ - INFO - Corrected: banana_tier3_q5
+2026-02-03 09:45:51,798 - __main__ - INFO - Generating correction for: carrot_tier3_q2
+2026-02-03 09:46:13,408 - __main__ - INFO - Corrected: carrot_tier3_q2
+2026-02-03 09:46:13,409 - __main__ - INFO - Generating correction for: bread_tier3_q1
+2026-02-03 09:46:38,595 - __main__ - INFO - Corrected: bread_tier3_q1
+2026-02-03 09:46:38,595 - __main__ - INFO - Generating correction for: rice_tier3_q4
+2026-02-03 09:46:56,263 - __main__ - INFO - Corrected: rice_tier3_q4
+2026-02-03 09:46:56,264 - __main__ - INFO - Generating correction for: ice_cream_tier1_q5
+2026-02-03 09:47:16,878 - __main__ - INFO - Corrected: ice_cream_tier1_q5
+2026-02-03 09:47:16,878 - __main__ - INFO - Generating correction for: noodles_tier2_q4
+2026-02-03 09:47:46,323 - __main__ - INFO - Corrected: noodles_tier2_q4
+2026-02-03 09:47:46,328 - __main__ - INFO - Saved corrected data to: .\ready\food_corrected.json
+2026-02-03 09:47:46,329 - __main__ - INFO - Saved correction records to: .\ready\Food_audit_problems_correctionRecords.json
+2026-02-03 09:47:46,330 - __main__ - INFO - Correction results for Food_audit_problems.json:
+2026-02-03 09:47:46,330 - __main__ - INFO -   Corrected: 7
+2026-02-03 09:47:46,330 - __main__ - INFO -   Failed: 0
+2026-02-03 09:47:46,331 - __main__ - INFO -   Total problems: 7
+2026-02-03 09:47:46,331 - __main__ - INFO - Correcting questions from: Plant_audit_problems.json
+2026-02-03 09:47:46,331 - __main__ - INFO - Loaded 4 problems from Plant_audit_problems.json
+2026-02-03 09:47:46,332 - __main__ - INFO - Loaded source data from ./raw/plant.json
+2026-02-03 09:47:46,332 - __main__ - INFO - Generating correction for: lotus_flowers_tier3_q5
+2026-02-03 09:48:05,044 - __main__ - INFO - Corrected: lotus_flowers_tier3_q5
+2026-02-03 09:48:05,044 - __main__ - INFO - Generating correction for: dandelions_tier1_q2
+2026-02-03 09:48:25,509 - __main__ - INFO - Corrected: dandelions_tier1_q2
+2026-02-03 09:48:25,509 - __main__ - INFO - Generating correction for: dandelions_tier1_q4
+2026-02-03 09:48:42,100 - __main__ - INFO - Corrected: dandelions_tier1_q4
+2026-02-03 09:48:42,100 - __main__ - INFO - Generating correction for: dandelions_tier1_q5
+2026-02-03 09:49:06,256 - __main__ - INFO - Corrected: dandelions_tier1_q5
+2026-02-03 09:49:06,260 - __main__ - INFO - Saved corrected data to: .\ready\plant_corrected.json
+2026-02-03 09:49:06,260 - __main__ - INFO - Saved correction records to: .\ready\Plant_audit_problems_correctionRecords.json
+2026-02-03 09:49:06,261 - __main__ - INFO - Correction results for Plant_audit_problems.json:
+2026-02-03 09:49:06,261 - __main__ - INFO -   Corrected: 4
+2026-02-03 09:49:06,261 - __main__ - INFO -   Failed: 0
+2026-02-03 09:49:06,261 - __main__ - INFO -   Total problems: 4
+2026-02-03 09:49:06,262 - __main__ - INFO - Correcting questions from: test_audit_problems.json
+2026-02-03 09:49:06,262 - __main__ - INFO - Loaded 0 problems from test_audit_problems.json
+2026-02-03 09:49:06,262 - __main__ - WARNING - No problems found in test_audit_problems.json
+2026-02-03 09:49:06,263 - __main__ - INFO - Correction results for test_audit_problems.json:
+2026-02-03 09:49:06,263 - __main__ - INFO -   Corrected: 0
+2026-02-03 09:49:06,263 - __main__ - INFO -   Failed: 0
+2026-02-03 09:49:06,263 - __main__ - INFO -   Total problems: 0
+2026-02-03 09:49:06,263 - __main__ - INFO - Correcting questions from: Vehicle_audit_problems.json
+2026-02-03 09:49:06,264 - __main__ - INFO - Loaded 5 problems from Vehicle_audit_problems.json
+2026-02-03 09:49:06,265 - __main__ - INFO - Loaded source data from ./raw/vehicle.json
+2026-02-03 09:49:06,265 - __main__ - INFO - Generating correction for: motorcycle_tier2_q1
+2026-02-03 09:49:55,026 - __main__ - INFO - Corrected: motorcycle_tier2_q1
+2026-02-03 09:49:55,026 - __main__ - INFO - Generating correction for: subway_tier2_q1
+2026-02-03 09:50:12,507 - __main__ - INFO - Corrected: subway_tier2_q1
+2026-02-03 09:50:12,507 - __main__ - INFO - Generating correction for: skateboard_tier1_q3
+2026-02-03 09:50:32,471 - __main__ - INFO - Corrected: skateboard_tier1_q3
+2026-02-03 09:50:32,471 - __main__ - INFO - Generating correction for: ambulance_tier1_q2
+2026-02-03 09:50:51,715 - __main__ - INFO - Corrected: ambulance_tier1_q2
+2026-02-03 09:50:51,715 - __main__ - INFO - Generating correction for: police_car_tier1_q4
+2026-02-03 09:51:30,695 - __main__ - INFO - Corrected: police_car_tier1_q4
+2026-02-03 09:51:30,701 - __main__ - INFO - Saved corrected data to: .\ready\vehicle_corrected.json
+2026-02-03 09:51:30,702 - __main__ - INFO - Saved correction records to: .\ready\Vehicle_audit_problems_correctionRecords.json
+2026-02-03 09:51:30,702 - __main__ - INFO - Correction results for Vehicle_audit_problems.json:
+2026-02-03 09:51:30,703 - __main__ - INFO -   Corrected: 5
+2026-02-03 09:51:30,703 - __main__ - INFO -   Failed: 0
+2026-02-03 09:51:30,703 - __main__ - INFO -   Total problems: 5
+2026-02-03 09:51:30,703 - __main__ - INFO - All corrections complete!
+2026-02-03 09:51:30,704 - __main__ - INFO - Total corrected: 17
+2026-02-03 09:51:30,704 - __main__ - INFO - Total failed: 0
+2026-02-03 18:13:45,047 | INFO | 
+
+2026-02-03 18:13:46,050 | ERROR | File not found: ./raw/test
+2026-02-03 18:14:14,461 | INFO | 
+
+2026-02-03 18:14:15,521 | INFO | Starting audit for ./raw/test.json...
+2026-02-03 18:14:15,522 | INFO | Auditing entity: Dog
+2026-02-03 18:19:45,873 | INFO | Audit complete. No problems found for domain: ./raw/test.json
+2026-02-03 18:24:24,312 | INFO | 
+
+2026-02-03 18:24:25,324 | INFO | Please specify file with --audit_file or use --all-audits
+2026-02-03 18:26:47,167 | INFO | 
+
+2026-02-03 18:26:48,210 | INFO | Starting audit for ./raw/test.json...
+2026-02-03 18:26:48,210 | INFO | Auditing entity: Ice Cream
+2026-02-03 18:27:27,414 | WARNING | Question failed audit: Ice Cream - tier1 - ice_cream_tier1_q5
+2026-02-03 18:27:27,414 | WARNING |   Question: How many scoops can you get?
+2026-02-03 18:27:27,414 | WARNING |   Expected: one or two
+2026-02-03 18:27:27,414 | WARNING |   Child said: Three!
+2026-02-03 18:27:27,414 | WARNING |   Reason: INCORRECT - The child's answer "Three!" is a specific number that is outside the allowed options of "one or two" and does not contain the key words or main idea of the correct quantities.
+2026-02-03 18:27:56,394 | WARNING | Question failed audit: Ice Cream - tier2 - ice_cream_tier2_q5
+2026-02-03 18:27:56,394 | WARNING |   Question: What things are used to make ice cream?
+2026-02-03 18:27:56,394 | WARNING |   Expected: Ice cream is made with milk, cream, and sugar.
+2026-02-03 18:27:56,394 | WARNING |   Child said: Milk, sugar.
+2026-02-03 18:27:56,394 | WARNING |   Reason: INCORRECT - The child missed a key ingredient, "cream," which is fundamental to ice cream.
+2026-02-03 18:28:28,838 | INFO | Real-time saved 2 problems for entity: Ice Cream
+2026-02-03 18:28:28,838 | INFO | Audit complete. Total problems saved to: test_audit_problems.json
+2026-02-03 18:29:57,125 | INFO | 
+
+2026-02-03 18:29:57,697 | INFO | Correcting questions from: test_audit_problems.json
+2026-02-03 18:29:57,698 | INFO | Loaded 2 problems from test_audit_problems.json
+2026-02-03 18:29:57,698 | INFO | Loaded source data from ./raw/test.json
+2026-02-03 18:29:57,698 | INFO | Generating correction for: ice_cream_tier1_q5
+2026-02-03 18:30:21,245 | INFO | Corrected: ice_cream_tier1_q5
+2026-02-03 18:30:21,245 | INFO | Generating correction for: ice_cream_tier2_q5
+2026-02-03 18:30:45,050 | INFO | Corrected: ice_cream_tier2_q5
+2026-02-03 18:30:45,050 | INFO | Saved corrected data to: .\ready\test_corrected.json
+2026-02-03 18:30:45,050 | INFO | Saved correction records to: .\ready\test_audit_problems_correctionRecords.json
+2026-02-03 18:30:45,050 | INFO | Correction results for test_audit_problems.json:
+2026-02-03 18:30:45,050 | INFO |   Corrected: 2
+2026-02-03 18:30:45,050 | INFO |   Failed: 0
+2026-02-03 18:30:45,050 | INFO |   Total problems: 2
+2026-02-03 18:30:45,050 | INFO | All corrections complete!
+2026-02-03 18:30:45,051 | INFO | Total corrected: 2
+2026-02-04 16:01:10,091 | INFO | 
+2026-02-05 14:28:21,429 | INFO | 
+
+2026-02-05 14:28:22,199 | INFO | Loading existing FAISS index from ./KnowledgeBase\faiss_index
+2026-02-05 14:28:22,201 | INFO | Loading faiss with AVX512 support.
+2026-02-05 14:28:22,201 | INFO | Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-02-05 14:28:22,201 | INFO | Loading faiss with AVX2 support.
+2026-02-05 14:28:22,218 | INFO | Successfully loaded faiss with AVX2 support.
+2026-02-05 14:30:01,942 | INFO | 
+
+2026-02-05 14:30:02,687 | INFO | Loading existing FAISS index from ./KnowledgeBase\faiss_index
+2026-02-05 14:30:02,689 | INFO | Loading faiss with AVX512 support.
+2026-02-05 14:30:02,689 | INFO | Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-02-05 14:30:02,689 | INFO | Loading faiss with AVX2 support.
+2026-02-05 14:30:02,704 | INFO | Successfully loaded faiss with AVX2 support.
+2026-02-05 14:35:28,625 | INFO | 
+
+2026-02-05 14:35:29,355 | INFO | Loading existing FAISS index from ./KnowledgeBase\faiss_index
+2026-02-05 14:35:29,357 | INFO | Loading faiss with AVX512 support.
+2026-02-05 14:35:29,357 | INFO | Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-02-05 14:35:29,357 | INFO | Loading faiss with AVX2 support.
+2026-02-05 14:35:29,372 | INFO | Successfully loaded faiss with AVX2 support.
+2026-02-05 14:54:16,827 | INFO | 
+
+2026-02-05 14:54:17,579 | INFO | Building RAG index from PDFs...
+2026-02-05 14:54:30,241 | INFO | Loaded Wonder_Why01.PDF (321 pages)
+2026-02-05 14:54:30,263 | INFO | Created 2274 text chunks.
+2026-02-05 14:54:33,664 | INFO | First chunk embedding sample: [0.005392400082200766, -0.006416987162083387, -0.0009360877447761595, -0.054969776421785355, 0.022245384752750397]
+2026-02-05 14:56:05,506 | INFO | Loading faiss with AVX512 support.
+2026-02-05 14:56:05,507 | INFO | Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-02-05 14:56:05,507 | INFO | Loading faiss with AVX2 support.
+2026-02-05 14:56:05,522 | INFO | Successfully loaded faiss with AVX2 support.
+2026-02-05 14:56:05,801 | INFO | Index built and saved.
+2026-02-05 14:59:19,294 | INFO | 
+
+2026-02-05 14:59:20,050 | INFO | Loading existing FAISS index from ./KnowledgeBase\faiss_index
+2026-02-05 14:59:20,051 | INFO | Loading faiss with AVX512 support.
+2026-02-05 14:59:20,051 | INFO | Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-02-05 14:59:20,052 | INFO | Loading faiss with AVX2 support.
+2026-02-05 14:59:20,067 | INFO | Successfully loaded faiss with AVX2 support.
+2026-02-05 15:43:25,224 | INFO | 
+
+2026-02-05 15:43:25,960 | INFO | Loading existing FAISS index from ./KnowledgeBase\faiss_index
+2026-02-05 15:43:25,962 | INFO | Loading faiss with AVX512 support.
+2026-02-05 15:43:25,962 | INFO | Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-02-05 15:43:25,962 | INFO | Loading faiss with AVX2 support.
+2026-02-05 15:43:25,977 | INFO | Successfully loaded faiss with AVX2 support.
+2026-02-05 15:44:05,667 | INFO | 
+
+2026-02-05 15:44:06,397 | INFO | Loading existing FAISS index from ./KnowledgeBase\faiss_index
+2026-02-05 15:44:06,399 | INFO | Loading faiss with AVX512 support.
+2026-02-05 15:44:06,399 | INFO | Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-02-05 15:44:06,399 | INFO | Loading faiss with AVX2 support.
+2026-02-05 15:44:06,413 | INFO | Successfully loaded faiss with AVX2 support.
+2026-02-05 15:56:56,284 | INFO | 
+
+2026-02-05 15:57:14,085 | INFO | 
+
+2026-02-05 15:57:14,863 | INFO | Loading existing FAISS index from ./KnowledgeBase\faiss_index
+2026-02-05 15:57:14,866 | INFO | Loading faiss with AVX512 support.
+2026-02-05 15:57:14,866 | INFO | Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-02-05 15:57:14,866 | INFO | Loading faiss with AVX2 support.
+2026-02-05 15:57:14,883 | INFO | Successfully loaded faiss with AVX2 support.
+2026-02-05 15:57:52,243 | INFO | 
+
+2026-02-05 15:57:53,017 | INFO | Loading existing FAISS index from ./KnowledgeBase\faiss_index
+2026-02-05 15:57:53,017 | INFO | Loading faiss with AVX512 support.
+2026-02-05 15:57:53,018 | INFO | Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-02-05 15:57:53,018 | INFO | Loading faiss with AVX2 support.
+2026-02-05 15:57:53,033 | INFO | Successfully loaded faiss with AVX2 support.
+2026-02-05 15:58:01,003 | ERROR | Gemini rerank failed: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher Model `projects/elaborate-baton-480304-r8/locations/us-central1/publishers/google/models/gemini-1.5-flash` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions', 'status': 'NOT_FOUND'}}
+2026-02-05 15:58:45,059 | INFO | 
+
+2026-02-05 15:58:45,824 | INFO | Loading existing FAISS index from ./KnowledgeBase\faiss_index
+2026-02-05 15:58:45,825 | INFO | Loading faiss with AVX512 support.
+2026-02-05 15:58:45,826 | INFO | Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-02-05 15:58:45,826 | INFO | Loading faiss with AVX2 support.
+2026-02-05 15:58:45,842 | INFO | Successfully loaded faiss with AVX2 support.
+2026-02-05 15:59:05,304 | INFO | Reranked top 3 scores: [10.0, 9.5, 9.0]
+2026-02-05 16:18:14,348 | INFO | 
+
+2026-02-05 16:18:15,121 | INFO | Loading existing FAISS index from ./KnowledgeBase\faiss_index
+2026-02-05 16:18:15,123 | INFO | Loading faiss with AVX512 support.
+2026-02-05 16:18:15,123 | INFO | Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-02-05 16:18:15,123 | INFO | Loading faiss with AVX2 support.
+2026-02-05 16:18:15,138 | INFO | Successfully loaded faiss with AVX2 support.
+2026-02-05 16:21:16,125 | INFO | 
+
+2026-02-05 16:21:16,907 | INFO | Building RAG index from PDFs...
+2026-02-05 16:21:30,231 | INFO | Loaded Wonder_Why01.PDF (321 pages)
+2026-02-05 16:21:30,253 | INFO | Created 2234 text chunks.
+2026-02-05 16:23:03,705 | INFO | Loading faiss with AVX512 support.
+2026-02-05 16:23:03,705 | INFO | Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-02-05 16:23:03,705 | INFO | Loading faiss with AVX2 support.
+2026-02-05 16:23:03,740 | INFO | Successfully loaded faiss with AVX2 support.
+2026-02-05 16:23:04,019 | INFO | Index built and saved.
+2026-02-05 17:18:02,531 | INFO | 
+
+2026-02-05 17:18:03,292 | INFO | Loading existing FAISS index from ./KnowledgeBase\faiss_index
+2026-02-05 17:18:03,293 | INFO | Loading faiss with AVX512 support.
+2026-02-05 17:18:03,294 | INFO | Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-02-05 17:18:03,294 | INFO | Loading faiss with AVX2 support.
+2026-02-05 17:18:03,309 | INFO | Successfully loaded faiss with AVX2 support.
+2026-02-05 17:18:25,031 | INFO | 
+
+2026-02-05 17:18:25,823 | INFO | Loading existing FAISS index from ./KnowledgeBase\faiss_index
+2026-02-05 17:18:25,825 | INFO | Loading faiss with AVX512 support.
+2026-02-05 17:18:25,825 | INFO | Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-02-05 17:18:25,825 | INFO | Loading faiss with AVX2 support.
+2026-02-05 17:18:25,840 | INFO | Successfully loaded faiss with AVX2 support.

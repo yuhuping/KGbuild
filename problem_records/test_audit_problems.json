@@ -1,0 +1,26 @@
+[
+  {
+    "entity_name": "Ice Cream",
+    "entity_id": "food_ice_cream",
+    "tier": "tier1",
+    "question_id": "ice_cream_tier1_q5",
+    "question_text": "How many scoops can you get?",
+    "expected_answer": "one or two",
+    "child_answer": "Three!",
+    "fact": "You can get one or two scoops.",
+    "reason": "INCORRECT - The child's answer \"Three!\" is a specific number that is outside the allowed options of \"one or two\" and does not contain the key words or main idea of the correct quantities.",
+    "hint": "Let's count them on our hands."
+  },
+  {
+    "entity_name": "Ice Cream",
+    "entity_id": "food_ice_cream",
+    "tier": "tier2",
+    "question_id": "ice_cream_tier2_q5",
+    "question_text": "What things are used to make ice cream?",
+    "expected_answer": "Ice cream is made with milk, cream, and sugar.",
+    "child_answer": "Milk, sugar.",
+    "fact": "Ice cream is made with milk, cream, and sugar.",
+    "reason": "INCORRECT - The child missed a key ingredient, \"cream,\" which is fundamental to ice cream.",
+    "hint": "One comes from a cow and one makes things taste sweet."
+  }
+]

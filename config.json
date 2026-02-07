@@ -1,0 +1,7 @@
+{
+  "Domains": ["Animal", "Food", "Plant", "Vehicle"],
+  "Animal_entity": ["dog", "cat", "rabbit", "elephant", "lion", "tiger", "giraffe", "monkey", "panda", "cow", "horse", "sheep", "pig", "duck", "chicken", "bird","ant"],
+  "Food_entity": ["apple", "banana", "carrot", "egg", "bread", "milk", "strawberry", "rice", "noodles", "fish", "watermelon", "cake", "ice cream", "tomato", "corn", "dumpling"],
+  "Plant_entity": ["tree", "flower", "grass", "sunflower", "rose", "bamboo", "mushroom", "cactus", "lotus flower", "dandelion", "pine tree"],
+  "Vehicle_entity": ["car", "bus", "bicycle", "train", "plane", "boat", "motorcycle", "subway", "truck", "helicopter", "streetcar", "scooter", "skateboard", "ambulance", "police car", "fire engine", "taxi", "ferry"]
+}

@@ -1,0 +1,4442 @@
+[
+  {
+    "id": "animals_dog",
+    "name": "Dog",
+    "aliases": [
+      "pet",
+      "doggie",
+      "pooch",
+      "puppy"
+    ],
+    "domain": "animals",
+    "category": [
+      "animal",
+      "mammal",
+      "pet"
+    ],
+    "visual_features": {
+      "colors": [
+        "brown",
+        "black",
+        "white",
+        "gray",
+        "yellow",
+        "spotted"
+      ],
+      "shapes": [
+        "head",
+        "long body",
+        "four legs",
+        "tail",
+        "ears"
+      ],
+      "size": "Comes in small, medium, and big sizes",
+      "textures": [
+        "furry",
+        "soft",
+        "fluffy",
+        "smooth",
+        "curly"
+      ],
+      "distinctive_parts": [
+        "wagging tail",
+        "wet nose",
+        "paws with pads",
+        "floppy or pointy ears",
+        "tongue that hangs out"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look! It is a dog.",
+        "Let's learn about a dog.",
+        "Do you know this friend?",
+        "This is a furry pal.",
+        "Here is a cute dog."
+      ],
+      "facts": [
+        {
+          "id": "dog_tier1_f1",
+          "text": "A dog has four legs.",
+          "category": "body",
+          "wonder_score": 1
+        },
+        {
+          "id": "dog_tier1_f2",
+          "text": "A dog has soft fur.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "dog_tier1_f3",
+          "text": "A dog can say 'woof woof'.",
+          "category": "sound",
+          "wonder_score": 3
+        },
+        {
+          "id": "dog_tier1_f4",
+          "text": "A dog has one long tail.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "dog_tier1_f5",
+          "text": "A dog has two big ears.",
+          "category": "body",
+          "wonder_score": 1
+        }
+      ],
+      "questions": [
+        {
+          "id": "dog_tier1_q1",
+          "text": "How many legs does a dog have?",
+          "type": "number",
+          "expected_answer": "Four",
+          "hint": "Count the parts it stands on."
+        },
+        {
+          "id": "dog_tier1_q2",
+          "text": "What does a dog's fur feel like?",
+          "type": "text",
+          "expected_answer": "Soft",
+          "hint": "It feels nice to pet the dog."
+        },
+        {
+          "id": "dog_tier1_q3",
+          "text": "What sound does a dog make?",
+          "type": "text",
+          "expected_answer": "Woof woof",
+          "hint": "It is a loud sound it makes."
+        },
+        {
+          "id": "dog_tier1_q4",
+          "text": "What does a dog wag on its back?",
+          "type": "text",
+          "expected_answer": "One long tail",
+          "hint": "It moves this part when it is happy."
+        },
+        {
+          "id": "dog_tier1_q5",
+          "text": "How many ears does a dog have?",
+          "type": "number",
+          "expected_answer": "Two",
+          "hint": "They are on top of its head."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "A dog is a furry animal that can be a great friend.",
+        "Let's learn all about the animal called a dog.",
+        "Many people have a dog as a pet in their home.",
+        "A baby dog is called a puppy, and it is very small.",
+        "Dogs are fun and playful pets that love people."
+      ],
+      "facts": [
+        {
+          "id": "dog_tier2_f1",
+          "text": "A dog makes a sound like 'woof woof' or 'bark'.",
+          "category": "sound",
+          "wonder_score": 3
+        },
+        {
+          "id": "dog_tier2_f2",
+          "text": "A dog wags its tail back and forth when it is happy.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "dog_tier2_f3",
+          "text": "Some dogs are great helpers and have special jobs to do.",
+          "category": "function",
+          "wonder_score": 5
+        },
+        {
+          "id": "dog_tier2_f4",
+          "text": "A dog has a super nose that can smell so many things.",
+          "category": "ability",
+          "wonder_score": 4
+        },
+        {
+          "id": "dog_tier2_f5",
+          "text": "Most dogs have four legs and are covered with soft fur.",
+          "category": "appearance",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "dog_tier2_q1",
+          "text": "What sound does a dog make when it wants to talk?",
+          "type": "open_ended",
+          "expected_answer": "Woof woof or bark",
+          "hint": "It's a loud noise you might hear at the park."
+        },
+        {
+          "id": "dog_tier2_q2",
+          "text": "What does a happy dog do with its tail?",
+          "type": "open_ended",
+          "expected_answer": "It wags its tail.",
+          "hint": "Look at the back part of the dog's body."
+        },
+        {
+          "id": "dog_tier2_q3",
+          "text": "Besides being pets, what can some dogs be?",
+          "type": "open_ended",
+          "expected_answer": "Helpers",
+          "hint": "They do special work to help people every day."
+        },
+        {
+          "id": "dog_tier2_q4",
+          "text": "What part of a dog is super good at smelling things?",
+          "type": "open_ended",
+          "expected_answer": "Its nose",
+          "hint": "It is on the front of its face and is often wet."
+        },
+        {
+          "id": "dog_tier2_q5",
+          "text": "What is a dog's body covered with?",
+          "type": "open_ended",
+          "expected_answer": "Soft fur",
+          "hint": "It keeps them warm and is nice to pet."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Dogs are amazing animals that have been our friends for a long time.",
+        "Have you ever wondered why your dog wags its tail all the time?",
+        "Let's explore some fun and surprising facts about our furry dog pals.",
+        "Dogs come in many different shapes and sizes, from big to small.",
+        "Did you know that a dog's sense of smell is incredibly powerful?"
+      ],
+      "facts": [
+        {
+          "id": "dog_tier3_f1",
+          "text": "Dogs wag their tails to show different feelings like happiness or excitement.",
+          "category": "behavior",
+          "wonder_score": 3
+        },
+        {
+          "id": "dog_tier3_f2",
+          "text": "The very first dogs were wild wolves that became friends with people.",
+          "category": "relationship",
+          "wonder_score": 5
+        },
+        {
+          "id": "dog_tier3_f3",
+          "text": "A dog's wet nose helps it to smell things from far away.",
+          "category": "ability",
+          "wonder_score": 4
+        },
+        {
+          "id": "dog_tier3_f4",
+          "text": "When dogs sleep, they can have dreams just like you do.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "dog_tier3_f5",
+          "text": "A dog's nose print is special, and no two are ever the same.",
+          "category": "body",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "dog_tier3_q1",
+          "text": "Why do dogs wag their tails?",
+          "type": "direct",
+          "expected_answer": "To show their feelings.",
+          "hint": "Think about how you show that you are happy or excited."
+        },
+        {
+          "id": "dog_tier3_q2",
+          "text": "What wild animal became the first dog to be friends with people?",
+          "type": "direct",
+          "expected_answer": "Wild wolves.",
+          "hint": "This animal lives in a pack and sometimes howls at the moon."
+        },
+        {
+          "id": "dog_tier3_q3",
+          "text": "How does a dog's wet nose help it?",
+          "type": "direct",
+          "expected_answer": "It helps them smell better.",
+          "hint": "It has to do with one of their five senses."
+        },
+        {
+          "id": "dog_tier3_q4",
+          "text": "What can happen when a dog is sleeping, just like with people?",
+          "type": "direct",
+          "expected_answer": "They can have dreams.",
+          "hint": "It's something that happens in your mind when you are asleep."
+        },
+        {
+          "id": "dog_tier3_q5",
+          "text": "What part of a dog is unique, just like a person's fingerprint?",
+          "type": "direct",
+          "expected_answer": "Its nose print.",
+          "hint": "It's the part of the dog that is often wet and used for smelling."
+        }
+      ]
+    }
+  },
+  {
+    "id": "animals_cat",
+    "name": "Cat",
+    "aliases": [
+      "pussycat",
+      "kitty",
+      "kitten",
+      "kitty-cat"
+    ],
+    "domain": "animals",
+    "category": [
+      "animal",
+      "mammal",
+      "pet"
+    ],
+    "visual_features": {
+      "colors": [
+        "black",
+        "white",
+        "orange",
+        "grey",
+        "brown",
+        "tan"
+      ],
+      "shapes": [
+        "pointy ears",
+        "long tail",
+        "round head",
+        "four legs",
+        "small nose"
+      ],
+      "size": "Small to medium, can sit on your lap",
+      "textures": [
+        "soft fur",
+        "fluffy fur",
+        "rough tongue",
+        "wet nose"
+      ],
+      "distinctive_parts": [
+        "whiskers",
+        "paws",
+        "sharp claws",
+        "cat eyes"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Do you know about cats?",
+        "Let's learn all about cats.",
+        "Look, it is a small cat!",
+        "A cat is a fun, cute pet.",
+        "Here is a soft, warm cat."
+      ],
+      "facts": [
+        {
+          "id": "cat_tier1_f1",
+          "text": "A cat has four short legs.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "cat_tier1_f2",
+          "text": "A cat has two pointy ears.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "cat_tier1_f3",
+          "text": "Cats have very soft, warm fur.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "cat_tier1_f4",
+          "text": "A happy cat makes a purr sound.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "cat_tier1_f5",
+          "text": "Cats like to sleep in the sun.",
+          "category": "behavior",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "cat_tier1_q1",
+          "text": "How many legs does a cat have?",
+          "type": "open_ended",
+          "expected_answer": "four",
+          "hint": "Let's count them. One, two, three..."
+        },
+        {
+          "id": "cat_tier1_q2",
+          "text": "What shape are a cat's ears?",
+          "type": "open_ended",
+          "expected_answer": "pointy",
+          "hint": "They look like little triangles on its head."
+        },
+        {
+          "id": "cat_tier1_q3",
+          "text": "How does a cat's fur feel?",
+          "type": "open_ended",
+          "expected_answer": "soft and warm",
+          "hint": "It feels nice to pet a cat."
+        },
+        {
+          "id": "cat_tier1_q4",
+          "text": "What sound does a happy cat make?",
+          "type": "open_ended",
+          "expected_answer": "purr",
+          "hint": "It is a low, soft rumble sound."
+        },
+        {
+          "id": "cat_tier1_q5",
+          "text": "Where do cats like to take a nap?",
+          "type": "open_ended",
+          "expected_answer": "in the sun",
+          "hint": "They like to find a nice warm spot to rest."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn about the animal called a cat.",
+        "A cat is a small pet that can live in our house.",
+        "Do you want to know some fun things about cats?",
+        "A cat is a furry friend with a very long tail.",
+        "Let's see what the furry cat does all day."
+      ],
+      "facts": [
+        {
+          "id": "cat_tier2_f1",
+          "text": "A cat has soft fur and a very long tail.",
+          "category": "appearance",
+          "wonder_score": 1
+        },
+        {
+          "id": "cat_tier2_f2",
+          "text": "A happy cat makes a soft rumbling sound called a purr.",
+          "category": "sound",
+          "wonder_score": 3
+        },
+        {
+          "id": "cat_tier2_f3",
+          "text": "Cats like to sleep a lot, often in a sunny spot.",
+          "category": "behavior",
+          "wonder_score": 2
+        },
+        {
+          "id": "cat_tier2_f4",
+          "text": "Many people keep cats as friendly pets in their homes.",
+          "category": "relationship",
+          "wonder_score": 1
+        },
+        {
+          "id": "cat_tier2_f5",
+          "text": "Cats can jump very high, much higher than a small dog.",
+          "category": "ability",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "cat_tier2_q1",
+          "text": "What two things does a cat's body have?",
+          "type": "",
+          "expected_answer": "Soft fur and a very long tail",
+          "hint": "Think about what you feel when you pet a cat."
+        },
+        {
+          "id": "cat_tier2_q2",
+          "text": "What special sound does a happy cat make?",
+          "type": "",
+          "expected_answer": "A soft rumbling sound called a purr",
+          "hint": "It is a low, vibrating noise they make when they are happy."
+        },
+        {
+          "id": "cat_tier2_q3",
+          "text": "What do cats like to do a lot in a sunny spot?",
+          "type": "",
+          "expected_answer": "Sleep a lot",
+          "hint": "It is something you do in your bed every night."
+        },
+        {
+          "id": "cat_tier2_q4",
+          "text": "Why do many people keep cats in their homes?",
+          "type": "",
+          "expected_answer": "As friendly pets",
+          "hint": "They are good companions and part of the family."
+        },
+        {
+          "id": "cat_tier2_q5",
+          "text": "What can a cat do much better than a small dog?",
+          "type": "",
+          "expected_answer": "Jump very high",
+          "hint": "It is how they get onto a high fence or a shelf."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Let's learn some amazing things about our furry friends, cats!",
+        "Did you know that cats are very interesting and playful animals?",
+        "Many people love having a friendly and cuddly cat in their home.",
+        "Cats are cute pets that have some very special skills.",
+        "Explore the wonderful world of cats and their amazing abilities!"
+      ],
+      "facts": [
+        {
+          "id": "cat_tier3_f1",
+          "text": "Cats often purr to show they are feeling happy and comfortable.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "cat_tier3_f2",
+          "text": "A cat's whiskers help it feel if it can fit into small spaces.",
+          "category": "function",
+          "wonder_score": 5
+        },
+        {
+          "id": "cat_tier3_f3",
+          "text": "Many years ago, people in ancient Egypt thought cats were very special.",
+          "category": "relationship",
+          "wonder_score": 4
+        },
+        {
+          "id": "cat_tier3_f4",
+          "text": "Cats use their rough tongues like a comb to keep their fur clean.",
+          "category": "behavior",
+          "wonder_score": 3
+        },
+        {
+          "id": "cat_tier3_f5",
+          "text": "Cats are great at balancing and often land on their feet when they fall.",
+          "category": "ability",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "cat_tier3_q1",
+          "text": "Why do cats often make a soft, rumbling sound called a purr?",
+          "type": "knowledge_check",
+          "expected_answer": "To show they are feeling happy and comfortable.",
+          "hint": "Think about how you might feel when a cat sits on your lap and purrs."
+        },
+        {
+          "id": "cat_tier3_q2",
+          "text": "What special job do a cat's long whiskers have?",
+          "type": "knowledge_check",
+          "expected_answer": "They help it feel if it can fit into small spaces.",
+          "hint": "It's like having tiny feelers on its face to measure an opening."
+        },
+        {
+          "id": "cat_tier3_q3",
+          "text": "In which ancient place did people think cats were very special?",
+          "type": "knowledge_check",
+          "expected_answer": "Ancient Egypt.",
+          "hint": "It's a country in Africa that is famous for its large pyramids."
+        },
+        {
+          "id": "cat_tier3_q4",
+          "text": "What does a cat use like a comb to keep its fur all clean?",
+          "type": "knowledge_check",
+          "expected_answer": "Its rough tongue.",
+          "hint": "It is something the cat uses to lick itself all over."
+        },
+        {
+          "id": "cat_tier3_q5",
+          "text": "What are cats famous for doing when they fall from a high place?",
+          "type": "knowledge_check",
+          "expected_answer": "They often land on their feet.",
+          "hint": "This special skill has to do with their amazing sense of balance."
+        }
+      ]
+    }
+  },
+  {
+    "id": "animals_rabbit",
+    "name": "Rabbit",
+    "aliases": [
+      "bunny",
+      "bun-bun",
+      "hare",
+      "cottontail"
+    ],
+    "domain": "animals",
+    "category": [
+      "animal",
+      "mammal",
+      "pet",
+      "woodland animal"
+    ],
+    "visual_features": {
+      "colors": [
+        "white",
+        "brown",
+        "gray",
+        "black"
+      ],
+      "shapes": [
+        "long ears",
+        "round body",
+        "small nose",
+        "puffy tail"
+      ],
+      "size": "small, about the size of a cat",
+      "textures": [
+        "soft",
+        "fluffy",
+        "furry"
+      ],
+      "distinctive_parts": [
+        "long ears that stand up",
+        "a twitching nose",
+        "a small, round, fluffy tail",
+        "big back feet for hopping"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look, a cute rabbit!",
+        "This is a small rabbit.",
+        "Do you see the rabbit?",
+        "Let's learn about a rabbit.",
+        "Say hi to the rabbit."
+      ],
+      "facts": [
+        {
+          "id": "rabbit_tier1_f1",
+          "text": "A rabbit has two long ears.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "rabbit_tier1_f2",
+          "text": "Rabbits have very soft fur.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "rabbit_tier1_f3",
+          "text": "A rabbit can jump very high.",
+          "category": "ability",
+          "wonder_score": 5
+        },
+        {
+          "id": "rabbit_tier1_f4",
+          "text": "Rabbits like to eat carrots.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "rabbit_tier1_f5",
+          "text": "A rabbit has a fluffy tail.",
+          "category": "body",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "rabbit_tier1_q1",
+          "text": "How many long ears does it have?",
+          "type": "",
+          "expected_answer": "Two",
+          "hint": "Count them on its head."
+        },
+        {
+          "id": "rabbit_tier1_q2",
+          "text": "What does its fur feel like?",
+          "type": "",
+          "expected_answer": "Soft",
+          "hint": "It feels nice to pet."
+        },
+        {
+          "id": "rabbit_tier1_q3",
+          "text": "What can a rabbit do with its legs?",
+          "type": "",
+          "expected_answer": "Jump high",
+          "hint": "Boing, boing!"
+        },
+        {
+          "id": "rabbit_tier1_q4",
+          "text": "What food does a rabbit like?",
+          "type": "",
+          "expected_answer": "Carrots",
+          "hint": "It is a long, orange food."
+        },
+        {
+          "id": "rabbit_tier1_q5",
+          "text": "What is its small tail like?",
+          "type": "",
+          "expected_answer": "Fluffy",
+          "hint": "It looks like a small puff."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn all about the cute, fluffy rabbit.",
+        "Do you want to know about the hopping rabbit?",
+        "A rabbit is a small animal with long ears.",
+        "This animal loves to eat carrots and hay.",
+        "Let's see what a rabbit does all day long."
+      ],
+      "facts": [
+        {
+          "id": "rabbit_tier2_f1",
+          "text": "A rabbit has very long ears to hear well.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "rabbit_tier2_f2",
+          "text": "Rabbits dig holes in the ground to live in.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "rabbit_tier2_f3",
+          "text": "A rabbit can hop very high and very fast.",
+          "category": "ability",
+          "wonder_score": 5
+        },
+        {
+          "id": "rabbit_tier2_f4",
+          "text": "Rabbits have soft fur that can be many colors.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "rabbit_tier2_f5",
+          "text": "A baby rabbit is called a kit or a kitten.",
+          "category": "relationship",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "rabbit_tier2_q1",
+          "text": "What part of a rabbit's body is very long?",
+          "type": "text",
+          "expected_answer": "its ears",
+          "hint": "They use this part of their body to listen."
+        },
+        {
+          "id": "rabbit_tier2_q2",
+          "text": "Where do rabbits make their homes?",
+          "type": "text",
+          "expected_answer": "in holes in the ground",
+          "hint": "They dig to make a safe and cozy place."
+        },
+        {
+          "id": "rabbit_tier2_q3",
+          "text": "How does a rabbit move around so fast?",
+          "type": "text",
+          "expected_answer": "it can hop",
+          "hint": "It jumps with its strong back legs."
+        },
+        {
+          "id": "rabbit_tier2_q4",
+          "text": "What does a rabbit's fur feel like?",
+          "type": "text",
+          "expected_answer": "soft",
+          "hint": "It is nice and warm to pet a rabbit."
+        },
+        {
+          "id": "rabbit_tier2_q5",
+          "text": "What is the special name for a baby rabbit?",
+          "type": "text",
+          "expected_answer": "a kit",
+          "hint": "It is a very short and cute name."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Meet the rabbit, a furry friend with long ears and a twitchy nose.",
+        "Did you know rabbits are found all over the world in many places?",
+        "Let's learn about the quick and quiet animal we call the rabbit.",
+        "Rabbits are playful animals that love to hop and nibble on tasty plants.",
+        "What has big ears and a fluffy tail and loves to eat carrots? A rabbit!"
+      ],
+      "facts": [
+        {
+          "id": "rabbit_tier3_f1",
+          "text": "A rabbit's long ears help it hear very well to stay safe from danger.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "rabbit_tier3_f2",
+          "text": "Rabbits dig homes called burrows underground to stay safe and warm.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "rabbit_tier3_f3",
+          "text": "A rabbit's front teeth never stop growing throughout its entire life.",
+          "category": "body",
+          "wonder_score": 5
+        },
+        {
+          "id": "rabbit_tier3_f4",
+          "text": "When a rabbit is happy, it does a joyful jump and twist called a binky.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "rabbit_tier3_f5",
+          "text": "A rabbit's fluffy white tail can be used to signal danger to other rabbits.",
+          "category": "function",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "rabbit_tier3_q1",
+          "text": "What body part helps a rabbit hear sounds from far away?",
+          "type": "open_ended",
+          "expected_answer": "Its long ears",
+          "hint": "They are big and sit on top of the rabbit's head."
+        },
+        {
+          "id": "rabbit_tier3_q2",
+          "text": "What is the name of the underground home that a rabbit digs?",
+          "type": "open_ended",
+          "expected_answer": "A burrow",
+          "hint": "It sounds a little like the word 'borrow'."
+        },
+        {
+          "id": "rabbit_tier3_q3",
+          "text": "Which part of a rabbit's body keeps growing for its whole life?",
+          "type": "open_ended",
+          "expected_answer": "Its front teeth",
+          "hint": "They use these to chew on carrots and other hard foods."
+        },
+        {
+          "id": "rabbit_tier3_q4",
+          "text": "What is the special name for a rabbit's happy jump?",
+          "type": "open_ended",
+          "expected_answer": "A binky",
+          "hint": "It's a funny word that starts with the letter 'B'."
+        },
+        {
+          "id": "rabbit_tier3_q5",
+          "text": "How can a rabbit's tail help other rabbits?",
+          "type": "open_ended",
+          "expected_answer": "It can signal danger.",
+          "hint": "Think about what a bright flash of white might mean to another animal."
+        }
+      ]
+    }
+  },
+  {
+    "id": "animals_elephant",
+    "name": "Elephant",
+    "aliases": [
+      "gentle giant",
+      "jumbo",
+      "elly"
+    ],
+    "domain": "animals",
+    "category": [
+      "animal",
+      "mammal",
+      "wild animal",
+      "jungle animal"
+    ],
+    "visual_features": {
+      "colors": [
+        "gray",
+        "brown"
+      ],
+      "shapes": [
+        "round body",
+        "thick legs",
+        "long trunk",
+        "big ears",
+        "small tail"
+      ],
+      "size": "very big, much taller than a grown-up",
+      "textures": [
+        "wrinkly",
+        "rough",
+        "bumpy"
+      ],
+      "distinctive_parts": [
+        "long trunk",
+        "big floppy ears",
+        "white tusks",
+        "wrinkly gray skin"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look at the big elephant!",
+        "Do you see the elephant?",
+        "This is a big, big elephant.",
+        "Let's learn about the elephant.",
+        "Wow, what a big elephant!"
+      ],
+      "facts": [
+        {
+          "id": "elephant_tier1_f1",
+          "text": "An elephant has a long nose.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "elephant_tier1_f2",
+          "text": "An elephant is big and gray.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "elephant_tier1_f3",
+          "text": "An elephant has four big legs.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "elephant_tier1_f4",
+          "text": "An elephant has big, wide ears.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "elephant_tier1_f5",
+          "text": "An elephant makes a loud sound.",
+          "category": "sound",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "elephant_tier1_q1",
+          "text": "What does an elephant have that is long?",
+          "type": "text",
+          "expected_answer": "a long nose",
+          "hint": "It uses it to pick up food."
+        },
+        {
+          "id": "elephant_tier1_q2",
+          "text": "What color is an elephant?",
+          "type": "text",
+          "expected_answer": "gray",
+          "hint": "It is big and this color."
+        },
+        {
+          "id": "elephant_tier1_q3",
+          "text": "How many legs does an elephant have?",
+          "type": "text",
+          "expected_answer": "four",
+          "hint": "One, two, three, ___."
+        },
+        {
+          "id": "elephant_tier1_q4",
+          "text": "What does an elephant have that are big and wide?",
+          "type": "text",
+          "expected_answer": "ears",
+          "hint": "They are on the side of its head."
+        },
+        {
+          "id": "elephant_tier1_q5",
+          "text": "What kind of sound does an elephant make?",
+          "type": "text",
+          "expected_answer": "a loud sound",
+          "hint": "It is not a quiet sound."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Have you seen an animal with a very long nose?",
+        "Let's learn about the big and gentle elephant.",
+        "This is an elephant, the largest animal on land.",
+        "Elephants are smart animals with very big ears.",
+        "What do you know about the amazing elephant?"
+      ],
+      "facts": [
+        {
+          "id": "elephant_tier2_f1",
+          "text": "An elephant uses its long trunk to pick up food.",
+          "category": "function",
+          "wonder_score": 5
+        },
+        {
+          "id": "elephant_tier2_f2",
+          "text": "The elephant is the biggest animal that lives on land.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "elephant_tier2_f3",
+          "text": "Elephants have big, floppy ears that help them stay cool.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "elephant_tier2_f4",
+          "text": "An elephant can make a very loud sound like a trumpet.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "elephant_tier2_f5",
+          "text": "Elephants love to play in water and roll in the mud.",
+          "category": "behavior",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "elephant_tier2_q1",
+          "text": "What does an elephant use its long trunk to do?",
+          "type": "open_ended",
+          "expected_answer": "It uses its trunk to pick up food.",
+          "hint": "Think about how it grabs its snacks."
+        },
+        {
+          "id": "elephant_tier2_q2",
+          "text": "Is the elephant a small or a very big animal?",
+          "type": "open_ended",
+          "expected_answer": "It is the biggest animal that lives on land.",
+          "hint": "It is larger than any other land animal."
+        },
+        {
+          "id": "elephant_tier2_q3",
+          "text": "What body part helps an elephant to stay cool?",
+          "type": "open_ended",
+          "expected_answer": "Its big, floppy ears help it stay cool.",
+          "hint": "It is something on its head that can flap."
+        },
+        {
+          "id": "elephant_tier2_q4",
+          "text": "What loud sound does an elephant make?",
+          "type": "open_ended",
+          "expected_answer": "It makes a sound like a trumpet.",
+          "hint": "It sounds like a loud musical instrument."
+        },
+        {
+          "id": "elephant_tier2_q5",
+          "text": "Where do elephants love to play and get messy?",
+          "type": "open_ended",
+          "expected_answer": "They love to play in water and roll in the mud.",
+          "hint": "Think about a place that is wet and dirty."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Did you know elephants are the largest animals that live on land?",
+        "Imagine an animal with a nose that works just like a hand!",
+        "Let's learn about the gentle giants with big ears and long trunks.",
+        "Have you ever wondered why elephants have such big, floppy ears?",
+        "These amazing animals live in families and take good care of each other."
+      ],
+      "facts": [
+        {
+          "id": "elephant_tier3_f1",
+          "text": "An elephant's trunk can pick up a tiny peanut or a heavy log.",
+          "category": "function",
+          "wonder_score": 5
+        },
+        {
+          "id": "elephant_tier3_f2",
+          "text": "Big, floppy elephant ears help them to stay cool in the hot sun.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "elephant_tier3_f3",
+          "text": "Elephants live in family groups called herds, led by the oldest female.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "elephant_tier3_f4",
+          "text": "Elephant tusks are actually very long teeth that keep growing their whole life.",
+          "category": "body",
+          "wonder_score": 5
+        },
+        {
+          "id": "elephant_tier3_f5",
+          "text": "Elephants make a low rumbling sound that others feel through their feet.",
+          "category": "ability",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "elephant_tier3_q1",
+          "text": "What are some of the different things an elephant's trunk can pick up?",
+          "type": "open_ended",
+          "expected_answer": "It can pick up something small like a peanut or something big like a log.",
+          "hint": "Think about how it can be both gentle and very strong."
+        },
+        {
+          "id": "elephant_tier3_q2",
+          "text": "How do an elephant's big ears help it on a hot day?",
+          "type": "open_ended",
+          "expected_answer": "The big, floppy ears help them to stay cool.",
+          "hint": "It is like having two personal fans attached to your head."
+        },
+        {
+          "id": "elephant_tier3_q3",
+          "text": "Who is the leader of an elephant family group, called a herd?",
+          "type": "open_ended",
+          "expected_answer": "The oldest female leads the herd.",
+          "hint": "The leader is a wise grown-up who has been around the longest."
+        },
+        {
+          "id": "elephant_tier3_q4",
+          "text": "What are an elephant's long tusks actually made of?",
+          "type": "open_ended",
+          "expected_answer": "They are actually very long teeth.",
+          "hint": "They are not horns; they grow from inside the elephant's mouth."
+        },
+        {
+          "id": "elephant_tier3_q5",
+          "text": "How can elephants 'hear' a friend who is very far away?",
+          "type": "open_ended",
+          "expected_answer": "They feel a low rumbling sound through their feet.",
+          "hint": "They use a special sound that travels through the ground, not just the air."
+        }
+      ]
+    }
+  },
+  {
+    "id": "animals_lion",
+    "name": "Lion",
+    "aliases": [
+      "big cat",
+      "king of the jungle",
+      "king of beasts",
+      "lioness"
+    ],
+    "domain": "animals",
+    "category": [
+      "animal",
+      "mammal",
+      "big cat",
+      "wild animal"
+    ],
+    "visual_features": {
+      "colors": [
+        "yellow",
+        "brown",
+        "tan",
+        "gold"
+      ],
+      "shapes": [
+        "long body",
+        "four legs",
+        "round head",
+        "long tail"
+      ],
+      "size": "Very big, bigger than a grown-up",
+      "textures": [
+        "furry",
+        "hairy",
+        "fluffy mane"
+      ],
+      "distinctive_parts": [
+        "big hairy mane (on boy lions)",
+        "sharp teeth",
+        "sharp claws",
+        "tail with a fluffy end",
+        "whiskers"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look, it's a big lion.",
+        "Do you see the strong lion?",
+        "Here comes a furry lion.",
+        "This is a big, big cat.",
+        "What does the lion say?"
+      ],
+      "facts": [
+        {
+          "id": "lion_tier1_f1",
+          "text": "The lion has big hair.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "lion_tier1_f2",
+          "text": "The lion says ROAR out loud.",
+          "category": "sound",
+          "wonder_score": 5
+        },
+        {
+          "id": "lion_tier1_f3",
+          "text": "A lion has one, two, three, four legs.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "lion_tier1_f4",
+          "text": "The lion has brown fur.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "lion_tier1_f5",
+          "text": "A baby lion is a cub.",
+          "category": "relationship",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "lion_tier1_q1",
+          "text": "What does the lion have on its head?",
+          "type": "open-ended",
+          "expected_answer": "Big hair",
+          "hint": "It is on top of its head."
+        },
+        {
+          "id": "lion_tier1_q2",
+          "text": "What sound does a lion make?",
+          "type": "open-ended",
+          "expected_answer": "ROAR",
+          "hint": "It is a very loud sound."
+        },
+        {
+          "id": "lion_tier1_q3",
+          "text": "How many legs does a lion have?",
+          "type": "open-ended",
+          "expected_answer": "Four",
+          "hint": "Count them: one, two, three..."
+        },
+        {
+          "id": "lion_tier1_q4",
+          "text": "What color is the lion's fur?",
+          "type": "open-ended",
+          "expected_answer": "Brown",
+          "hint": "It is the color of dirt."
+        },
+        {
+          "id": "lion_tier1_q5",
+          "text": "A baby lion is a cub. A baby lion is a...?",
+          "type": "open-ended",
+          "expected_answer": "Cub",
+          "hint": "It is a small baby cat."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn all about the big cat called a lion.",
+        "Do you know what a lion looks and sounds like?",
+        "A lion is a strong animal that lives in Africa.",
+        "Have you ever seen a real lion at the zoo?",
+        "Lions are often called the king of the jungle."
+      ],
+      "facts": [
+        {
+          "id": "lion_tier2_f1",
+          "text": "A male lion has a big, furry mane around his neck.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "lion_tier2_f2",
+          "text": "Lions can make a very loud sound called a roar.",
+          "category": "sound",
+          "wonder_score": 5
+        },
+        {
+          "id": "lion_tier2_f3",
+          "text": "A group of lions that live together is called a pride.",
+          "category": "relationship",
+          "wonder_score": 3
+        },
+        {
+          "id": "lion_tier2_f4",
+          "text": "Baby lions are called cubs and they love to play.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "lion_tier2_f5",
+          "text": "The lion is a very big cat, bigger than a pet cat.",
+          "category": "fact",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "lion_tier2_q1",
+          "text": "What does a male lion have around its big, furry neck?",
+          "type": "completion",
+          "expected_answer": "A mane",
+          "hint": "It is like a big fluffy scarf made out of hair."
+        },
+        {
+          "id": "lion_tier2_q2",
+          "text": "What is the very loud sound that a lion makes?",
+          "type": "completion",
+          "expected_answer": "A roar",
+          "hint": "It starts with the letter 'R'."
+        },
+        {
+          "id": "lion_tier2_q3",
+          "text": "What is a group of lions that live together called?",
+          "type": "completion",
+          "expected_answer": "A pride",
+          "hint": "This word rhymes with 'ride'."
+        },
+        {
+          "id": "lion_tier2_q4",
+          "text": "What are the baby lions called?",
+          "type": "completion",
+          "expected_answer": "Cubs",
+          "hint": "A baby bear is also called this."
+        },
+        {
+          "id": "lion_tier2_q5",
+          "text": "Is a lion bigger or smaller than a pet cat at home?",
+          "type": "completion",
+          "expected_answer": "Bigger",
+          "hint": "Lions are one of the biggest cats in the whole world."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Meet the lion, a big cat often called the king of the beasts.",
+        "Did you know lions are the only cats that live in big family groups?",
+        "Imagine hearing a huge roar that travels for miles; that's a lion!",
+        "These big, golden cats live on the grassy plains and savannas of Africa.",
+        "Lions are powerful animals with sharp claws and very strong jaws."
+      ],
+      "facts": [
+        {
+          "id": "lion_tier3_f1",
+          "text": "Male lions grow a big, fluffy mane of hair around their necks.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "lion_tier3_f2",
+          "text": "Lions are social and live together in family groups called prides.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "lion_tier3_f3",
+          "text": "The female lions, called lionesses, do most of the hunting for the pride.",
+          "category": "function",
+          "wonder_score": 5
+        },
+        {
+          "id": "lion_tier3_f4",
+          "text": "A lion's loud roar is used to talk to other lions from far away.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "lion_tier3_f5",
+          "text": "A lion's long tail has a special dark tuft of hair on the end.",
+          "category": "body",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "lion_tier3_q1",
+          "text": "What special hair do male lions have that female lions do not?",
+          "type": "open_ended",
+          "expected_answer": "A big, fluffy mane",
+          "hint": "It is the hair that grows all around their face and neck."
+        },
+        {
+          "id": "lion_tier3_q2",
+          "text": "What is the name for the family groups that lions live in?",
+          "type": "open_ended",
+          "expected_answer": "Prides",
+          "hint": "It sounds like a word that means you feel proud of something."
+        },
+        {
+          "id": "lion_tier3_q3",
+          "text": "Who is responsible for doing most of the hunting in a lion pride?",
+          "type": "open_ended",
+          "expected_answer": "The female lions, or lionesses",
+          "hint": "It's not the male lions with the big, fluffy manes."
+        },
+        {
+          "id": "lion_tier3_q4",
+          "text": "Why do lions use their very loud roar?",
+          "type": "open_ended",
+          "expected_answer": "To talk to other lions from far away",
+          "hint": "It's how they send a message across a long distance."
+        },
+        {
+          "id": "lion_tier3_q5",
+          "text": "What special feature is found on the very end of a lion's tail?",
+          "type": "open_ended",
+          "expected_answer": "A dark tuft of hair",
+          "hint": "It looks like a little dark paintbrush at the tip."
+        }
+      ]
+    }
+  },
+  {
+    "id": "animals_giraffe",
+    "name": "Giraffe",
+    "aliases": [
+      "tall animal",
+      "spotted animal",
+      "long neck"
+    ],
+    "domain": "animals",
+    "category": [
+      "animal",
+      "mammal",
+      "zoo animal",
+      "wild animal"
+    ],
+    "visual_features": {
+      "colors": [
+        "yellow",
+        "orange",
+        "brown",
+        "white"
+      ],
+      "shapes": [
+        "long neck",
+        "long legs",
+        "patchy spots",
+        "small head",
+        "fluffy tail"
+      ],
+      "size": "The tallest animal on land",
+      "textures": [
+        "short fur",
+        "bumpy skin",
+        "a little rough"
+      ],
+      "distinctive_parts": [
+        "a very long neck",
+        "brown spots all over",
+        "two small horns on its head",
+        "a long, dark tongue"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look, a big, tall giraffe.",
+        "Say hi to the giraffe.",
+        "Here is a long-neck friend.",
+        "Do you see the giraffe?",
+        "This is a big, spotty friend."
+      ],
+      "facts": [
+        {
+          "id": "giraffe_tier1_f1",
+          "text": "A giraffe has a long neck.",
+          "category": "body",
+          "wonder_score": 5
+        },
+        {
+          "id": "giraffe_tier1_f2",
+          "text": "A giraffe has brown spots.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "giraffe_tier1_f3",
+          "text": "A giraffe has four long legs.",
+          "category": "body",
+          "wonder_score": 1
+        },
+        {
+          "id": "giraffe_tier1_f4",
+          "text": "A giraffe has two small horns.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "giraffe_tier1_f5",
+          "text": "A giraffe eats green leaves.",
+          "category": "behavior",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "giraffe_tier1_q1",
+          "text": "What is long on a giraffe?",
+          "type": "direct_question",
+          "expected_answer": "Its neck",
+          "hint": "It helps the giraffe reach high."
+        },
+        {
+          "id": "giraffe_tier1_q2",
+          "text": "What color are the giraffe's spots?",
+          "type": "direct_question",
+          "expected_answer": "Brown",
+          "hint": "It is the color of chocolate."
+        },
+        {
+          "id": "giraffe_tier1_q3",
+          "text": "How many legs does a giraffe have?",
+          "type": "direct_question",
+          "expected_answer": "Four",
+          "hint": "One, two, three, ..."
+        },
+        {
+          "id": "giraffe_tier1_q4",
+          "text": "How many horns does a giraffe have?",
+          "type": "direct_question",
+          "expected_answer": "Two",
+          "hint": "One and one more."
+        },
+        {
+          "id": "giraffe_tier1_q5",
+          "text": "What does a giraffe like to eat?",
+          "type": "direct_question",
+          "expected_answer": "Green leaves",
+          "hint": "They grow on tall trees."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Do you know about the tall giraffe?",
+        "Let's learn all about the big giraffe.",
+        "Giraffes are very tall, amazing animals.",
+        "Have you ever seen a real giraffe?",
+        "What do you know about giraffes?"
+      ],
+      "facts": [
+        {
+          "id": "giraffe_tier2_f1",
+          "text": "A giraffe has brown spots on its yellow fur coat.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "giraffe_tier2_f2",
+          "text": "Giraffes have a very long neck to reach yummy leaves.",
+          "category": "body",
+          "wonder_score": 5
+        },
+        {
+          "id": "giraffe_tier2_f3",
+          "text": "Giraffes do not sleep for a very long time.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "giraffe_tier2_f4",
+          "text": "A very young baby giraffe is called a calf.",
+          "category": "fact",
+          "wonder_score": 3
+        },
+        {
+          "id": "giraffe_tier2_f5",
+          "text": "Giraffes are plant eaters and they love to eat leaves.",
+          "category": "behavior",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "giraffe_tier2_q1",
+          "text": "What color are the spots on a giraffe's fur coat?",
+          "type": "text_completion",
+          "expected_answer": "Brown",
+          "hint": "It is the same color as yummy, sweet chocolate."
+        },
+        {
+          "id": "giraffe_tier2_q2",
+          "text": "What body part helps a giraffe reach high leaves?",
+          "type": "text_completion",
+          "expected_answer": "Its long neck",
+          "hint": "It is the part that makes the giraffe so tall."
+        },
+        {
+          "id": "giraffe_tier2_q3",
+          "text": "Do giraffes sleep for a long or a short time?",
+          "type": "text_completion",
+          "expected_answer": "A short time",
+          "hint": "They only take quick naps when they feel safe."
+        },
+        {
+          "id": "giraffe_tier2_q4",
+          "text": "What is the special name for a baby giraffe?",
+          "type": "text_completion",
+          "expected_answer": "A calf",
+          "hint": "It starts with the same sound as the word 'cat'."
+        },
+        {
+          "id": "giraffe_tier2_q5",
+          "text": "What is a giraffe's favorite food to eat?",
+          "type": "text_completion",
+          "expected_answer": "Leaves",
+          "hint": "They get them from the tops of very tall trees."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Did you know the tallest animal on land is the amazing giraffe?",
+        "Let's learn about the gentle giant with a super long neck.",
+        "Giraffes have beautiful spots and can see far across the grassy plains.",
+        "Have you ever wondered how a giraffe eats from the tallest trees?",
+        "These peaceful animals are famous for their height and unique patterns."
+      ],
+      "facts": [
+        {
+          "id": "giraffe_tier3_f1",
+          "text": "A giraffe's long neck has only seven bones, just like a human neck.",
+          "category": "body",
+          "wonder_score": 5
+        },
+        {
+          "id": "giraffe_tier3_f2",
+          "text": "A giraffe's tongue is very long and has a dark blue or black color.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "giraffe_tier3_f3",
+          "text": "Each giraffe has a unique coat pattern, just like a human's fingerprint.",
+          "category": "fact",
+          "wonder_score": 5
+        },
+        {
+          "id": "giraffe_tier3_f4",
+          "text": "Giraffes usually sleep for very short periods of time while standing up.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "giraffe_tier3_f5",
+          "text": "When giraffes stand together in a group, it is called a tower.",
+          "category": "relationship",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "giraffe_tier3_q1",
+          "text": "How many bones does a giraffe have in its very long neck?",
+          "type": "direct",
+          "expected_answer": "A giraffe has seven bones in its neck.",
+          "hint": "It's the same number of neck bones that you have."
+        },
+        {
+          "id": "giraffe_tier3_q2",
+          "text": "What surprising color is a giraffe's long tongue?",
+          "type": "direct",
+          "expected_answer": "A giraffe's tongue is dark blue or black.",
+          "hint": "It is a very dark color that helps protect it from the sun."
+        },
+        {
+          "id": "giraffe_tier3_q3",
+          "text": "Does every giraffe have the same pattern of spots on its coat?",
+          "type": "direct",
+          "expected_answer": "No, each giraffe has a unique coat pattern.",
+          "hint": "Think about how every person's fingerprint is different from others."
+        },
+        {
+          "id": "giraffe_tier3_q4",
+          "text": "What is the usual way that a giraffe sleeps?",
+          "type": "direct",
+          "expected_answer": "Giraffes usually sleep standing up.",
+          "hint": "They don't usually lie down to take a nap."
+        },
+        {
+          "id": "giraffe_tier3_q5",
+          "text": "What special name is used for a group of giraffes?",
+          "type": "direct",
+          "expected_answer": "A group of giraffes is called a tower.",
+          "hint": "The name describes something very tall, just like the giraffes."
+        }
+      ]
+    }
+  },
+  {
+    "id": "animals_monkey",
+    "name": "Monkey",
+    "aliases": [
+      "chimp",
+      "jungle animal",
+      "little monkey",
+      "tree swinger"
+    ],
+    "domain": "animals",
+    "category": [
+      "animal",
+      "mammal",
+      "jungle animal"
+    ],
+    "visual_features": {
+      "colors": [
+        "brown",
+        "black",
+        "grey",
+        "tan"
+      ],
+      "shapes": [
+        "long arms",
+        "long legs",
+        "a round head",
+        "two ears",
+        "a long tail"
+      ],
+      "size": "From small like a cat to as big as a small person",
+      "textures": [
+        "furry",
+        "hairy",
+        "soft",
+        "leathery"
+      ],
+      "distinctive_parts": [
+        "a long, curly tail",
+        "hands that can grab things",
+        "a face with two eyes, a nose, and a mouth",
+        "long arms for swinging"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Let's learn about a monkey.",
+        "Do you see the monkey?",
+        "This is a cute monkey.",
+        "Look at the funny monkey.",
+        "Here comes a monkey."
+      ],
+      "facts": [
+        {
+          "id": "monkey_tier1_f1",
+          "text": "A monkey has a long tail.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "monkey_tier1_f2",
+          "text": "Monkeys have brown or black fur.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "monkey_tier1_f3",
+          "text": "Monkeys can climb up high trees.",
+          "category": "ability",
+          "wonder_score": 4
+        },
+        {
+          "id": "monkey_tier1_f4",
+          "text": "A monkey has two arms and two legs.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "monkey_tier1_f5",
+          "text": "Monkeys make an 'ooh ooh aah aah' sound.",
+          "category": "sound",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "monkey_tier1_q1",
+          "text": "What does a monkey have that is long?",
+          "type": "open-ended",
+          "expected_answer": "A tail",
+          "hint": "It helps the monkey to swing."
+        },
+        {
+          "id": "monkey_tier1_q2",
+          "text": "What color is a monkey's fur?",
+          "type": "open-ended",
+          "expected_answer": "Brown or black",
+          "hint": "Think of the color of dirt."
+        },
+        {
+          "id": "monkey_tier1_q3",
+          "text": "Where do monkeys like to climb?",
+          "type": "open-ended",
+          "expected_answer": "Up high trees",
+          "hint": "They go up, up, up on tall plants."
+        },
+        {
+          "id": "monkey_tier1_q4",
+          "text": "How many legs does a monkey have?",
+          "type": "open-ended",
+          "expected_answer": "Two",
+          "hint": "Count them: one, two!"
+        },
+        {
+          "id": "monkey_tier1_q5",
+          "text": "What sound does a monkey make?",
+          "type": "open-ended",
+          "expected_answer": "Ooh ooh aah aah",
+          "hint": "It sounds like a happy jungle noise."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn all about the playful and clever monkey.",
+        "Do you know what a monkey likes to eat?",
+        "Monkeys are fun animals that live in the jungle.",
+        "Look at this furry animal with a very long tail.",
+        "Some monkeys are small and some are a bit bigger."
+      ],
+      "facts": [
+        {
+          "id": "monkey_tier2_f1",
+          "text": "Many monkeys love to eat sweet fruits and bananas.",
+          "category": "behavior",
+          "wonder_score": 3
+        },
+        {
+          "id": "monkey_tier2_f2",
+          "text": "A monkey lives high up in the green jungle trees.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "monkey_tier2_f3",
+          "text": "Most monkeys have a very long tail to help them balance.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "monkey_tier2_f4",
+          "text": "Monkeys talk to each other with loud 'ooh ooh' sounds.",
+          "category": "sound",
+          "wonder_score": 5
+        },
+        {
+          "id": "monkey_tier2_f5",
+          "text": "A monkey's body is covered in soft brown or gray fur.",
+          "category": "appearance",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "monkey_tier2_q1",
+          "text": "What sweet yellow fruit do many monkeys love to eat?",
+          "type": "recall",
+          "expected_answer": "Bananas",
+          "hint": "It is long and you can peel it before you eat it."
+        },
+        {
+          "id": "monkey_tier2_q2",
+          "text": "Where does a monkey live high up in the jungle?",
+          "type": "recall",
+          "expected_answer": "In trees",
+          "hint": "They like to climb on these tall green plants."
+        },
+        {
+          "id": "monkey_tier2_q3",
+          "text": "What long body part helps a monkey to balance?",
+          "type": "recall",
+          "expected_answer": "Its tail",
+          "hint": "It is at the back of its body and it can swing."
+        },
+        {
+          "id": "monkey_tier2_q4",
+          "text": "What sound does a monkey make when it wants to talk?",
+          "type": "recall",
+          "expected_answer": "'ooh ooh' sounds",
+          "hint": "Try to make the sound! It has two short words."
+        },
+        {
+          "id": "monkey_tier2_q5",
+          "text": "What is a monkey's body covered with?",
+          "type": "recall",
+          "expected_answer": "Fur",
+          "hint": "It is soft and keeps the monkey warm, just like a cat."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Get ready to learn about the playful and clever monkey!",
+        "Monkeys are amazing animals that live in warm, green jungles.",
+        "Have you ever seen a monkey swinging through the trees?",
+        "Let's discover some fun facts about our primate relatives, the monkeys.",
+        "From tiny monkeys to big ones, these animals are super interesting."
+      ],
+      "facts": [
+        {
+          "id": "monkey_tier3_f1",
+          "text": "Monkeys live together in large family groups which are often called a troop.",
+          "category": "behavior",
+          "wonder_score": 3
+        },
+        {
+          "id": "monkey_tier3_f2",
+          "text": "Many monkeys use their long tails to help them balance in the trees.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "monkey_tier3_f3",
+          "text": "Howler monkeys are so loud their calls can be heard from three miles away.",
+          "category": "sound",
+          "wonder_score": 5
+        },
+        {
+          "id": "monkey_tier3_f4",
+          "text": "Monkeys eat a yummy diet of fruits, flowers, nuts, and crunchy leaves.",
+          "category": "behavior",
+          "wonder_score": 2
+        },
+        {
+          "id": "monkey_tier3_f5",
+          "text": "Some monkeys can use their tails like an extra hand to grab branches.",
+          "category": "ability",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "monkey_tier3_q1",
+          "text": "What is a large family group of monkeys often called?",
+          "type": "direct",
+          "expected_answer": "A troop.",
+          "hint": "It sounds like a word for a group of soldiers."
+        },
+        {
+          "id": "monkey_tier3_q2",
+          "text": "Why do many monkeys have very long tails?",
+          "type": "direct",
+          "expected_answer": "They use their long tails to help them balance.",
+          "hint": "It helps them from falling over when they are up high."
+        },
+        {
+          "id": "monkey_tier3_q3",
+          "text": "How far away can you hear a loud howler monkey?",
+          "type": "direct",
+          "expected_answer": "From three miles away.",
+          "hint": "It's a distance you could walk in about one hour."
+        },
+        {
+          "id": "monkey_tier3_q4",
+          "text": "What kinds of food can be found in a monkey's diet?",
+          "type": "direct",
+          "expected_answer": "Fruits, flowers, nuts, and leaves.",
+          "hint": "They mostly eat things that grow on trees and plants."
+        },
+        {
+          "id": "monkey_tier3_q5",
+          "text": "What special thing can some monkeys do with their tails?",
+          "type": "direct",
+          "expected_answer": "They can use them like an extra hand to grab branches.",
+          "hint": "It helps them hold on tight when climbing in the trees."
+        }
+      ]
+    }
+  },
+  {
+    "id": "animals_panda",
+    "name": "Panda",
+    "aliases": [
+      "bamboo bear",
+      "panda bear",
+      "black and white bear",
+      "giant panda"
+    ],
+    "domain": "animals",
+    "category": [
+      "animal",
+      "mammal",
+      "bear"
+    ],
+    "visual_features": {
+      "colors": [
+        "black",
+        "white"
+      ],
+      "shapes": [
+        "round body",
+        "big head",
+        "small ears",
+        "short tail"
+      ],
+      "size": "Bigger than a grown-up",
+      "textures": [
+        "furry",
+        "soft",
+        "thick fur"
+      ],
+      "distinctive_parts": [
+        "black patches around eyes",
+        "black ears",
+        "black arms and legs",
+        "white body and head"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look at the big panda.",
+        "This is a soft panda.",
+        "Do you see the panda?",
+        "Let's learn about pandas.",
+        "A panda is a fluffy bear."
+      ],
+      "facts": [
+        {
+          "id": "panda_tier1_f1",
+          "text": "Pandas are black and white.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "panda_tier1_f2",
+          "text": "Pandas have two big ears.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "panda_tier1_f3",
+          "text": "Pandas eat green bamboo.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "panda_tier1_f4",
+          "text": "Pandas have black eye spots.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "panda_tier1_f5",
+          "text": "A panda has a short tail.",
+          "category": "body",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "panda_tier1_q1",
+          "text": "What colors are on a panda?",
+          "type": "text",
+          "expected_answer": "Black and white",
+          "hint": "They are the same colors as a zebra."
+        },
+        {
+          "id": "panda_tier1_q2",
+          "text": "How many ears does a panda have?",
+          "type": "number",
+          "expected_answer": "Two",
+          "hint": "Count them on its head. One, two..."
+        },
+        {
+          "id": "panda_tier1_q3",
+          "text": "What green food do pandas eat?",
+          "type": "text",
+          "expected_answer": "Bamboo",
+          "hint": "It is a tall, green plant."
+        },
+        {
+          "id": "panda_tier1_q4",
+          "text": "What does a panda have on its eyes?",
+          "type": "text",
+          "expected_answer": "Black spots",
+          "hint": "They are dark circles around its eyes."
+        },
+        {
+          "id": "panda_tier1_q5",
+          "text": "Is a panda's tail long or short?",
+          "type": "text",
+          "expected_answer": "Short",
+          "hint": "It is not long like a monkey's tail."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn about the panda!",
+        "Do you know about the big panda bear?",
+        "Here is some fun info on the panda.",
+        "Pandas are big, soft animals.",
+        "Meet the panda, a black and white bear."
+      ],
+      "facts": [
+        {
+          "id": "panda_tier2_f1",
+          "text": "Pandas have black and white fur on their big bodies.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "panda_tier2_f2",
+          "text": "A panda's main food is a tall plant called bamboo.",
+          "category": "behavior",
+          "wonder_score": 3
+        },
+        {
+          "id": "panda_tier2_f3",
+          "text": "Pandas are good climbers and can go up very tall trees.",
+          "category": "ability",
+          "wonder_score": 4
+        },
+        {
+          "id": "panda_tier2_f4",
+          "text": "The giant panda is a type of big and furry bear.",
+          "category": "relationship",
+          "wonder_score": 3
+        },
+        {
+          "id": "panda_tier2_f5",
+          "text": "Pandas like to play by rolling down grassy green hills.",
+          "category": "behavior",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "panda_tier2_q1",
+          "text": "What colors can you see on a panda's furry coat?",
+          "type": "open_ended",
+          "expected_answer": "Black and white",
+          "hint": "Think of the colors of a piano's keys."
+        },
+        {
+          "id": "panda_tier2_q2",
+          "text": "What is the name of the plant that pandas love to eat?",
+          "type": "open_ended",
+          "expected_answer": "Bamboo",
+          "hint": "It is a tall, green plant that looks like a long stick."
+        },
+        {
+          "id": "panda_tier2_q3",
+          "text": "What are pandas very good at climbing up?",
+          "type": "open_ended",
+          "expected_answer": "Tall trees",
+          "hint": "These are big and green and grow in the forest."
+        },
+        {
+          "id": "panda_tier2_q4",
+          "text": "What kind of big, furry animal is a panda?",
+          "type": "open_ended",
+          "expected_answer": "A bear",
+          "hint": "It is the same kind of animal as a brown grizzly."
+        },
+        {
+          "id": "panda_tier2_q5",
+          "text": "How do pandas like to play on the grassy hills?",
+          "type": "open_ended",
+          "expected_answer": "By rolling down them",
+          "hint": "They spin around and around like a ball going downhill."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Meet the panda, a big bear with black and white fur.",
+        "Have you ever seen a bear that mostly eats plants?",
+        "Pandas are famous for their round faces and fluffy ears.",
+        "Let's learn about the gentle giant panda from China's mountains.",
+        "This amazing animal loves to munch on bamboo all day long."
+      ],
+      "facts": [
+        {
+          "id": "panda_tier3_f1",
+          "text": "A panda can spend up to twelve hours a day eating bamboo.",
+          "category": "behavior",
+          "wonder_score": 3
+        },
+        {
+          "id": "panda_tier3_f2",
+          "text": "Their black and white fur helps them hide in snowy or shady places.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "panda_tier3_f3",
+          "text": "Pandas have a special wrist bone that works like a thumb to hold bamboo.",
+          "category": "body",
+          "wonder_score": 5
+        },
+        {
+          "id": "panda_tier3_f4",
+          "text": "Giant pandas usually like to live by themselves in the forest.",
+          "category": "behavior",
+          "wonder_score": 2
+        },
+        {
+          "id": "panda_tier3_f5",
+          "text": "Even though they are big, pandas are very good at climbing trees.",
+          "category": "ability",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "panda_tier3_q1",
+          "text": "What plant does a panda spend most of its day eating?",
+          "type": "direct_answer",
+          "expected_answer": "Bamboo",
+          "hint": "It's a long, green stalk that pandas love to munch on."
+        },
+        {
+          "id": "panda_tier3_q2",
+          "text": "How does a panda's black and white fur help it survive?",
+          "type": "direct_answer",
+          "expected_answer": "It helps them hide in snowy or shady places.",
+          "hint": "Think about how their colors might blend in with their home."
+        },
+        {
+          "id": "panda_tier3_q3",
+          "text": "What special body part helps a panda hold onto its food?",
+          "type": "direct_answer",
+          "expected_answer": "A special wrist bone that works like a thumb",
+          "hint": "It's not a real thumb, but it helps them grip their food."
+        },
+        {
+          "id": "panda_tier3_q4",
+          "text": "Do pandas prefer to live in big groups or by themselves?",
+          "type": "direct_answer",
+          "expected_answer": "By themselves",
+          "hint": "They are not very social animals with other pandas."
+        },
+        {
+          "id": "panda_tier3_q5",
+          "text": "What is a surprising skill that big pandas are very good at?",
+          "type": "direct_answer",
+          "expected_answer": "Climbing trees",
+          "hint": "It's something they do to rest or get away from danger."
+        }
+      ]
+    }
+  },
+  {
+    "id": "animals_cow",
+    "name": "Cow",
+    "aliases": [
+      "cattle",
+      "moo-cow",
+      "bovine"
+    ],
+    "domain": "animals",
+    "category": [
+      "animal",
+      "mammal",
+      "farm animal"
+    ],
+    "visual_features": {
+      "colors": [
+        "black",
+        "white",
+        "brown",
+        "tan"
+      ],
+      "shapes": [
+        "big body",
+        "long tail",
+        "four legs",
+        "head",
+        "ears"
+      ],
+      "size": "Much bigger than a person",
+      "textures": [
+        "hairy",
+        "leathery",
+        "rough"
+      ],
+      "distinctive_parts": [
+        "udders",
+        "horns",
+        "hooves",
+        "spots"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look, it is a cow!",
+        "Do you see the big cow?",
+        "Let's learn all about the cow.",
+        "The cow is on the farm.",
+        "This is a cow. Moo!"
+      ],
+      "facts": [
+        {
+          "id": "cow_tier1_f1",
+          "text": "A cow has big black spots.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "cow_tier1_f2",
+          "text": "A cow has four strong legs.",
+          "category": "body",
+          "wonder_score": 1
+        },
+        {
+          "id": "cow_tier1_f3",
+          "text": "A cow has a very long tail.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "cow_tier1_f4",
+          "text": "A cow says 'Moo, moo, moo'.",
+          "category": "sound",
+          "wonder_score": 5
+        },
+        {
+          "id": "cow_tier1_f5",
+          "text": "A cow gives us yummy milk.",
+          "category": "function",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "cow_tier1_q1",
+          "text": "What color are the cow's spots?",
+          "type": "recall",
+          "expected_answer": "Black",
+          "hint": "It is a dark color."
+        },
+        {
+          "id": "cow_tier1_q2",
+          "text": "How many legs does a cow have?",
+          "type": "recall",
+          "expected_answer": "Four",
+          "hint": "Let's count them: one, two..."
+        },
+        {
+          "id": "cow_tier1_q3",
+          "text": "What does a cow have that is long?",
+          "type": "recall",
+          "expected_answer": "A long tail",
+          "hint": "It is on the cow's back end."
+        },
+        {
+          "id": "cow_tier1_q4",
+          "text": "What sound does a cow make?",
+          "type": "recall",
+          "expected_answer": "Moo",
+          "hint": "It sounds like a deep voice."
+        },
+        {
+          "id": "cow_tier1_q5",
+          "text": "What drink does a cow give us?",
+          "type": "recall",
+          "expected_answer": "Milk",
+          "hint": "You might drink it with your cereal."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn about the big farm animal called a cow.",
+        "Have you ever seen a cow that says moo?",
+        "Cows are gentle animals that live on a farm.",
+        "Do you know what yummy drink comes from a cow?",
+        "A cow is a big animal with spots or horns."
+      ],
+      "facts": [
+        {
+          "id": "cow_tier2_f1",
+          "text": "Cows give us yummy milk that we can drink.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "cow_tier2_f2",
+          "text": "A cow makes a long and low sound called a moo.",
+          "category": "sound",
+          "wonder_score": 3
+        },
+        {
+          "id": "cow_tier2_f3",
+          "text": "Many cows have big black and white spots on them.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "cow_tier2_f4",
+          "text": "Cows like to eat green grass in the big fields.",
+          "category": "behavior",
+          "wonder_score": 2
+        },
+        {
+          "id": "cow_tier2_f5",
+          "text": "A small baby cow is called a calf.",
+          "category": "relationship",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "cow_tier2_q1",
+          "text": "What yummy drink do cows give us to drink?",
+          "type": "text_input",
+          "expected_answer": "Milk",
+          "hint": "It is white and helps make your bones strong."
+        },
+        {
+          "id": "cow_tier2_q2",
+          "text": "What sound does a cow make?",
+          "type": "text_input",
+          "expected_answer": "Moo",
+          "hint": "It starts with the letter M and rhymes with you."
+        },
+        {
+          "id": "cow_tier2_q3",
+          "text": "What do many cows have on their bodies?",
+          "type": "text_input",
+          "expected_answer": "Spots",
+          "hint": "They can be black and white, like little dots."
+        },
+        {
+          "id": "cow_tier2_q4",
+          "text": "What food do cows like to eat in the fields?",
+          "type": "text_input",
+          "expected_answer": "Grass",
+          "hint": "It is green and grows on the ground."
+        },
+        {
+          "id": "cow_tier2_q5",
+          "text": "What is a small baby cow called?",
+          "type": "text_input",
+          "expected_answer": "Calf",
+          "hint": "It sounds like the lower part of your leg."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Let's learn about the big, gentle animal called a cow.",
+        "Have you ever seen a cow chewing grass in a field?",
+        "Cows are farm animals that give us yummy milk to drink.",
+        "Moo! Let's find out some amazing things about friendly cows.",
+        "Cows are large animals that live together in groups called herds."
+      ],
+      "facts": [
+        {
+          "id": "cow_tier3_f1",
+          "text": "A cow has a special stomach with four parts to digest grass.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "cow_tier3_f2",
+          "text": "Cows chew their food twice, which is called chewing their cud.",
+          "category": "behavior",
+          "wonder_score": 3
+        },
+        {
+          "id": "cow_tier3_f3",
+          "text": "A cow's black and white spots are unique, just like a fingerprint.",
+          "category": "appearance",
+          "wonder_score": 5
+        },
+        {
+          "id": "cow_tier3_f4",
+          "text": "People began keeping cows for milk and food a very long time ago.",
+          "category": "relationship",
+          "wonder_score": 2
+        },
+        {
+          "id": "cow_tier3_f5",
+          "text": "Cows can sleep while standing, but they only dream when lying down.",
+          "category": "behavior",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "cow_tier3_q1",
+          "text": "How many parts does a cow's special stomach have?",
+          "type": "text_input",
+          "expected_answer": "Four",
+          "hint": "The number is the same as the number of wheels on a car."
+        },
+        {
+          "id": "cow_tier3_q2",
+          "text": "What is it called when a cow chews its food a second time?",
+          "type": "text_input",
+          "expected_answer": "Chewing their cud",
+          "hint": "It's a three-word answer, and the last word rhymes with 'bud'."
+        },
+        {
+          "id": "cow_tier3_q3",
+          "text": "What on your hand is similar to a cow's unique spots?",
+          "type": "text_input",
+          "expected_answer": "A fingerprint",
+          "hint": "Everyone has a unique one on the tip of their finger."
+        },
+        {
+          "id": "cow_tier3_q4",
+          "text": "What are two things people have used cows for, for a long time?",
+          "type": "text_input",
+          "expected_answer": "Milk and food",
+          "hint": "One is something you drink and one is something you eat."
+        },
+        {
+          "id": "cow_tier3_q5",
+          "text": "A cow must be lying down to do what special thing in its sleep?",
+          "type": "text_input",
+          "expected_answer": "Dream",
+          "hint": "It is like watching a movie in your head while you are asleep."
+        }
+      ]
+    }
+  },
+  {
+    "id": "animals_horse",
+    "name": "Horse",
+    "aliases": [
+      "pony",
+      "foal",
+      "stallion",
+      "mare"
+    ],
+    "domain": "animals",
+    "category": [
+      "animal",
+      "mammal",
+      "farm animal"
+    ],
+    "visual_features": {
+      "colors": [
+        "brown",
+        "black",
+        "white",
+        "gray",
+        "spotted"
+      ],
+      "shapes": [
+        "long face",
+        "big body",
+        "four legs",
+        "pointy ears"
+      ],
+      "size": "Very tall and much bigger than a person",
+      "textures": [
+        "soft",
+        "hairy",
+        "smooth",
+        "hard"
+      ],
+      "distinctive_parts": [
+        "mane",
+        "long tail",
+        "hooves",
+        "long snout"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look, a big horse!",
+        "Let's learn about the horse.",
+        "Do you see the horse?",
+        "A horse can run so fast.",
+        "Here is a horse with four legs."
+      ],
+      "facts": [
+        {
+          "id": "horse_tier1_f1",
+          "text": "A horse has a long tail.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "horse_tier1_f2",
+          "text": "A horse has four strong legs.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "horse_tier1_f3",
+          "text": "Some horses are brown or black.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "horse_tier1_f4",
+          "text": "A horse says 'neigh, neigh'.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "horse_tier1_f5",
+          "text": "A horse likes to eat hay.",
+          "category": "behavior",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "horse_tier1_q1",
+          "text": "What does a horse have that is long?",
+          "type": "text",
+          "expected_answer": "A tail",
+          "hint": "It is at the back of the horse."
+        },
+        {
+          "id": "horse_tier1_q2",
+          "text": "How many legs does a horse have?",
+          "type": "text",
+          "expected_answer": "Four",
+          "hint": "Count them: one, two, three..."
+        },
+        {
+          "id": "horse_tier1_q3",
+          "text": "What color can a horse be?",
+          "type": "text",
+          "expected_answer": "Brown or black",
+          "hint": "Think of dirt or the night sky."
+        },
+        {
+          "id": "horse_tier1_q4",
+          "text": "What sound does a horse make?",
+          "type": "text",
+          "expected_answer": "'neigh, neigh'",
+          "hint": "It's a special horse word."
+        },
+        {
+          "id": "horse_tier1_q5",
+          "text": "What does a horse like to eat?",
+          "type": "text",
+          "expected_answer": "Hay",
+          "hint": "It is dry, yellow grass."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "A horse is a big animal with four long legs.",
+        "Did you know that horses can run very fast?",
+        "Some people ride on the back of a friendly horse.",
+        "Horses like to live in fields and big open spaces.",
+        "Let's learn some more fun things about the horse!"
+      ],
+      "facts": [
+        {
+          "id": "horse_tier2_f1",
+          "text": "A horse has long hair on its neck called a mane.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "horse_tier2_f2",
+          "text": "A horse makes a fun sound that is called a neigh.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "horse_tier2_f3",
+          "text": "People can ride on a horse's strong, wide back.",
+          "category": "function",
+          "wonder_score": 5
+        },
+        {
+          "id": "horse_tier2_f4",
+          "text": "Horses love to eat lots of grass and tasty hay.",
+          "category": "behavior",
+          "wonder_score": 3
+        },
+        {
+          "id": "horse_tier2_f5",
+          "text": "A horse is much taller and bigger than a dog.",
+          "category": "fact",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "horse_tier2_q1",
+          "text": "What is the long hair on a horse's neck called?",
+          "type": "text",
+          "expected_answer": "A mane",
+          "hint": "It is another word for the special hair on its neck."
+        },
+        {
+          "id": "horse_tier2_q2",
+          "text": "What special sound does a horse make to talk?",
+          "type": "text",
+          "expected_answer": "A neigh",
+          "hint": "It sounds a bit like 'naaay'."
+        },
+        {
+          "id": "horse_tier2_q3",
+          "text": "What can a person do on a horse's strong back?",
+          "type": "text",
+          "expected_answer": "Ride on it",
+          "hint": "It is a fun way to travel on a horse."
+        },
+        {
+          "id": "horse_tier2_q4",
+          "text": "What kind of food does a horse like to eat?",
+          "type": "text",
+          "expected_answer": "Grass and hay",
+          "hint": "One food is green and grows in fields."
+        },
+        {
+          "id": "horse_tier2_q5",
+          "text": "Is a horse bigger or smaller than a dog?",
+          "type": "text",
+          "expected_answer": "Bigger",
+          "hint": "Think about which animal you could ride on."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Horses are big, strong animals that have been friends with people for a long time.",
+        "Have you ever dreamed of riding a fast horse across a big, open field?",
+        "Let's learn all about the amazing and beautiful animal called the horse.",
+        "Horses can help people with work and they are also really fun to ride.",
+        "These powerful animals have hooves on their feet and they love to eat hay."
+      ],
+      "facts": [
+        {
+          "id": "horse_tier3_f1",
+          "text": "Horses can sleep standing up so they are always ready to run away.",
+          "category": "behavior",
+          "wonder_score": 5
+        },
+        {
+          "id": "horse_tier3_f2",
+          "text": "A young horse is called a foal and can run shortly after it is born.",
+          "category": "fact",
+          "wonder_score": 4
+        },
+        {
+          "id": "horse_tier3_f3",
+          "text": "Horses have big eyes on the sides of their heads to see all around them.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "horse_tier3_f4",
+          "text": "Long ago, people used strong horses to help them plow fields for farming.",
+          "category": "function",
+          "wonder_score": 2
+        },
+        {
+          "id": "horse_tier3_f5",
+          "text": "The sound a horse makes to communicate with other horses is called a neigh.",
+          "category": "sound",
+          "wonder_score": 1
+        }
+      ],
+      "questions": [
+        {
+          "id": "horse_tier3_q1",
+          "text": "Why do horses sometimes sleep while they are standing up?",
+          "type": "",
+          "expected_answer": "They sleep standing up so they are always ready to run away.",
+          "hint": "Think about what a horse needs to do if it senses danger."
+        },
+        {
+          "id": "horse_tier3_q2",
+          "text": "What is the special name for a baby horse?",
+          "type": "",
+          "expected_answer": "A baby horse is called a foal.",
+          "hint": "This name for a young horse starts with the letter 'f'."
+        },
+        {
+          "id": "horse_tier3_q3",
+          "text": "Why is it helpful for a horse to have eyes on the sides of its head?",
+          "type": "",
+          "expected_answer": "They have eyes on the sides of their heads to see all around them.",
+          "hint": "It helps them spot things coming from almost any direction without turning."
+        },
+        {
+          "id": "horse_tier3_q4",
+          "text": "How did horses help farmers get their fields ready a long time ago?",
+          "type": "",
+          "expected_answer": "They helped by pulling a plow to get the fields ready for farming.",
+          "hint": "It involves using their strength to pull a big tool through the dirt."
+        },
+        {
+          "id": "horse_tier3_q5",
+          "text": "What is the sound a horse makes when it 'talks' to another horse?",
+          "type": "",
+          "expected_answer": "The sound is called a neigh.",
+          "hint": "This special sound rhymes with the words 'say' and 'hay'."
+        }
+      ]
+    }
+  },
+  {
+    "id": "animals_sheep",
+    "name": "Sheep",
+    "aliases": [
+      "lamb",
+      "ewe",
+      "woolly animal",
+      "ram"
+    ],
+    "domain": "animals",
+    "category": [
+      "animal",
+      "mammal",
+      "farm animal"
+    ],
+    "visual_features": {
+      "colors": [
+        "white",
+        "black",
+        "brown",
+        "gray"
+      ],
+      "shapes": [
+        "round body",
+        "four legs",
+        "head",
+        "tail"
+      ],
+      "size": "About as big as a large dog",
+      "textures": [
+        "fluffy",
+        "woolly",
+        "soft",
+        "curly"
+      ],
+      "distinctive_parts": [
+        "thick wool coat",
+        "horns",
+        "hooves",
+        "small tail"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look at the sheep.",
+        "Here is a soft sheep.",
+        "A sheep lives on a farm.",
+        "This is a white sheep.",
+        "Can you see the sheep?"
+      ],
+      "facts": [
+        {
+          "id": "sheep_tier1_f1",
+          "text": "A sheep has soft, fluffy wool.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "sheep_tier1_f2",
+          "text": "A sheep says 'Baa, baa'.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "sheep_tier1_f3",
+          "text": "A baby sheep is a lamb.",
+          "category": "relationship",
+          "wonder_score": 5
+        },
+        {
+          "id": "sheep_tier1_f4",
+          "text": "A sheep has four legs.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "sheep_tier1_f5",
+          "text": "Some sheep are white or black.",
+          "category": "appearance",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "sheep_tier1_q1",
+          "text": "What soft stuff does a sheep have?",
+          "type": "open_ended",
+          "expected_answer": "Soft, fluffy wool.",
+          "hint": "It is like a fluffy coat."
+        },
+        {
+          "id": "sheep_tier1_q2",
+          "text": "What does a sheep say?",
+          "type": "open_ended",
+          "expected_answer": "'Baa, baa'.",
+          "hint": "It is a sound they make."
+        },
+        {
+          "id": "sheep_tier1_q3",
+          "text": "What is a baby sheep called?",
+          "type": "open_ended",
+          "expected_answer": "A lamb.",
+          "hint": "It is a small, young sheep."
+        },
+        {
+          "id": "sheep_tier1_q4",
+          "text": "How many legs does a sheep have?",
+          "type": "open_ended",
+          "expected_answer": "Four.",
+          "hint": "Let's count: one, two, three..."
+        },
+        {
+          "id": "sheep_tier1_q5",
+          "text": "What color can a sheep be?",
+          "type": "open_ended",
+          "expected_answer": "White or black.",
+          "hint": "Think of a light color and a dark color."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn all about the fluffy, white sheep.",
+        "Have you ever seen a sheep on a green farm?",
+        "Sheep are gentle animals that live in a group.",
+        "Do you know what sound a little sheep makes?",
+        "Sheep give us soft wool to make warm clothes."
+      ],
+      "facts": [
+        {
+          "id": "sheep_tier2_f1",
+          "text": "A sheep's coat is made of thick, curly wool.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "sheep_tier2_f2",
+          "text": "A sheep makes a sound that we call a 'bleat'.",
+          "category": "sound",
+          "wonder_score": 3
+        },
+        {
+          "id": "sheep_tier2_f3",
+          "text": "People use the wool from sheep to make warm sweaters.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "sheep_tier2_f4",
+          "text": "A baby sheep is called a cute and fluffy lamb.",
+          "category": "relationship",
+          "wonder_score": 3
+        },
+        {
+          "id": "sheep_tier2_f5",
+          "text": "Sheep like to eat grass and other green plants.",
+          "category": "behavior",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "sheep_tier2_q1",
+          "text": "What is a sheep's soft, curly coat made of?",
+          "type": "open_ended",
+          "expected_answer": "Wool",
+          "hint": "It is used to make warm socks and sweaters."
+        },
+        {
+          "id": "sheep_tier2_q2",
+          "text": "What sound does a sheep make when it talks?",
+          "type": "open_ended",
+          "expected_answer": "A bleat",
+          "hint": "It sounds a lot like the word 'baa'."
+        },
+        {
+          "id": "sheep_tier2_q3",
+          "text": "What warm clothing can we make from a sheep's wool?",
+          "type": "open_ended",
+          "expected_answer": "Sweaters",
+          "hint": "You might wear one when it gets chilly outside."
+        },
+        {
+          "id": "sheep_tier2_q4",
+          "text": "What is the special name for a little baby sheep?",
+          "type": "open_ended",
+          "expected_answer": "A lamb",
+          "hint": "Mary had a little one of these."
+        },
+        {
+          "id": "sheep_tier2_q5",
+          "text": "What is a sheep's favorite food to eat in a field?",
+          "type": "open_ended",
+          "expected_answer": "Grass",
+          "hint": "It is green and grows all over the ground."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Let's learn about a fluffy farm animal that says 'Baa!'.",
+        "Have you ever worn a cozy wool sweater in the winter?",
+        "Some animals love to live together in big groups called flocks.",
+        "This animal has special eyes to see the world differently.",
+        "Imagine a walking cloud of soft, white wool on a farm."
+      ],
+      "facts": [
+        {
+          "id": "sheep_tier3_f1",
+          "text": "A sheep's eyes have pupils that are shaped like long rectangles.",
+          "category": "body",
+          "wonder_score": 5
+        },
+        {
+          "id": "sheep_tier3_f2",
+          "text": "People use the fluffy wool from sheep to make warm sweaters and blankets.",
+          "category": "relationship",
+          "wonder_score": 3
+        },
+        {
+          "id": "sheep_tier3_f3",
+          "text": "Sheep are social animals and live together in big groups called flocks.",
+          "category": "behavior",
+          "wonder_score": 2
+        },
+        {
+          "id": "sheep_tier3_f4",
+          "text": "Sheep can remember up to fifty different sheep and human faces for years.",
+          "category": "ability",
+          "wonder_score": 4
+        },
+        {
+          "id": "sheep_tier3_f5",
+          "text": "Long ago, people first tamed sheep to get helpful things like wool.",
+          "category": "fact",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "sheep_tier3_q1",
+          "text": "What special shape are the pupils inside of a sheep's eyes?",
+          "type": "short_answer",
+          "expected_answer": "Rectangles",
+          "hint": "It is a shape with four sides, like a door or a window."
+        },
+        {
+          "id": "sheep_tier3_q2",
+          "text": "What are some warm things people make from a sheep's fluffy wool?",
+          "type": "short_answer",
+          "expected_answer": "Sweaters and blankets",
+          "hint": "You might wear one and sleep under the other when it's cold."
+        },
+        {
+          "id": "sheep_tier3_q3",
+          "text": "What is a large group of sheep that live together called?",
+          "type": "short_answer",
+          "expected_answer": "A flock",
+          "hint": "It sounds a lot like a group of birds flying together."
+        },
+        {
+          "id": "sheep_tier3_q4",
+          "text": "True or False: A sheep has a bad memory and forgets faces quickly.",
+          "type": "true_or_false",
+          "expected_answer": "False",
+          "hint": "The fact says they can remember about fifty different faces for a long time."
+        },
+        {
+          "id": "sheep_tier3_q5",
+          "text": "What is one main reason people tamed sheep a long time ago?",
+          "type": "short_answer",
+          "expected_answer": "To get wool",
+          "hint": "It is something soft and fluffy that we use to make clothes."
+        }
+      ]
+    }
+  },
+  {
+    "id": "animals_pig",
+    "name": "Pig",
+    "aliases": [
+      "hog",
+      "piglet",
+      "oinker",
+      "piggy"
+    ],
+    "domain": "animals",
+    "category": [
+      "animal",
+      "mammal",
+      "farm animal"
+    ],
+    "visual_features": {
+      "colors": [
+        "pink",
+        "black",
+        "white",
+        "brown",
+        "spotted"
+      ],
+      "shapes": [
+        "round body",
+        "four legs",
+        "floppy ears",
+        "short tail"
+      ],
+      "size": "As small as a dog or as big as a grown-up",
+      "textures": [
+        "smooth skin",
+        "rough hair",
+        "muddy",
+        "wet nose"
+      ],
+      "distinctive_parts": [
+        "snout",
+        "curly tail",
+        "floppy ears"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Let's meet a pig.",
+        "Look! It is a pig.",
+        "Here is a pink pig.",
+        "Do you see the pig?",
+        "This is a funny pig."
+      ],
+      "facts": [
+        {
+          "id": "pig_tier1_f1",
+          "text": "Some pigs are pink.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "pig_tier1_f2",
+          "text": "A pig has a round snout.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "pig_tier1_f3",
+          "text": "Pigs say oink oink oink.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "pig_tier1_f4",
+          "text": "Pigs like to play in mud.",
+          "category": "behavior",
+          "wonder_score": 5
+        },
+        {
+          "id": "pig_tier1_f5",
+          "text": "A pig has a curly tail.",
+          "category": "body",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "pig_tier1_q1",
+          "text": "What color can a pig be?",
+          "type": "open_ended",
+          "expected_answer": "Pink",
+          "hint": "It is a light red color."
+        },
+        {
+          "id": "pig_tier1_q2",
+          "text": "What kind of nose does a pig have?",
+          "type": "open_ended",
+          "expected_answer": "A round snout",
+          "hint": "It is on its face."
+        },
+        {
+          "id": "pig_tier1_q3",
+          "text": "What sound does a pig make?",
+          "type": "open_ended",
+          "expected_answer": "Oink oink oink",
+          "hint": "It starts with the letter O."
+        },
+        {
+          "id": "pig_tier1_q4",
+          "text": "What do pigs like to play in?",
+          "type": "open_ended",
+          "expected_answer": "Mud",
+          "hint": "It is wet and brown."
+        },
+        {
+          "id": "pig_tier1_q5",
+          "text": "What does a pig's tail look like?",
+          "type": "open_ended",
+          "expected_answer": "Curly",
+          "hint": "It is not straight."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn about the pink farm animal called a pig.",
+        "Have you seen a pig on a farm? Let's find out more.",
+        "Pigs are smart animals that like to play in the mud.",
+        "Do you know what sound a pig makes? It goes 'oink oink'.",
+        "A pig is an animal with a funny, curly tail."
+      ],
+      "facts": [
+        {
+          "id": "pig_tier2_f1",
+          "text": "A pig is a farm animal with four short legs.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "pig_tier2_f2",
+          "text": "Pigs like to roll around in the mud to stay cool.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "pig_tier2_f3",
+          "text": "A pig has a snout, which is its special flat nose.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "pig_tier2_f4",
+          "text": "Pigs make a sound called an oink to talk to friends.",
+          "category": "sound",
+          "wonder_score": 2
+        },
+        {
+          "id": "pig_tier2_f5",
+          "text": "A baby pig is much smaller and is called a piglet.",
+          "category": "relationship",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "pig_tier2_q1",
+          "text": "How many legs does a pig have?",
+          "type": "open",
+          "expected_answer": "Four short legs",
+          "hint": "Count the legs on a pig you see in a picture."
+        },
+        {
+          "id": "pig_tier2_q2",
+          "text": "What do pigs do in the mud to help them stay cool?",
+          "type": "open",
+          "expected_answer": "They roll around",
+          "hint": "It is a fun activity that makes them very messy."
+        },
+        {
+          "id": "pig_tier2_q3",
+          "text": "What is the special name for a pig's flat nose?",
+          "type": "open",
+          "expected_answer": "A snout",
+          "hint": "This body part name starts with the letter 's'."
+        },
+        {
+          "id": "pig_tier2_q4",
+          "text": "What sound does a pig make when it wants to talk?",
+          "type": "open",
+          "expected_answer": "An oink",
+          "hint": "It sounds like the end of the word 'boink'."
+        },
+        {
+          "id": "pig_tier2_q5",
+          "text": "What is a baby pig called?",
+          "type": "open",
+          "expected_answer": "A piglet",
+          "hint": "It is a small word that has 'pig' in it."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Meet the pig, a farm animal with a funny snout and a curly tail.",
+        "Let's learn all about the smart and playful animal called a pig.",
+        "Did you know that pigs are actually very clean and clever animals?",
+        "Explore the world of pigs, from tiny little piglets to big farm hogs.",
+        "You might know their 'oink' sound, but there's more to learn about pigs."
+      ],
+      "facts": [
+        {
+          "id": "pig_tier3_f1",
+          "text": "Pigs roll in the mud to keep their skin cool and safe from the sun.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "pig_tier3_f2",
+          "text": "A pig's snout helps it find tasty food buried deep under the ground.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "pig_tier3_f3",
+          "text": "Mother pigs can sing to their babies while they are feeding them.",
+          "category": "relationship",
+          "wonder_score": 5
+        },
+        {
+          "id": "pig_tier3_f4",
+          "text": "Pigs communicate with each other using more than twenty different sounds.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "pig_tier3_f5",
+          "text": "Pigs are very smart and can even learn to play simple video games.",
+          "category": "ability",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "pig_tier3_q1",
+          "text": "Why do pigs like to roll around in the mud?",
+          "type": "completion",
+          "expected_answer": "To keep their skin cool and safe from the sun.",
+          "hint": "It's like how people use sunscreen and fans on a hot day."
+        },
+        {
+          "id": "pig_tier3_q2",
+          "text": "What special body part helps a pig find food under the ground?",
+          "type": "completion",
+          "expected_answer": "Its snout.",
+          "hint": "It's the part on the front of their face they use for smelling."
+        },
+        {
+          "id": "pig_tier3_q3",
+          "text": "What do mother pigs sometimes do for their babies during feeding time?",
+          "type": "completion",
+          "expected_answer": "They sing to them.",
+          "hint": "It is a special and musical way for the mother to comfort her babies."
+        },
+        {
+          "id": "pig_tier3_q4",
+          "text": "How many different sounds can pigs use to talk to each other?",
+          "type": "completion",
+          "expected_answer": "More than twenty different sounds.",
+          "hint": "It is a number more than all your fingers and toes put together."
+        },
+        {
+          "id": "pig_tier3_q5",
+          "text": "What surprising activity can very smart pigs learn how to do?",
+          "type": "completion",
+          "expected_answer": "Play simple video games.",
+          "hint": "It's something many kids like to do on a tablet or a computer."
+        }
+      ]
+    }
+  },
+  {
+    "id": "animals_duck",
+    "name": "Duck",
+    "aliases": [
+      "duckling",
+      "ducky",
+      "quacker",
+      "water bird"
+    ],
+    "domain": "animals",
+    "category": [
+      "animal",
+      "bird",
+      "farm animal"
+    ],
+    "visual_features": {
+      "colors": [
+        "brown",
+        "white",
+        "green",
+        "yellow",
+        "orange"
+      ],
+      "shapes": [
+        "round body",
+        "oval shape",
+        "long neck",
+        "flat bill"
+      ],
+      "size": "about as big as a loaf of bread",
+      "textures": [
+        "soft",
+        "fluffy",
+        "smooth"
+      ],
+      "distinctive_parts": [
+        "flat bill",
+        "webbed feet",
+        "feathers"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look at the duck.",
+        "Here is a cute duck.",
+        "Ducks swim in the pond.",
+        "A duck is a bird.",
+        "Let's learn about ducks."
+      ],
+      "facts": [
+        {
+          "id": "duck_tier1_f1",
+          "text": "A duck has two webbed feet.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "duck_tier1_f2",
+          "text": "A duck has a flat bill.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "duck_tier1_f3",
+          "text": "A duck says quack quack.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "duck_tier1_f4",
+          "text": "Ducks like to swim in water.",
+          "category": "behavior",
+          "wonder_score": 3
+        },
+        {
+          "id": "duck_tier1_f5",
+          "text": "A baby duck is a duckling.",
+          "category": "relationship",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "duck_tier1_q1",
+          "text": "How many feet does a duck have?",
+          "type": "question",
+          "expected_answer": "Two",
+          "hint": "You have two feet, just like a duck."
+        },
+        {
+          "id": "duck_tier1_q2",
+          "text": "What does a duck have on its face?",
+          "type": "question",
+          "expected_answer": "A flat bill",
+          "hint": "It uses this part of its body to eat."
+        },
+        {
+          "id": "duck_tier1_q3",
+          "text": "What sound does a duck make?",
+          "type": "question",
+          "expected_answer": "Quack quack",
+          "hint": "It is a funny sound a duck makes."
+        },
+        {
+          "id": "duck_tier1_q4",
+          "text": "Where do ducks like to swim?",
+          "type": "question",
+          "expected_answer": "In water",
+          "hint": "They play in a pond or a lake."
+        },
+        {
+          "id": "duck_tier1_q5",
+          "text": "What is a baby duck called?",
+          "type": "question",
+          "expected_answer": "A duckling",
+          "hint": "It is a little word for a little duck."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn all about the duck.",
+        "Have you ever seen a duck?",
+        "A duck is a very neat bird.",
+        "What do you know about a duck?",
+        "Here are some fun facts about ducks."
+      ],
+      "facts": [
+        {
+          "id": "duck_tier2_f1",
+          "text": "A duck is a bird that makes a sound like 'quack quack'.",
+          "category": "sound",
+          "wonder_score": 3
+        },
+        {
+          "id": "duck_tier2_f2",
+          "text": "A duck has a very wide and flat beak to eat food.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "duck_tier2_f3",
+          "text": "Ducks are really great swimmers and they love to be in water.",
+          "category": "ability",
+          "wonder_score": 4
+        },
+        {
+          "id": "duck_tier2_f4",
+          "text": "Ducks have webbed feet that help them paddle very fast in water.",
+          "category": "body",
+          "wonder_score": 5
+        },
+        {
+          "id": "duck_tier2_f5",
+          "text": "A baby duck is a fluffy little bird that is called a duckling.",
+          "category": "relationship",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "duck_tier2_q1",
+          "text": "What sound does a duck make when it talks?",
+          "type": "text",
+          "expected_answer": "'quack quack'",
+          "hint": "It is the noise you hear from a duck at a pond."
+        },
+        {
+          "id": "duck_tier2_q2",
+          "text": "What kind of beak does a duck have to eat food?",
+          "type": "text",
+          "expected_answer": "A wide and flat beak.",
+          "hint": "Its beak is not pointy like other birds' beaks."
+        },
+        {
+          "id": "duck_tier2_q3",
+          "text": "What are ducks great at doing because they love the water?",
+          "type": "text",
+          "expected_answer": "Swimming.",
+          "hint": "It is how they move around in a lake or a pond."
+        },
+        {
+          "id": "duck_tier2_q4",
+          "text": "What special feet help a duck paddle fast in the water?",
+          "type": "text",
+          "expected_answer": "Webbed feet.",
+          "hint": "The skin between their toes connects them all together."
+        },
+        {
+          "id": "duck_tier2_q5",
+          "text": "What do we call the fluffy little bird that is a baby duck?",
+          "type": "text",
+          "expected_answer": "A duckling.",
+          "hint": "This word sounds a little bit like the word 'duck'."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Quack, quack! Let's learn about the waddling birds we call ducks.",
+        "Have you seen a duck swimming in a pond with its family?",
+        "Cute little ducklings often follow their mother in a straight line.",
+        "Ducks are special birds with webbed feet that help them swim very well.",
+        "Let's find out some amazing things about the ducks you see at parks."
+      ],
+      "facts": [
+        {
+          "id": "duck_tier3_f1",
+          "text": "A duck's feathers are waterproof because they are covered in a special oil.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "duck_tier3_f2",
+          "text": "Ducks have webbed feet that work like little paddles to push through water.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "duck_tier3_f3",
+          "text": "Only female ducks make the loud 'quack' sound that we all know well.",
+          "category": "sound",
+          "wonder_score": 5
+        },
+        {
+          "id": "duck_tier3_f4",
+          "text": "Some ducks can sleep with one eye open to watch out for danger.",
+          "category": "behavior",
+          "wonder_score": 5
+        },
+        {
+          "id": "duck_tier3_f5",
+          "text": "A duck's flat beak helps it find yummy food in the soft mud.",
+          "category": "body",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "duck_tier3_q1",
+          "text": "Why don't a duck's feathers get soaking wet when it is in water?",
+          "type": "",
+          "expected_answer": "Their feathers are covered in a special oil that makes them waterproof.",
+          "hint": "It is something all over their feathers to protect them from water."
+        },
+        {
+          "id": "duck_tier3_q2",
+          "text": "What special body part helps a duck swim so well through the water?",
+          "type": "",
+          "expected_answer": "Their webbed feet work like paddles.",
+          "hint": "Look at what is between their toes; it helps them push water."
+        },
+        {
+          "id": "duck_tier3_q3",
+          "text": "Which kind of duck makes the very loud 'quack' sound we often hear?",
+          "type": "",
+          "expected_answer": "Only the female duck makes the loud 'quack' sound.",
+          "hint": "It is either the boy duck or the girl duck that quacks loudly."
+        },
+        {
+          "id": "duck_tier3_q4",
+          "text": "How can a duck stay safe from danger even while it is sleeping?",
+          "type": "",
+          "expected_answer": "It can sleep with one eye open to watch for danger.",
+          "hint": "Think about how it can keep watch for scary animals while resting."
+        },
+        {
+          "id": "duck_tier3_q5",
+          "text": "How does a duck's wide, flat beak help it find something to eat?",
+          "type": "",
+          "expected_answer": "It helps the duck find food in the soft mud.",
+          "hint": "Their beak is a special shape for searching for food in a wet place."
+        }
+      ]
+    }
+  },
+  {
+    "id": "animals_chicken",
+    "name": "Chicken",
+    "aliases": [
+      "hen",
+      "birdy",
+      "rooster",
+      "chick"
+    ],
+    "domain": "animals",
+    "category": [
+      "animal",
+      "bird",
+      "farm animal"
+    ],
+    "visual_features": {
+      "colors": [
+        "white",
+        "brown",
+        "black",
+        "red",
+        "yellow"
+      ],
+      "shapes": [
+        "round body",
+        "small head",
+        "two legs",
+        "two wings",
+        "tail feathers"
+      ],
+      "size": "about the size of a basketball",
+      "textures": [
+        "soft",
+        "fluffy",
+        "smooth"
+      ],
+      "distinctive_parts": [
+        "beak",
+        "comb",
+        "wattle",
+        "feathers"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Do you see the chicken?",
+        "Look, a chicken is here.",
+        "Let's learn about a chicken.",
+        "This is a farm bird.",
+        "A chicken is a small bird."
+      ],
+      "facts": [
+        {
+          "id": "chicken_tier1_f1",
+          "text": "A chicken has two legs.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "chicken_tier1_f2",
+          "text": "A chicken has a red comb.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "chicken_tier1_f3",
+          "text": "A chicken makes a cluck sound.",
+          "category": "sound",
+          "wonder_score": 2
+        },
+        {
+          "id": "chicken_tier1_f4",
+          "text": "A chicken pecks at the ground.",
+          "category": "behavior",
+          "wonder_score": 3
+        },
+        {
+          "id": "chicken_tier1_f5",
+          "text": "A baby chicken is a chick.",
+          "category": "relationship",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "chicken_tier1_q1",
+          "text": "How many legs does a chicken have?",
+          "type": "",
+          "expected_answer": "Two",
+          "hint": "You have two legs, too."
+        },
+        {
+          "id": "chicken_tier1_q2",
+          "text": "What color is a chicken's comb?",
+          "type": "",
+          "expected_answer": "Red",
+          "hint": "It is the same color as an apple."
+        },
+        {
+          "id": "chicken_tier1_q3",
+          "text": "What sound does a chicken make?",
+          "type": "",
+          "expected_answer": "A cluck sound",
+          "hint": "It is a short sound it makes."
+        },
+        {
+          "id": "chicken_tier1_q4",
+          "text": "What does a chicken do with its beak?",
+          "type": "",
+          "expected_answer": "Pecks at the ground",
+          "hint": "It looks for food down on the floor."
+        },
+        {
+          "id": "chicken_tier1_q5",
+          "text": "What is a baby chicken called?",
+          "type": "",
+          "expected_answer": "A chick",
+          "hint": "It is a tiny yellow bird."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn about the clucking chicken!",
+        "A chicken is a bird that lives on a farm.",
+        "Do you know about the fluffy farm chicken?",
+        "Have you seen a chicken peck at the ground?",
+        "Chickens can give us yummy eggs for breakfast."
+      ],
+      "facts": [
+        {
+          "id": "chicken_tier2_f1",
+          "text": "A chicken makes a 'cluck, cluck, cluck' sound.",
+          "category": "sound",
+          "wonder_score": 3
+        },
+        {
+          "id": "chicken_tier2_f2",
+          "text": "Chickens give us fresh and tasty eggs to eat.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "chicken_tier2_f3",
+          "text": "The red floppy thing on a chicken's head is a comb.",
+          "category": "body",
+          "wonder_score": 5
+        },
+        {
+          "id": "chicken_tier2_f4",
+          "text": "Chickens like to scratch and peck the ground for food.",
+          "category": "behavior",
+          "wonder_score": 3
+        },
+        {
+          "id": "chicken_tier2_f5",
+          "text": "A baby chicken is a small and yellow chick.",
+          "category": "relationship",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "chicken_tier2_q1",
+          "text": "What kind of sound does a chicken make on the farm?",
+          "type": "recall",
+          "expected_answer": "Cluck, cluck, cluck",
+          "hint": "It is a funny sound that they make with their beaks."
+        },
+        {
+          "id": "chicken_tier2_q2",
+          "text": "What special food do chickens give to us to eat?",
+          "type": "recall",
+          "expected_answer": "Eggs",
+          "hint": "We can eat them for breakfast in the morning."
+        },
+        {
+          "id": "chicken_tier2_q3",
+          "text": "What is the red floppy thing on a chicken's head called?",
+          "type": "recall",
+          "expected_answer": "A comb",
+          "hint": "It is not the kind of comb you use on your hair."
+        },
+        {
+          "id": "chicken_tier2_q4",
+          "text": "How does a chicken look for food in the dirt?",
+          "type": "recall",
+          "expected_answer": "It scratches and pecks",
+          "hint": "They use their feet and their beak to find little bugs."
+        },
+        {
+          "id": "chicken_tier2_q5",
+          "text": "What do we call a cute little baby chicken?",
+          "type": "recall",
+          "expected_answer": "A chick",
+          "hint": "It is a very short word and it sounds like 'quick'."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Let's learn about the feathery farm bird called a chicken.",
+        "Have you ever heard a chicken make a clucking sound?",
+        "Chickens are interesting birds that give us tasty eggs to eat.",
+        "These birds live together in groups on farms around the world.",
+        "Did you know chickens are distant relatives of the big T-Rex dinosaur?"
+      ],
+      "facts": [
+        {
+          "id": "chicken_tier3_f1",
+          "text": "Chickens take dust baths to keep their feathers clean from bugs.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "chicken_tier3_f2",
+          "text": "A mother hen clucks to her chicks while they are still inside their eggs.",
+          "category": "relationship",
+          "wonder_score": 5
+        },
+        {
+          "id": "chicken_tier3_f3",
+          "text": "Chickens have a pecking order to decide who eats or drinks first.",
+          "category": "behavior",
+          "wonder_score": 3
+        },
+        {
+          "id": "chicken_tier3_f4",
+          "text": "A chicken can remember and recognize over one hundred different faces.",
+          "category": "ability",
+          "wonder_score": 5
+        },
+        {
+          "id": "chicken_tier3_f5",
+          "text": "The red, fleshy part on top of a chicken's head is called a comb.",
+          "category": "appearance",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "chicken_tier3_q1",
+          "text": "Why do chickens roll around in the dirt and dust?",
+          "type": "open_question",
+          "expected_answer": "They take dust baths to keep their feathers clean from bugs.",
+          "hint": "Think about how they take a bath without using any water."
+        },
+        {
+          "id": "chicken_tier3_q2",
+          "text": "How does a mother hen talk to her babies before they are born?",
+          "type": "open_question",
+          "expected_answer": "She clucks to her chicks while they are still inside their eggs.",
+          "hint": "She uses a special sound, and the chicks can hear her through the shell."
+        },
+        {
+          "id": "chicken_tier3_q3",
+          "text": "What is a pecking order used for in a group of chickens?",
+          "type": "open_question",
+          "expected_answer": "The pecking order is used to decide who gets to eat or drink first.",
+          "hint": "It is a way to show which chicken is the boss of the group."
+        },
+        {
+          "id": "chicken_tier3_q4",
+          "text": "How many different faces can a chicken remember?",
+          "type": "open_question",
+          "expected_answer": "A chicken can remember and recognize over one hundred different faces.",
+          "hint": "It is a very big number, more than all the kids in your classroom."
+        },
+        {
+          "id": "chicken_tier3_q5",
+          "text": "What is the name of the red part on top of a chicken's head?",
+          "type": "open_question",
+          "expected_answer": "The red, fleshy part on top of a chicken's head is called a comb.",
+          "hint": "This word is also the name of a tool you use to fix your hair."
+        }
+      ]
+    }
+  },
+  {
+    "id": "animals_bird",
+    "name": "Bird",
+    "aliases": [
+      "birdie",
+      "tweety",
+      "chirpy",
+      "flyer"
+    ],
+    "domain": "animals",
+    "category": [
+      "animal",
+      "flying animal",
+      "pet"
+    ],
+    "visual_features": {
+      "colors": [
+        "brown",
+        "black",
+        "white",
+        "blue",
+        "red",
+        "yellow",
+        "gray"
+      ],
+      "shapes": [
+        "oval body",
+        "round head",
+        "long tail",
+        "thin legs"
+      ],
+      "size": "from smaller than a hand to as big as a cat",
+      "textures": [
+        "soft",
+        "smooth",
+        "fluffy",
+        "hard"
+      ],
+      "distinctive_parts": [
+        "feathers",
+        "wings",
+        "beak",
+        "claws"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look! It's a bird.",
+        "Do you see the bird?",
+        "A bird can fly in the sky.",
+        "Let's learn about a bird.",
+        "Here is a little bird."
+      ],
+      "facts": [
+        {
+          "id": "bird_tier1_f1",
+          "text": "A bird has two wings.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "bird_tier1_f2",
+          "text": "Some birds have red feathers.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "bird_tier1_f3",
+          "text": "Birds can sing a sweet song.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "bird_tier1_f4",
+          "text": "Birds build a nest for eggs.",
+          "category": "behavior",
+          "wonder_score": 5
+        },
+        {
+          "id": "bird_tier1_f5",
+          "text": "A bird has a hard beak.",
+          "category": "body",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "bird_tier1_q1",
+          "text": "How many wings does a bird have?",
+          "type": "direct",
+          "expected_answer": "two",
+          "hint": "Count them on its back."
+        },
+        {
+          "id": "bird_tier1_q2",
+          "text": "What color are some bird feathers?",
+          "type": "direct",
+          "expected_answer": "red",
+          "hint": "It is the color of an apple."
+        },
+        {
+          "id": "bird_tier1_q3",
+          "text": "What sweet sound can birds make?",
+          "type": "direct",
+          "expected_answer": "a song",
+          "hint": "It sounds like music in the trees."
+        },
+        {
+          "id": "bird_tier1_q4",
+          "text": "What do birds build for their eggs?",
+          "type": "direct",
+          "expected_answer": "a nest",
+          "hint": "It is a small home made of twigs."
+        },
+        {
+          "id": "bird_tier1_q5",
+          "text": "What hard part is on a bird's face?",
+          "type": "direct",
+          "expected_answer": "a beak",
+          "hint": "It uses this part to eat seeds."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "A bird is an animal that has two wings.",
+        "You can see birds flying in the blue sky.",
+        "Birds can be many pretty colors, like red or blue.",
+        "Let's learn some new things about amazing birds.",
+        "Do you know what kind of home a bird builds?"
+      ],
+      "facts": [
+        {
+          "id": "bird_tier2_f1",
+          "text": "Birds have soft feathers that cover their body.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "bird_tier2_f2",
+          "text": "Many birds make a 'tweet tweet' sound.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "bird_tier2_f3",
+          "text": "Birds build a nest for their eggs and babies.",
+          "category": "behavior",
+          "wonder_score": 5
+        },
+        {
+          "id": "bird_tier2_f4",
+          "text": "Most birds can fly up high in the sky.",
+          "category": "ability",
+          "wonder_score": 5
+        },
+        {
+          "id": "bird_tier2_f5",
+          "text": "Some birds are big and some birds are small.",
+          "category": "appearance",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "bird_tier2_q1",
+          "text": "What soft things cover a bird's whole body?",
+          "type": "direct_answer",
+          "expected_answer": "Feathers",
+          "hint": "They are not fur. They help birds stay warm."
+        },
+        {
+          "id": "bird_tier2_q2",
+          "text": "What sound do many birds make when they sing?",
+          "type": "direct_answer",
+          "expected_answer": "Tweet tweet",
+          "hint": "It is a happy little sound you hear outside."
+        },
+        {
+          "id": "bird_tier2_q3",
+          "text": "What home do birds build for their eggs?",
+          "type": "direct_answer",
+          "expected_answer": "A nest",
+          "hint": "They make it from twigs and leaves up in a tree."
+        },
+        {
+          "id": "bird_tier2_q4",
+          "text": "What can most birds do high up in the sky?",
+          "type": "direct_answer",
+          "expected_answer": "Fly",
+          "hint": "They use their strong wings to move through the air."
+        },
+        {
+          "id": "bird_tier2_q5",
+          "text": "Are all birds the same size?",
+          "type": "yes_no",
+          "expected_answer": "No",
+          "hint": "Think of a tiny bird and a very large bird."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Birds are special animals with feathers that help many of them fly.",
+        "You can see many different kinds of birds living all around the world.",
+        "Some birds sing beautiful songs, especially when the sun first comes up.",
+        "Did you know that birds are related to dinosaurs from a long time ago?",
+        "Birds build amazing nests to keep their little eggs and babies safe."
+      ],
+      "facts": [
+        {
+          "id": "bird_tier3_f1",
+          "text": "Birds have hollow bones which make their bodies very light for flying.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "bird_tier3_f2",
+          "text": "Many birds migrate, or travel long distances, to find food in winter.",
+          "category": "behavior",
+          "wonder_score": 3
+        },
+        {
+          "id": "bird_tier3_f3",
+          "text": "The bright colors of some male birds help them attract a female mate.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "bird_tier3_f4",
+          "text": "Scientists believe birds evolved from a group of dinosaurs that had feathers.",
+          "category": "relationship",
+          "wonder_score": 5
+        },
+        {
+          "id": "bird_tier3_f5",
+          "text": "Hummingbirds can flap their wings so fast that they can hover in place.",
+          "category": "ability",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "bird_tier3_q1",
+          "text": "What is special about a bird's bones that helps it to fly?",
+          "type": "direct_recall",
+          "expected_answer": "They have hollow bones which make their bodies light.",
+          "hint": "Think about what is inside their skeleton that makes them not heavy."
+        },
+        {
+          "id": "bird_tier3_q2",
+          "text": "Why do many birds travel to warmer places when winter comes around?",
+          "type": "direct_recall",
+          "expected_answer": "They travel to find food.",
+          "hint": "It is hard to find yummy bugs and seeds in the cold snow."
+        },
+        {
+          "id": "bird_tier3_q3",
+          "text": "Why do some boy birds have such bright and colorful feathers?",
+          "type": "direct_recall",
+          "expected_answer": "Their bright colors help them attract a female mate.",
+          "hint": "They use their amazing look to impress a partner to start a family."
+        },
+        {
+          "id": "bird_tier3_q4",
+          "text": "What ancient animals do scientists think are the ancestors of modern birds?",
+          "type": "direct_recall",
+          "expected_answer": "Scientists believe they evolved from a group of dinosaurs.",
+          "hint": "Think of the giant, scaly creatures from millions of years ago."
+        },
+        {
+          "id": "bird_tier3_q5",
+          "text": "How can a tiny hummingbird stay in one spot in the air?",
+          "type": "direct_recall",
+          "expected_answer": "They can flap their wings so fast that they can hover.",
+          "hint": "It has to do with how quickly they can move their very small wings."
+        }
+      ]
+    }
+  },
+  {
+    "id": "animals_tiger",
+    "name": "Tiger",
+    "aliases": [
+      "jungle cat",
+      "orange cat",
+      "big cat",
+      "stripes"
+    ],
+    "domain": "animals",
+    "category": [
+      "animal",
+      "wild animal",
+      "cat",
+      "mammal"
+    ],
+    "visual_features": {
+      "colors": [
+        "Orange",
+        "Black",
+        "White"
+      ],
+      "shapes": [
+        "Big body",
+        "Long tail",
+        "Round head",
+        "Pointy ears",
+        "Strong legs",
+        "Paws"
+      ],
+      "size": "Very big, bigger than a dog",
+      "textures": [
+        "Soft fur",
+        "Smooth fur"
+      ],
+      "distinctive_parts": [
+        "Black stripes",
+        "Big teeth",
+        "Sharp claws",
+        "Long whiskers"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Hello, big cat!",
+        "Look, a tiger!",
+        "See the tiger.",
+        "This is a tiger.",
+        "Meet the tiger."
+      ],
+      "facts": [
+        {
+          "id": "tiger_tier1_f1",
+          "text": "A tiger has black stripes.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "tiger_tier1_f2",
+          "text": "A tiger has a long tail.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "tiger_tier1_f3",
+          "text": "A tiger is orange.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "tiger_tier1_f4",
+          "text": "A tiger can make a big roar.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "tiger_tier1_f5",
+          "text": "A tiger has four legs.",
+          "category": "body",
+          "wonder_score": 1
+        }
+      ],
+      "questions": [
+        {
+          "id": "tiger_tier1_q1",
+          "text": "What color are tiger stripes?",
+          "type": "color",
+          "expected_answer": "black",
+          "hint": "Look at the lines on its fur."
+        },
+        {
+          "id": "tiger_tier1_q2",
+          "text": "Is a tiger tail long or short?",
+          "type": "comparison",
+          "expected_answer": "long",
+          "hint": "See its tail."
+        },
+        {
+          "id": "tiger_tier1_q3",
+          "text": "What color is a tiger?",
+          "type": "color",
+          "expected_answer": "orange",
+          "hint": "Look at its fur."
+        },
+        {
+          "id": "tiger_tier1_q4",
+          "text": "What sound does a tiger make?",
+          "type": "sound",
+          "expected_answer": "a big roar",
+          "hint": "It is loud."
+        },
+        {
+          "id": "tiger_tier1_q5",
+          "text": "How many legs does a tiger have?",
+          "type": "count",
+          "expected_answer": "four",
+          "hint": "Count its legs."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let us learn about the tiger.",
+        "A tiger is a big, wild cat.",
+        "Tigers have pretty orange and black stripes.",
+        "They live in big, green forests far away.",
+        "Tigers are strong and they can run fast."
+      ],
+      "facts": [
+        {
+          "id": "tiger_tier2_f1",
+          "text": "A tiger has orange fur and black stripes.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "tiger_tier2_f2",
+          "text": "A tiger is a very big type of cat.",
+          "category": "relationship",
+          "wonder_score": 2
+        },
+        {
+          "id": "tiger_tier2_f3",
+          "text": "A tiger can make a very loud roar sound.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "tiger_tier2_f4",
+          "text": "Tigers are good at swimming in water.",
+          "category": "ability",
+          "wonder_score": 3
+        },
+        {
+          "id": "tiger_tier2_f5",
+          "text": "Tigers use their sharp teeth to eat meat.",
+          "category": "function",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "tiger_tier2_q1",
+          "text": "What colors are on a tiger's fur?",
+          "type": "descriptive",
+          "expected_answer": "Orange and black",
+          "hint": "Think about its coat."
+        },
+        {
+          "id": "tiger_tier2_q2",
+          "text": "What kind of animal is a tiger?",
+          "type": "category",
+          "expected_answer": "A big cat",
+          "hint": "It is like a house pet, but bigger."
+        },
+        {
+          "id": "tiger_tier2_q3",
+          "text": "What loud sound does a tiger make?",
+          "type": "descriptive",
+          "expected_answer": "A roar",
+          "hint": "It is how it talks loudly."
+        },
+        {
+          "id": "tiger_tier2_q4",
+          "text": "What can tigers do well in water?",
+          "type": "ability",
+          "expected_answer": "Swim",
+          "hint": "They move through the water."
+        },
+        {
+          "id": "tiger_tier2_q5",
+          "text": "What do tigers use to eat their food?",
+          "type": "function",
+          "expected_answer": "Their sharp teeth",
+          "hint": "It helps them chew."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Look! A tiger is a big, striped cat.",
+        "Tigers are amazing animals that live in the wild.",
+        "Did you know tigers are super strong hunters?",
+        "A tiger's roar can be heard very far away.",
+        "Let's learn some cool things about tigers!"
+      ],
+      "facts": [
+        {
+          "id": "tiger_tier3_f1",
+          "text": "Tigers have orange fur and black stripes.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "tiger_tier3_f2",
+          "text": "Every tiger has special stripes, like our fingerprints.",
+          "category": "body",
+          "wonder_score": 5
+        },
+        {
+          "id": "tiger_tier3_f3",
+          "text": "Tigers are very good at swimming and like water.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "tiger_tier3_f4",
+          "text": "They use their strong claws to catch food.",
+          "category": "ability",
+          "wonder_score": 3
+        },
+        {
+          "id": "tiger_tier3_f5",
+          "text": "A tiger's loud roar can be heard far away.",
+          "category": "sound",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "tiger_tier3_q1",
+          "text": "What colors are a tiger's fur and stripes?",
+          "type": "recall",
+          "expected_answer": "Orange and black",
+          "hint": "Think about their skin covering."
+        },
+        {
+          "id": "tiger_tier3_q2",
+          "text": "What makes each tiger's stripes special?",
+          "type": "recall",
+          "expected_answer": "They are special, like fingerprints.",
+          "hint": "Think about what makes people different."
+        },
+        {
+          "id": "tiger_tier3_q3",
+          "text": "What do tigers like to do in the water?",
+          "type": "recall",
+          "expected_answer": "Swim",
+          "hint": "It's something you do in a pool."
+        },
+        {
+          "id": "tiger_tier3_q4",
+          "text": "What body part helps tigers catch their food?",
+          "type": "recall",
+          "expected_answer": "Claws",
+          "hint": "It's sharp and on their paws."
+        },
+        {
+          "id": "tiger_tier3_q5",
+          "text": "How far can a tiger's roar be heard?",
+          "type": "recall",
+          "expected_answer": "Far away",
+          "hint": "It's not just a little sound."
+        }
+      ]
+    }
+  }
+]

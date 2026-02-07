@@ -1,0 +1,4702 @@
+[
+  {
+    "id": "food_apple",
+    "name": "Apple",
+    "aliases": [
+      "snack",
+      "round fruit",
+      "green fruit",
+      "red fruit"
+    ],
+    "domain": "food",
+    "category": [
+      "fruit",
+      "healthy snack",
+      "food from a plant"
+    ],
+    "visual_features": {
+      "colors": [
+        "red",
+        "green",
+        "yellow"
+      ],
+      "shapes": [
+        "round",
+        "curvy"
+      ],
+      "size": "small enough to hold in one hand",
+      "textures": [
+        "smooth",
+        "hard",
+        "waxy"
+      ],
+      "distinctive_parts": [
+        "stem",
+        "skin",
+        "seeds",
+        "bumpy bottom"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look! It is an apple.",
+        "This is a big red apple.",
+        "Can you see the apple?",
+        "Here is a yummy apple.",
+        "What is this? It's an apple!"
+      ],
+      "facts": [
+        {
+          "id": "apple_tier1_f1",
+          "text": "An apple is round like a ball.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "apple_tier1_f2",
+          "text": "Some apples are bright red.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "apple_tier1_f3",
+          "text": "An apple has a short brown stem.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "apple_tier1_f4",
+          "text": "Apples have small seeds inside.",
+          "category": "body",
+          "wonder_score": 5
+        },
+        {
+          "id": "apple_tier1_f5",
+          "text": "We can eat the yummy apple.",
+          "category": "function",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "apple_tier1_q1",
+          "text": "What shape is an apple?",
+          "type": "text",
+          "expected_answer": "round",
+          "hint": "It looks like a small ball."
+        },
+        {
+          "id": "apple_tier1_q2",
+          "text": "What color can an apple be?",
+          "type": "text",
+          "expected_answer": "red",
+          "hint": "It is the color of a fire truck."
+        },
+        {
+          "id": "apple_tier1_q3",
+          "text": "What little stick is on top?",
+          "type": "text",
+          "expected_answer": "a stem",
+          "hint": "It is a short brown stick."
+        },
+        {
+          "id": "apple_tier1_q4",
+          "text": "What is inside the apple?",
+          "type": "text",
+          "expected_answer": "seeds",
+          "hint": "They are small and we do not eat them."
+        },
+        {
+          "id": "apple_tier1_q5",
+          "text": "What can we do with an apple?",
+          "type": "text",
+          "expected_answer": "eat it",
+          "hint": "We put it in our mouth and munch."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn about a round, red fruit.",
+        "Do you know what an apple is?",
+        "Here are some fun facts about apples.",
+        "This is a yummy treat called an apple.",
+        "Guess what? We can learn all about apples!"
+      ],
+      "facts": [
+        {
+          "id": "apple_tier2_f1",
+          "text": "An apple is a sweet fruit that grows on a tree.",
+          "category": "fact",
+          "wonder_score": 3
+        },
+        {
+          "id": "apple_tier2_f2",
+          "text": "Apples can be red, green, or even a bright yellow color.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "apple_tier2_f3",
+          "text": "An apple makes a loud crunch sound when you take a bite.",
+          "category": "sound",
+          "wonder_score": 3
+        },
+        {
+          "id": "apple_tier2_f4",
+          "text": "People use apples to make yummy apple juice and pies.",
+          "category": "function",
+          "wonder_score": 5
+        },
+        {
+          "id": "apple_tier2_f5",
+          "text": "An apple is a fruit, just like a banana or an orange.",
+          "category": "relationship",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "apple_tier2_q1",
+          "text": "Where does a sweet apple grow?",
+          "type": "direct",
+          "expected_answer": "An apple grows on a tree.",
+          "hint": "It grows up high on a big, tall plant."
+        },
+        {
+          "id": "apple_tier2_q2",
+          "text": "What colors can an apple be?",
+          "type": "direct",
+          "expected_answer": "Apples can be red, green, or yellow.",
+          "hint": "Think of the colors of a stop light."
+        },
+        {
+          "id": "apple_tier2_q3",
+          "text": "What sound does an apple make when you eat it?",
+          "type": "direct",
+          "expected_answer": "An apple makes a loud crunch sound.",
+          "hint": "It is the same sound as walking on dry leaves."
+        },
+        {
+          "id": "apple_tier2_q4",
+          "text": "What can you make using lots of apples?",
+          "type": "direct",
+          "expected_answer": "People can make apple juice and pies.",
+          "hint": "One is a sweet drink and one is a yummy dessert."
+        },
+        {
+          "id": "apple_tier2_q5",
+          "text": "What kind of food is an apple?",
+          "type": "direct",
+          "expected_answer": "An apple is a fruit.",
+          "hint": "It is the same kind of food as a banana."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Did you know that apples are one of the world's favorite fruits?",
+        "Let's learn some amazing secrets about the crunchy, sweet apple.",
+        "Apples are not just for eating; they have a very interesting story.",
+        "You might see an apple every day, but do you know its secrets?",
+        "Get ready to explore the wonderful world of the amazing apple."
+      ],
+      "facts": [
+        {
+          "id": "apple_tier3_f1",
+          "text": "The very first apples grew a long time ago in faraway mountains.",
+          "category": "fact",
+          "wonder_score": 3
+        },
+        {
+          "id": "apple_tier3_f2",
+          "text": "There are thousands of types of apples, like red, green, and yellow.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "apple_tier3_f3",
+          "text": "An apple tree is a surprising cousin to the beautiful rose plant.",
+          "category": "relationship",
+          "wonder_score": 5
+        },
+        {
+          "id": "apple_tier3_f4",
+          "text": "Apples can float in water because their bodies are full of tiny air pockets.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "apple_tier3_f5",
+          "text": "The apple's skin works like a jacket to protect the juicy fruit inside.",
+          "category": "function",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "apple_tier3_q1",
+          "text": "Where did the very first apples grow a long, long time ago?",
+          "type": "open_ended",
+          "expected_answer": "They grew in faraway mountains.",
+          "hint": "Think about very high places on the land with lots of rocks and trees."
+        },
+        {
+          "id": "apple_tier3_q2",
+          "text": "Are there only a few types of apples, or are there many?",
+          "type": "open_ended",
+          "expected_answer": "There are thousands of types of apples.",
+          "hint": "Think about all the different colors you can find in the grocery store."
+        },
+        {
+          "id": "apple_tier3_q3",
+          "text": "What beautiful flower is a surprising relative of the apple tree?",
+          "type": "open_ended",
+          "expected_answer": "The rose plant.",
+          "hint": "This flower is often red and is given as a gift on Valentine's Day."
+        },
+        {
+          "id": "apple_tier3_q4",
+          "text": "Why are apples able to float when you put them in a bowl of water?",
+          "type": "open_ended",
+          "expected_answer": "They are full of tiny air pockets.",
+          "hint": "It has to do with something invisible inside the apple that is also in a balloon."
+        },
+        {
+          "id": "apple_tier3_q5",
+          "text": "What important job does an apple's skin do for the fruit?",
+          "type": "open_ended",
+          "expected_answer": "It works like a jacket to protect the juicy fruit inside.",
+          "hint": "It keeps the inside part safe, just like your coat keeps you warm."
+        }
+      ]
+    }
+  },
+  {
+    "id": "food_banana",
+    "name": "Banana",
+    "aliases": [
+      "monkey food",
+      "yellow fruit",
+      "nana"
+    ],
+    "domain": "food",
+    "category": [
+      "fruit",
+      "snack",
+      "healthy food"
+    ],
+    "visual_features": {
+      "colors": [
+        "yellow",
+        "green",
+        "brown"
+      ],
+      "shapes": [
+        "long",
+        "curved",
+        "rounded"
+      ],
+      "size": "About the size of a grown-up's hand",
+      "textures": [
+        "smooth peel",
+        "soft inside",
+        "mushy"
+      ],
+      "distinctive_parts": [
+        "peel",
+        "stem",
+        "black tip"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look at this banana.",
+        "Let's learn about a fruit.",
+        "Do you like to eat bananas?",
+        "It is a long, yellow fruit.",
+        "Here is a yummy banana."
+      ],
+      "facts": [
+        {
+          "id": "banana_tier1_f1",
+          "text": "A banana is long and yellow.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "banana_tier1_f2",
+          "text": "You peel a banana to eat it.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "banana_tier1_f3",
+          "text": "Bananas grow up high in a tree.",
+          "category": "relationship",
+          "wonder_score": 4
+        },
+        {
+          "id": "banana_tier1_f4",
+          "text": "The inside of a banana is soft.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "banana_tier1_f5",
+          "text": "Monkeys love to eat bananas.",
+          "category": "relationship",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "banana_tier1_q1",
+          "text": "What color is a banana?",
+          "type": "open",
+          "expected_answer": "yellow",
+          "hint": "It is the same color as the sun."
+        },
+        {
+          "id": "banana_tier1_q2",
+          "text": "What do you do before you eat it?",
+          "type": "open",
+          "expected_answer": "peel it",
+          "hint": "You take its yellow skin off."
+        },
+        {
+          "id": "banana_tier1_q3",
+          "text": "Where do bananas grow?",
+          "type": "open",
+          "expected_answer": "in a tree",
+          "hint": "They grow way up high."
+        },
+        {
+          "id": "banana_tier1_q4",
+          "text": "Is a banana hard or soft?",
+          "type": "open",
+          "expected_answer": "soft",
+          "hint": "It is very easy to chew."
+        },
+        {
+          "id": "banana_tier1_q5",
+          "text": "What animal loves bananas?",
+          "type": "open",
+          "expected_answer": "a monkey",
+          "hint": "This animal swings from trees."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn about a yummy yellow fruit called a banana.",
+        "A banana is a long fruit that is very easy to peel.",
+        "This sweet fruit gives you lots of good energy to play.",
+        "Monkeys love to eat this tasty fruit, and so do we!",
+        "It is a soft and sweet snack that is fun to eat."
+      ],
+      "facts": [
+        {
+          "id": "banana_tier2_f1",
+          "text": "A ripe banana is long and has a yellow peel.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "banana_tier2_f2",
+          "text": "You can peel a banana to eat the soft fruit inside.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "banana_tier2_f3",
+          "text": "Bananas grow in big bunches on very tall plants.",
+          "category": "relationship",
+          "wonder_score": 4
+        },
+        {
+          "id": "banana_tier2_f4",
+          "text": "Green bananas are not sweet, but yellow ones are very sweet.",
+          "category": "fact",
+          "wonder_score": 3
+        },
+        {
+          "id": "banana_tier2_f5",
+          "text": "A banana is much softer to eat than a crunchy apple.",
+          "category": "fact",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "banana_tier2_q1",
+          "text": "What color is a banana when it is ready to eat?",
+          "type": "fill_in_the_blanks",
+          "expected_answer": "Yellow",
+          "hint": "It is the same color as a bright, happy sun."
+        },
+        {
+          "id": "banana_tier2_q2",
+          "text": "What do you do to a banana before you eat the inside?",
+          "type": "fill_in_the_blanks",
+          "expected_answer": "Peel it",
+          "hint": "You have to take its yellow 'jacket' off first."
+        },
+        {
+          "id": "banana_tier2_q3",
+          "text": "True or false: Bananas grow all alone on a plant.",
+          "type": "true_or_false",
+          "expected_answer": "False",
+          "hint": "They like to grow together with lots of other bananas."
+        },
+        {
+          "id": "banana_tier2_q4",
+          "text": "Which banana is the sweet one, green or yellow?",
+          "type": "multiple_choice",
+          "expected_answer": "The yellow one",
+          "hint": "The one that is ripe and ready to eat is sweet."
+        },
+        {
+          "id": "banana_tier2_q5",
+          "text": "Which fruit is softer, a banana or an apple?",
+          "type": "multiple_choice",
+          "expected_answer": "A banana",
+          "hint": "One of them makes a loud CRUNCH when you bite it."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Let's learn about the yummy, yellow fruit called a banana!",
+        "Bananas are a sweet and soft fruit that many people love.",
+        "Did you know that bananas grow in big groups called bunches?",
+        "You can easily peel a banana to eat the tasty fruit inside.",
+        "Bananas give you energy to play and learn throughout the day."
+      ],
+      "facts": [
+        {
+          "id": "banana_tier3_f1",
+          "text": "A banana is actually a special kind of fruit called a berry.",
+          "category": "fact",
+          "wonder_score": 5
+        },
+        {
+          "id": "banana_tier3_f2",
+          "text": "Bananas grow on very large plants that just look like trees.",
+          "category": "relationship",
+          "wonder_score": 4
+        },
+        {
+          "id": "banana_tier3_f3",
+          "text": "Bananas turn from green to yellow when they become ripe and sweet.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "banana_tier3_f4",
+          "text": "Wild bananas that grow on their own have large, hard seeds inside.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "banana_tier3_f5",
+          "text": "People first started growing bananas many thousands of years ago in Asia.",
+          "category": "fact",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "banana_tier3_q1",
+          "text": "What special kind of fruit is a banana known as to scientists?",
+          "type": "",
+          "expected_answer": "A banana is a type of berry.",
+          "hint": "This fruit group often includes grapes and blueberries."
+        },
+        {
+          "id": "banana_tier3_q2",
+          "text": "Do bananas grow on trees or on a different kind of plant?",
+          "type": "",
+          "expected_answer": "They grow on very large plants that look like trees.",
+          "hint": "It is a plant that is as tall as a tree."
+        },
+        {
+          "id": "banana_tier3_q3",
+          "text": "Why does a banana's color change from green to yellow?",
+          "type": "",
+          "expected_answer": "It turns yellow when it becomes ripe and sweet.",
+          "hint": "The color change tells you it's ready to eat."
+        },
+        {
+          "id": "banana_tier3_q4",
+          "text": "What does a wild banana have inside that a store banana does not?",
+          "type": "",
+          "expected_answer": "Large, hard seeds.",
+          "hint": "You find these in the middle of many other fruits."
+        },
+        {
+          "id": "banana_tier3_q5",
+          "text": "On which continent did people first start to grow bananas?",
+          "type": "",
+          "expected_answer": "People first started growing them in Asia.",
+          "hint": "It is the largest continent in the world."
+        }
+      ]
+    }
+  },
+  {
+    "id": "food_carrot",
+    "name": "Carrot",
+    "aliases": [
+      "snack stick",
+      "veggie stick",
+      "bunny food",
+      "orange veggie"
+    ],
+    "domain": "food",
+    "category": [
+      "vegetable",
+      "healthy snack",
+      "plant",
+      "food"
+    ],
+    "visual_features": {
+      "colors": [
+        "orange",
+        "green"
+      ],
+      "shapes": [
+        "cone",
+        "pointy",
+        "long"
+      ],
+      "size": "From short and chubby to long and skinny",
+      "textures": [
+        "hard",
+        "smooth",
+        "bumpy"
+      ],
+      "distinctive_parts": [
+        "pointy orange root",
+        "green leafy top"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look, a yummy carrot!",
+        "Do you see the carrot?",
+        "Let's learn about a carrot.",
+        "This is an orange food.",
+        "What do bunnies like to eat?"
+      ],
+      "facts": [
+        {
+          "id": "carrot_tier1_f1",
+          "text": "A carrot is long and orange.",
+          "category": "appearance",
+          "wonder_score": 1
+        },
+        {
+          "id": "carrot_tier1_f2",
+          "text": "It has green leaves on top.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "carrot_tier1_f3",
+          "text": "A carrot has one pointy end.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "carrot_tier1_f4",
+          "text": "It makes a crunchy sound.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "carrot_tier1_f5",
+          "text": "Bunnies like to eat carrots.",
+          "category": "relationship",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "carrot_tier1_q1",
+          "text": "What color is a carrot?",
+          "type": "direct",
+          "expected_answer": "orange",
+          "hint": "It is the same color as a pumpkin."
+        },
+        {
+          "id": "carrot_tier1_q2",
+          "text": "What is on top of a carrot?",
+          "type": "direct",
+          "expected_answer": "green leaves",
+          "hint": "It is the green part, like grass."
+        },
+        {
+          "id": "carrot_tier1_q3",
+          "text": "How many pointy ends does it have?",
+          "type": "direct",
+          "expected_answer": "one",
+          "hint": "Count the sharp parts."
+        },
+        {
+          "id": "carrot_tier1_q4",
+          "text": "What sound does a carrot make?",
+          "type": "direct",
+          "expected_answer": "a crunchy sound",
+          "hint": "Listen when you take a big bite."
+        },
+        {
+          "id": "carrot_tier1_q5",
+          "text": "What animal likes to eat carrots?",
+          "type": "direct",
+          "expected_answer": "bunnies",
+          "hint": "An animal with long ears that hops."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "A carrot is a long, orange root veggie.",
+        "Let's learn all about the yummy, crunchy carrot.",
+        "Carrots are a healthy snack that you can eat.",
+        "Rabbits in stories often love to eat carrots.",
+        "This orange veggie grows deep down in the ground."
+      ],
+      "facts": [
+        {
+          "id": "carrot_tier2_f1",
+          "text": "A carrot is a crunchy root we can eat.",
+          "category": "function",
+          "wonder_score": 2
+        },
+        {
+          "id": "carrot_tier2_f2",
+          "text": "Most carrots are bright orange but some can be purple.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "carrot_tier2_f3",
+          "text": "Eating carrots helps to keep your eyes strong and healthy.",
+          "category": "function",
+          "wonder_score": 5
+        },
+        {
+          "id": "carrot_tier2_f4",
+          "text": "Carrots make a loud crunchy sound when you bite them.",
+          "category": "sound",
+          "wonder_score": 3
+        },
+        {
+          "id": "carrot_tier2_f5",
+          "text": "A carrot is much harder than a soft, squishy tomato.",
+          "category": "fact",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "carrot_tier2_q1",
+          "text": "What kind of food is a carrot that we can eat?",
+          "type": "direct_recall",
+          "expected_answer": "A crunchy root.",
+          "hint": "It grows under the ground and makes a sound when bitten."
+        },
+        {
+          "id": "carrot_tier2_q2",
+          "text": "What is the most common color for a carrot?",
+          "type": "direct_recall",
+          "expected_answer": "Bright orange.",
+          "hint": "It is the same color as the fruit with the same name."
+        },
+        {
+          "id": "carrot_tier2_q3",
+          "text": "What part of your body does eating carrots help keep strong?",
+          "type": "direct_recall",
+          "expected_answer": "Your eyes.",
+          "hint": "You use this part of your body to see all your toys."
+        },
+        {
+          "id": "carrot_tier2_q4",
+          "text": "What sound does a carrot make when you take a bite?",
+          "type": "direct_recall",
+          "expected_answer": "A loud crunchy sound.",
+          "hint": "It is a sharp noise like stepping on dry leaves."
+        },
+        {
+          "id": "carrot_tier2_q5",
+          "text": "Is a carrot harder or softer than a soft tomato?",
+          "type": "direct_recall",
+          "expected_answer": "Harder.",
+          "hint": "Think about which one you could snap in half with your hands."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Let's learn about the crunchy, orange vegetable called a carrot.",
+        "Did you know that carrots grow deep under the ground?",
+        "Find out how this yummy root vegetable can help your body.",
+        "Guess what? Carrots were not always the orange color we see today.",
+        "Many cute animals, like rabbits, love to snack on carrots."
+      ],
+      "facts": [
+        {
+          "id": "carrot_tier3_f1",
+          "text": "The very first carrots grown by people were actually purple.",
+          "category": "fact",
+          "wonder_score": 5
+        },
+        {
+          "id": "carrot_tier3_f2",
+          "text": "Carrots are the root of a plant that grows underground.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "carrot_tier3_f3",
+          "text": "Carrots contain a special vitamin that helps keep your eyes healthy.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "carrot_tier3_f4",
+          "text": "The green, leafy part of the carrot grows above the ground.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "carrot_tier3_f5",
+          "text": "Bunnies are well-known animal friends that really enjoy eating carrots.",
+          "category": "relationship",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "carrot_tier3_q1",
+          "text": "What color were the first carrots that people grew a long time ago?",
+          "type": "text",
+          "expected_answer": "Purple",
+          "hint": "It is a color that rhymes with 'urple' and is often for royalty."
+        },
+        {
+          "id": "carrot_tier3_q2",
+          "text": "Which part of the carrot plant do we eat that grows underground?",
+          "type": "text",
+          "expected_answer": "The root",
+          "hint": "This part of the plant soaks up water from the dirt."
+        },
+        {
+          "id": "carrot_tier3_q3",
+          "text": "What body part do carrots help keep healthy so you can see well?",
+          "type": "text",
+          "expected_answer": "Eyes",
+          "hint": "You use this part of your body to read books and watch cartoons."
+        },
+        {
+          "id": "carrot_tier3_q4",
+          "text": "What color are the leaves that grow above the ground on a carrot?",
+          "type": "text",
+          "expected_answer": "Green",
+          "hint": "It is the same color as the grass on a sunny day."
+        },
+        {
+          "id": "carrot_tier3_q5",
+          "text": "Which animal with long ears is famous for loving carrots?",
+          "type": "text",
+          "expected_answer": "Bunnies",
+          "hint": "This animal hops around and might live in your backyard."
+        }
+      ]
+    }
+  },
+  {
+    "id": "food_egg",
+    "name": "Egg",
+    "aliases": [
+      "scrambled egg",
+      "eggy",
+      "boiled egg",
+      "fried egg"
+    ],
+    "domain": "food",
+    "category": [
+      "food",
+      "breakfast food",
+      "farm food",
+      "cooking ingredient"
+    ],
+    "visual_features": {
+      "colors": [
+        "white",
+        "brown",
+        "yellow"
+      ],
+      "shapes": [
+        "oval",
+        "round"
+      ],
+      "size": "small enough to hold in one hand",
+      "textures": [
+        "smooth",
+        "hard",
+        "slimy",
+        "wet"
+      ],
+      "distinctive_parts": [
+        "shell",
+        "yolk",
+        "egg white"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look, it's an egg!",
+        "Let's learn about an egg.",
+        "Do you see the egg?",
+        "Here is a small egg.",
+        "What is this? An egg!"
+      ],
+      "facts": [
+        {
+          "id": "egg_tier1_f1",
+          "text": "An egg has a hard shell.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "egg_tier1_f2",
+          "text": "Some eggs are white or brown.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "egg_tier1_f3",
+          "text": "An egg is smooth and round.",
+          "category": "appearance",
+          "wonder_score": 1
+        },
+        {
+          "id": "egg_tier1_f4",
+          "text": "An egg has a yellow yolk.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "egg_tier1_f5",
+          "text": "A chicken lays an egg.",
+          "category": "relationship",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "egg_tier1_q1",
+          "text": "What is on the egg's outside?",
+          "type": "recall",
+          "expected_answer": "A hard shell.",
+          "hint": "You can tap on it."
+        },
+        {
+          "id": "egg_tier1_q2",
+          "text": "What color can an egg be?",
+          "type": "recall",
+          "expected_answer": "White or brown.",
+          "hint": "Look at the eggs in a box."
+        },
+        {
+          "id": "egg_tier1_q3",
+          "text": "What shape is an egg?",
+          "type": "recall",
+          "expected_answer": "Smooth and round.",
+          "hint": "It can roll on the table."
+        },
+        {
+          "id": "egg_tier1_q4",
+          "text": "What is the yellow part called?",
+          "type": "recall",
+          "expected_answer": "Yolk.",
+          "hint": "It is in the middle."
+        },
+        {
+          "id": "egg_tier1_q5",
+          "text": "What animal lays an egg?",
+          "type": "recall",
+          "expected_answer": "A chicken.",
+          "hint": "It says 'cluck cluck'."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Look, it's an egg!",
+        "Let's learn all about an egg.",
+        "Do you know about eggs?",
+        "Some animals lay eggs.",
+        "This is a small, oval egg."
+      ],
+      "facts": [
+        {
+          "id": "egg_tier2_f1",
+          "text": "An egg has a hard shell on the outside.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "egg_tier2_f2",
+          "text": "Some eggs are white and some eggs are brown.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "egg_tier2_f3",
+          "text": "People eat eggs for a very yummy breakfast.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "egg_tier2_f4",
+          "text": "A baby bird can grow inside of an egg.",
+          "category": "function",
+          "wonder_score": 5
+        },
+        {
+          "id": "egg_tier2_f5",
+          "text": "Cooking an egg makes the inside firm to eat.",
+          "category": "function",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "egg_tier2_q1",
+          "text": "What does an egg have on the outside?",
+          "type": "open_ended",
+          "expected_answer": "A hard shell",
+          "hint": "It protects the soft part that is inside."
+        },
+        {
+          "id": "egg_tier2_q2",
+          "text": "What are two colors that an egg can be?",
+          "type": "open_ended",
+          "expected_answer": "White and brown",
+          "hint": "One color is like snow, one is like dirt."
+        },
+        {
+          "id": "egg_tier2_q3",
+          "text": "What meal can you eat eggs for?",
+          "type": "open_ended",
+          "expected_answer": "Breakfast",
+          "hint": "It is the very first meal of the day."
+        },
+        {
+          "id": "egg_tier2_q4",
+          "text": "What can grow inside of an egg?",
+          "type": "open_ended",
+          "expected_answer": "A baby bird",
+          "hint": "It has wings and can learn how to fly."
+        },
+        {
+          "id": "egg_tier2_q5",
+          "text": "What does cooking do to the inside of an egg?",
+          "type": "open_ended",
+          "expected_answer": "It makes it firm",
+          "hint": "It changes from runny to solid and ready to eat."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Did you know that many baby animals start their life inside an egg?",
+        "Eggs are amazing little packages that hold and protect a growing baby.",
+        "Let's learn about the different kinds of eggs you can find in nature.",
+        "Some eggs are for eating, and some are for hatching new life.",
+        "Have you ever wondered what is inside an egg before it hatches?"
+      ],
+      "facts": [
+        {
+          "id": "egg_tier3_f1",
+          "text": "The shell of an egg has tiny holes called pores to let air inside.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "egg_tier3_f2",
+          "text": "The yolk is the yellow part that gives food to the growing baby animal.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "egg_tier3_f3",
+          "text": "Birds, reptiles, insects, and fish all lay eggs to have their babies.",
+          "category": "relationship",
+          "wonder_score": 4
+        },
+        {
+          "id": "egg_tier3_f4",
+          "text": "A chicken's earlobe color can often tell you the color of its eggshell.",
+          "category": "fact",
+          "wonder_score": 5
+        },
+        {
+          "id": "egg_tier3_f5",
+          "text": "Eggs can be many different shapes, like round, oval, or even pointy.",
+          "category": "appearance",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "egg_tier3_q1",
+          "text": "Why does an eggshell have tiny holes called pores?",
+          "type": "open-ended",
+          "expected_answer": "To let air inside for the baby animal.",
+          "hint": "Think about what all living things need to breathe."
+        },
+        {
+          "id": "egg_tier3_q2",
+          "text": "What is the job of the yellow yolk inside of an egg?",
+          "type": "open-ended",
+          "expected_answer": "It gives food to the growing baby animal.",
+          "hint": "It's like a lunchbox for the baby before it hatches."
+        },
+        {
+          "id": "egg_tier3_q3",
+          "text": "Which types of animals lay eggs to have their babies?",
+          "type": "open-ended",
+          "expected_answer": "Birds, reptiles, insects, and fish all lay eggs.",
+          "hint": "Think about animals that can fly, swim, and crawl."
+        },
+        {
+          "id": "egg_tier3_q4",
+          "text": "What part of a chicken can sometimes tell you the color of its eggs?",
+          "type": "open-ended",
+          "expected_answer": "The chicken's earlobes.",
+          "hint": "It's a part on the chicken's head, near where it would hear."
+        },
+        {
+          "id": "egg_tier3_q5",
+          "text": "Are all eggs the same oval shape we see from chickens?",
+          "type": "yes-no",
+          "expected_answer": "No, eggs can be many different shapes, like round or pointy.",
+          "hint": "Think about eggs from different kinds of animals."
+        }
+      ]
+    }
+  },
+  {
+    "id": "food_bread",
+    "name": "Bread",
+    "aliases": [
+      "slice",
+      "bun",
+      "roll",
+      "toast",
+      "loaf"
+    ],
+    "domain": "food",
+    "category": [
+      "food",
+      "grain",
+      "bakery food"
+    ],
+    "visual_features": {
+      "colors": [
+        "brown",
+        "white",
+        "tan"
+      ],
+      "shapes": [
+        "square",
+        "rectangle",
+        "circle",
+        "oval"
+      ],
+      "size": "from a small roll to a long loaf",
+      "textures": [
+        "soft",
+        "fluffy",
+        "crunchy",
+        "bumpy"
+      ],
+      "distinctive_parts": [
+        "crust",
+        "slice",
+        "seeds"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look, it is some bread.",
+        "Let's learn about bread.",
+        "Do you like to eat bread?",
+        "This is some yummy bread.",
+        "Let's look at some bread."
+      ],
+      "facts": [
+        {
+          "id": "bread_tier1_f1",
+          "text": "The top of bread is brown.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "bread_tier1_f2",
+          "text": "The inside of bread is soft.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "bread_tier1_f3",
+          "text": "We eat bread with our mouths.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "bread_tier1_f4",
+          "text": "Bread can come in many slices.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "bread_tier1_f5",
+          "text": "Bread is a yummy food.",
+          "category": "fact",
+          "wonder_score": 1
+        }
+      ],
+      "questions": [
+        {
+          "id": "bread_tier1_q1",
+          "text": "What color is the top of bread?",
+          "type": "text",
+          "expected_answer": "Brown",
+          "hint": "It is the same color as wood."
+        },
+        {
+          "id": "bread_tier1_q2",
+          "text": "Is the inside of bread hard or soft?",
+          "type": "choice",
+          "expected_answer": "Soft",
+          "hint": "It feels like a small pillow."
+        },
+        {
+          "id": "bread_tier1_q3",
+          "text": "What part of you eats bread?",
+          "type": "text",
+          "expected_answer": "Our mouths",
+          "hint": "It is the part you use to talk."
+        },
+        {
+          "id": "bread_tier1_q4",
+          "text": "Does bread come as one or many?",
+          "type": "choice",
+          "expected_answer": "Many slices",
+          "hint": "You can count them one by one."
+        },
+        {
+          "id": "bread_tier1_q5",
+          "text": "Is bread a food or a toy?",
+          "type": "choice",
+          "expected_answer": "Food",
+          "hint": "You can eat it for your lunch."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn all about bread.",
+        "Bread is a food we eat.",
+        "Do you know what bread is?",
+        "Have you ever eaten yummy bread?",
+        "What can you make with some bread?"
+      ],
+      "facts": [
+        {
+          "id": "bread_tier2_f1",
+          "text": "Bread is a food that many people eat every day.",
+          "category": "function",
+          "wonder_score": 2
+        },
+        {
+          "id": "bread_tier2_f2",
+          "text": "Some bread is soft and some bread has a hard crust.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "bread_tier2_f3",
+          "text": "You can use bread to make a yummy sandwich for lunch.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "bread_tier2_f4",
+          "text": "Flour, water, and yeast are used to make most bread.",
+          "category": "fact",
+          "wonder_score": 5
+        },
+        {
+          "id": "bread_tier2_f5",
+          "text": "Bread comes in many shapes like squares, long sticks, or circles.",
+          "category": "appearance",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "bread_tier2_q1",
+          "text": "What food do many people eat almost every single day?",
+          "type": "",
+          "expected_answer": "Bread",
+          "hint": "You might eat it for breakfast as toast."
+        },
+        {
+          "id": "bread_tier2_q2",
+          "text": "What does the outside of some bread feel like?",
+          "type": "",
+          "expected_answer": "A hard crust",
+          "hint": "It can be crunchy when you take a bite."
+        },
+        {
+          "id": "bread_tier2_q3",
+          "text": "What yummy meal can you make with bread for lunch?",
+          "type": "",
+          "expected_answer": "A sandwich",
+          "hint": "It has food in the middle of two slices of bread."
+        },
+        {
+          "id": "bread_tier2_q4",
+          "text": "What three things are often used to make bread?",
+          "type": "",
+          "expected_answer": "Flour, water, and yeast",
+          "hint": "One of them is a white powder from wheat."
+        },
+        {
+          "id": "bread_tier2_q5",
+          "text": "What is a shape that some bread can be?",
+          "type": "",
+          "expected_answer": "Square, circle, or long stick",
+          "hint": "Think about the shape of a slice for a sandwich."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Bread is a yummy food that people eat all over the world.",
+        "Have you ever wondered how soft, fluffy bread is made?",
+        "Let's explore the amazing world of bread in its many shapes.",
+        "People have been baking and eating bread for a very long time.",
+        "Bread can be flat like a pancake or a big, round loaf."
+      ],
+      "facts": [
+        {
+          "id": "bread_tier3_f1",
+          "text": "Tiny living things called yeast make bread get big and fluffy.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "bread_tier3_f2",
+          "text": "Toasting bread uses heat to make it turn brown and crispy.",
+          "category": "behavior",
+          "wonder_score": 3
+        },
+        {
+          "id": "bread_tier3_f3",
+          "text": "Thousands of years ago, people baked the first bread on hot rocks.",
+          "category": "fact",
+          "wonder_score": 5
+        },
+        {
+          "id": "bread_tier3_f4",
+          "text": "A sandwich is a meal made with fillings between two bread slices.",
+          "category": "relationship",
+          "wonder_score": 2
+        },
+        {
+          "id": "bread_tier3_f5",
+          "text": "Bread is made from flour, which is ground-up grains like wheat.",
+          "category": "fact",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "bread_tier3_q1",
+          "text": "What tiny living thing helps bread become big and fluffy?",
+          "type": "text_input",
+          "expected_answer": "Yeast",
+          "hint": "It's a funny-sounding word for something that helps dough grow."
+        },
+        {
+          "id": "bread_tier3_q2",
+          "text": "What does heat from a toaster do to a slice of bread?",
+          "type": "text_input",
+          "expected_answer": "It makes it brown and crispy",
+          "hint": "Think about what happens when you put soft bread in a toaster."
+        },
+        {
+          "id": "bread_tier3_q3",
+          "text": "A very long time ago, what did people bake the first bread on?",
+          "type": "text_input",
+          "expected_answer": "Hot rocks",
+          "hint": "They did not have ovens, so they used something hot from nature."
+        },
+        {
+          "id": "bread_tier3_q4",
+          "text": "What do you call a meal with fillings between two pieces of bread?",
+          "type": "text_input",
+          "expected_answer": "A sandwich",
+          "hint": "You might take one of these in your lunchbox to school."
+        },
+        {
+          "id": "bread_tier3_q5",
+          "text": "What powder, made from grains like wheat, is used to make bread?",
+          "type": "text_input",
+          "expected_answer": "Flour",
+          "hint": "It's a white powder that you mix with water to make dough."
+        }
+      ]
+    }
+  },
+  {
+    "id": "food_milk",
+    "name": "Milk",
+    "aliases": [
+      "moo juice",
+      "drink",
+      "milky",
+      "white drink"
+    ],
+    "domain": "food",
+    "category": [
+      "food",
+      "drink",
+      "dairy food"
+    ],
+    "visual_features": {
+      "colors": [
+        "white"
+      ],
+      "shapes": [
+        "puddle",
+        "splash",
+        "drip",
+        "stream"
+      ],
+      "size": "Fills a small glass or a large jug",
+      "textures": [
+        "wet",
+        "smooth",
+        "runny"
+      ],
+      "distinctive_parts": [
+        "bubbles",
+        "foam",
+        "swirls"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Do you see the milk?",
+        "Let's learn all about milk.",
+        "Milk is good to drink.",
+        "Look at this white milk.",
+        "What do we know of milk?"
+      ],
+      "facts": [
+        {
+          "id": "milk_tier1_f1",
+          "text": "Milk is a white drink.",
+          "category": "appearance",
+          "wonder_score": 1
+        },
+        {
+          "id": "milk_tier1_f2",
+          "text": "We drink milk from a cup.",
+          "category": "function",
+          "wonder_score": 2
+        },
+        {
+          "id": "milk_tier1_f3",
+          "text": "Milk comes from a big cow.",
+          "category": "relationship",
+          "wonder_score": 4
+        },
+        {
+          "id": "milk_tier1_f4",
+          "text": "Milk helps your bones grow strong.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "milk_tier1_f5",
+          "text": "Milk can feel cold on your tongue.",
+          "category": "fact",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "milk_tier1_q1",
+          "text": "What color is the milk?",
+          "type": "text_input",
+          "expected_answer": "White",
+          "hint": "It is the same color as a cloud."
+        },
+        {
+          "id": "milk_tier1_q2",
+          "text": "What do we drink milk from?",
+          "type": "text_input",
+          "expected_answer": "A cup",
+          "hint": "You hold it with your hands."
+        },
+        {
+          "id": "milk_tier1_q3",
+          "text": "What animal gives us milk?",
+          "type": "text_input",
+          "expected_answer": "A cow",
+          "hint": "This farm friend says 'moo'."
+        },
+        {
+          "id": "milk_tier1_q4",
+          "text": "What does milk help grow strong?",
+          "type": "text_input",
+          "expected_answer": "Bones",
+          "hint": "They are hard and are inside your body."
+        },
+        {
+          "id": "milk_tier1_q5",
+          "text": "How can milk feel in your mouth?",
+          "type": "text_input",
+          "expected_answer": "Cold",
+          "hint": "It is not hot like the sun."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn about the white drink called milk.",
+        "Have you had a big glass of milk today?",
+        "Milk is a yummy drink that helps you grow big.",
+        "Many animals make milk for their little babies.",
+        "Do you know where the milk you drink comes from?"
+      ],
+      "facts": [
+        {
+          "id": "milk_tier2_f1",
+          "text": "Milk is a drink that helps make your bones strong.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "milk_tier2_f2",
+          "text": "Cows give us the milk that many people drink.",
+          "category": "relationship",
+          "wonder_score": 2
+        },
+        {
+          "id": "milk_tier2_f3",
+          "text": "Milk is usually a white and cloudy liquid.",
+          "category": "appearance",
+          "wonder_score": 1
+        },
+        {
+          "id": "milk_tier2_f4",
+          "text": "We use milk to make yummy foods like cheese.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "milk_tier2_f5",
+          "text": "Some milk comes from plants like almonds or oats.",
+          "category": "fact",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "milk_tier2_q1",
+          "text": "What part of your body does milk help make strong?",
+          "type": "direct",
+          "expected_answer": "Bones",
+          "hint": "They are inside you and help you stand up tall."
+        },
+        {
+          "id": "milk_tier2_q2",
+          "text": "Which animal gives us the milk that many people drink?",
+          "type": "direct",
+          "expected_answer": "Cows",
+          "hint": "This animal lives on a farm and says 'moo'."
+        },
+        {
+          "id": "milk_tier2_q3",
+          "text": "What color is the milk that we usually drink?",
+          "type": "direct",
+          "expected_answer": "White",
+          "hint": "It is the same color as a fluffy cloud or snow."
+        },
+        {
+          "id": "milk_tier2_q4",
+          "text": "What yummy food that starts with C can we make from milk?",
+          "type": "direct",
+          "expected_answer": "Cheese",
+          "hint": "We put slices of this yellow food in a sandwich."
+        },
+        {
+          "id": "milk_tier2_q5",
+          "text": "Besides animals, where else can some milk come from?",
+          "type": "direct",
+          "expected_answer": "Plants",
+          "hint": "Things like trees, flowers, and grass are all this."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Have you ever wondered where the milk in your cereal comes from?",
+        "Milk is a super drink that helps your body grow big and strong.",
+        "Let's learn about the yummy white drink we get from farm animals.",
+        "Cows make milk, but did you know other animals make it too?",
+        "Milk is a special ingredient used to make cheese and ice cream."
+      ],
+      "facts": [
+        {
+          "id": "milk_tier3_f1",
+          "text": "Milk looks white because it is full of tiny protein and fat bits.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "milk_tier3_f2",
+          "text": "Milk contains calcium, which helps your bones and teeth stay hard and strong.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "milk_tier3_f3",
+          "text": "Most milk that people drink comes from large farm animals called cows.",
+          "category": "relationship",
+          "wonder_score": 2
+        },
+        {
+          "id": "milk_tier3_f4",
+          "text": "Yummy foods like cheese, yogurt, and ice cream are all made using milk.",
+          "category": "relationship",
+          "wonder_score": 5
+        },
+        {
+          "id": "milk_tier3_f5",
+          "text": "In the past, people often got fresh milk from a cow in their backyard.",
+          "category": "fact",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "milk_tier3_q1",
+          "text": "Why does milk look white?",
+          "type": "short_answer",
+          "expected_answer": "Because it is full of tiny protein and fat bits.",
+          "hint": "The answer is about the very small things floating inside the milk."
+        },
+        {
+          "id": "milk_tier3_q2",
+          "text": "What does the calcium in milk help to make strong?",
+          "type": "short_answer",
+          "expected_answer": "Your bones and teeth.",
+          "hint": "Think about the hard parts inside your body and in your mouth."
+        },
+        {
+          "id": "milk_tier3_q3",
+          "text": "Which farm animal does most of the milk we drink come from?",
+          "type": "short_answer",
+          "expected_answer": "Cows.",
+          "hint": "This animal says 'moo' and often has black and white spots."
+        },
+        {
+          "id": "milk_tier3_q4",
+          "text": "Can you name three yummy foods that are made from milk?",
+          "type": "short_answer",
+          "expected_answer": "Cheese, yogurt, and ice cream.",
+          "hint": "One is a cold dessert, one can be eaten with a spoon for breakfast."
+        },
+        {
+          "id": "milk_tier3_q5",
+          "text": "Where did people get milk long ago, before there were grocery stores?",
+          "type": "short_answer",
+          "expected_answer": "From a cow in their backyard.",
+          "hint": "They didn't have to go far, they had a milk-making animal at home."
+        }
+      ]
+    }
+  },
+  {
+    "id": "food_strawberry",
+    "name": "Strawberry",
+    "aliases": [
+      "berry",
+      "sweet berry",
+      "red berry"
+    ],
+    "domain": "food",
+    "category": [
+      "fruit",
+      "snack",
+      "dessert",
+      "plant part"
+    ],
+    "visual_features": {
+      "colors": [
+        "red",
+        "green",
+        "yellow",
+        "white"
+      ],
+      "shapes": [
+        "cone shape",
+        "heart shape",
+        "leafy top"
+      ],
+      "size": "fits in the palm of your hand",
+      "textures": [
+        "bumpy",
+        "soft",
+        "squishy",
+        "smooth"
+      ],
+      "distinctive_parts": [
+        "tiny seeds on the outside",
+        "green leafy top"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look at the yummy strawberry.",
+        "Here is a sweet red fruit.",
+        "Do you see this red berry?",
+        "Let's learn all about a berry.",
+        "This is a fruit we can eat."
+      ],
+      "facts": [
+        {
+          "id": "strawberry_tier1_f1",
+          "text": "A strawberry is a red fruit.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "strawberry_tier1_f2",
+          "text": "It has tiny yellow seeds.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "strawberry_tier1_f3",
+          "text": "It has green leaves on top.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "strawberry_tier1_f4",
+          "text": "A strawberry is sweet and yummy.",
+          "category": "function",
+          "wonder_score": 5
+        },
+        {
+          "id": "strawberry_tier1_f5",
+          "text": "It grows on a small plant.",
+          "category": "relationship",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "strawberry_tier1_q1",
+          "text": "What color is a strawberry?",
+          "type": "open_ended",
+          "expected_answer": "Red",
+          "hint": "It is the same color as a fire truck."
+        },
+        {
+          "id": "strawberry_tier1_q2",
+          "text": "What tiny things are on the outside?",
+          "type": "open_ended",
+          "expected_answer": "Yellow seeds",
+          "hint": "They are small dots on the red skin."
+        },
+        {
+          "id": "strawberry_tier1_q3",
+          "text": "What is on top of the fruit?",
+          "type": "open_ended",
+          "expected_answer": "Green leaves",
+          "hint": "It looks like a little green hat."
+        },
+        {
+          "id": "strawberry_tier1_q4",
+          "text": "How does a strawberry taste?",
+          "type": "open_ended",
+          "expected_answer": "Sweet and yummy",
+          "hint": "It does not taste salty or sour."
+        },
+        {
+          "id": "strawberry_tier1_q5",
+          "text": "Where does a strawberry grow?",
+          "type": "open_ended",
+          "expected_answer": "On a small plant",
+          "hint": "It does not grow high up in a big tree."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn all about the sweet and yummy strawberry.",
+        "Do you like to eat small, red, and juicy fruits?",
+        "A strawberry is a tasty treat that grows on a plant.",
+        "This little red fruit has tiny seeds on the outside.",
+        "Let's find out more about the delicious, red strawberry."
+      ],
+      "facts": [
+        {
+          "id": "strawberry_tier2_f1",
+          "text": "A ripe strawberry is a bright and shiny red color.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "strawberry_tier2_f2",
+          "text": "A strawberry has tiny yellow seeds on its outside skin.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "strawberry_tier2_f3",
+          "text": "We can eat strawberries in yummy pies and tasty jams.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "strawberry_tier2_f4",
+          "text": "Strawberries are sweet fruits that grow on small green plants.",
+          "category": "relationship",
+          "wonder_score": 3
+        },
+        {
+          "id": "strawberry_tier2_f5",
+          "text": "A strawberry is red, but a blueberry is a blue fruit.",
+          "category": "fact",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "strawberry_tier2_q1",
+          "text": "What color is a strawberry when it is ready to eat?",
+          "type": "direct_answer",
+          "expected_answer": "Red",
+          "hint": "Think of the color of a fire truck or a ladybug."
+        },
+        {
+          "id": "strawberry_tier2_q2",
+          "text": "Where can you find the tiny seeds on a strawberry?",
+          "type": "direct_answer",
+          "expected_answer": "On the outside",
+          "hint": "Look at the skin of the fruit, not on the inside."
+        },
+        {
+          "id": "strawberry_tier2_q3",
+          "text": "What are two treats we can make with strawberries?",
+          "type": "direct_answer",
+          "expected_answer": "Pies and jams",
+          "hint": "One is baked in a crust, one is spread on toast."
+        },
+        {
+          "id": "strawberry_tier2_q4",
+          "text": "Where do sweet and yummy strawberries grow?",
+          "type": "direct_answer",
+          "expected_answer": "On small green plants",
+          "hint": "They do not grow on big, tall trees."
+        },
+        {
+          "id": "strawberry_tier2_q5",
+          "text": "What is a big difference between a strawberry and a blueberry?",
+          "type": "direct_answer",
+          "expected_answer": "Their color",
+          "hint": "One fruit has the same color in its name."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Did you know the sweet strawberry is a very special kind of fruit?",
+        "Let's learn about the juicy, red, and delicious fruit called the strawberry.",
+        "Have you ever picked a bright red strawberry fresh from a garden patch?",
+        "Get ready to discover some amazing secrets about the popular and tasty strawberry.",
+        "The yummy strawberry is a sweet treat with some very surprising secrets."
+      ],
+      "facts": [
+        {
+          "id": "strawberry_tier3_f1",
+          "text": "A strawberry is one of the only fruits with its many seeds on the outside.",
+          "category": "appearance",
+          "wonder_score": 5
+        },
+        {
+          "id": "strawberry_tier3_f2",
+          "text": "The sweet strawberry plant is actually a member of the pretty rose family.",
+          "category": "relationship",
+          "wonder_score": 4
+        },
+        {
+          "id": "strawberry_tier3_f3",
+          "text": "An average strawberry has around two hundred tiny seeds covering its skin.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "strawberry_tier3_f4",
+          "text": "Strawberry plants send out long stems called runners to make new baby plants.",
+          "category": "behavior",
+          "wonder_score": 3
+        },
+        {
+          "id": "strawberry_tier3_f5",
+          "text": "Ancient Romans believed this red fruit could help with feelings like sadness.",
+          "category": "fact",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "strawberry_tier3_q1",
+          "text": "What is special about where a strawberry keeps all of its seeds?",
+          "type": "",
+          "expected_answer": "They are on the outside.",
+          "hint": "Most fruits keep their seeds inside, but strawberries are very different."
+        },
+        {
+          "id": "strawberry_tier3_q2",
+          "text": "What surprising flower family does the strawberry plant belong to?",
+          "type": "",
+          "expected_answer": "The rose family.",
+          "hint": "It's a type of pretty flower that is often given as a gift."
+        },
+        {
+          "id": "strawberry_tier3_q3",
+          "text": "About how many seeds does an average strawberry have on its skin?",
+          "type": "",
+          "expected_answer": "Around two hundred seeds.",
+          "hint": "It is a very big number, even more than one hundred!"
+        },
+        {
+          "id": "strawberry_tier3_q4",
+          "text": "How do strawberry plants create new baby plants all by themselves?",
+          "type": "",
+          "expected_answer": "They send out long stems called runners.",
+          "hint": "The plant sends something long to a new spot to start growing."
+        },
+        {
+          "id": "strawberry_tier3_q5",
+          "text": "What did Ancient Romans think strawberries could help people with?",
+          "type": "",
+          "expected_answer": "They thought it could help with feelings like sadness.",
+          "hint": "It has to do with how someone might feel inside."
+        }
+      ]
+    }
+  },
+  {
+    "id": "food_rice",
+    "name": "Rice",
+    "aliases": [
+      "grains",
+      "little grains",
+      "white rice",
+      "brown rice"
+    ],
+    "domain": "food",
+    "category": [
+      "food",
+      "plant",
+      "grain"
+    ],
+    "visual_features": {
+      "colors": [
+        "white",
+        "brown",
+        "yellow"
+      ],
+      "shapes": [
+        "tiny oval",
+        "grain"
+      ],
+      "size": "very small, smaller than a pinky fingernail",
+      "textures": [
+        "hard",
+        "smooth",
+        "soft",
+        "sticky"
+      ],
+      "distinctive_parts": [
+        "many tiny grains together",
+        "a single tiny grain"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Do you know about rice?",
+        "Let's learn about rice.",
+        "Look! It is small rice.",
+        "Rice is a yummy food.",
+        "This is a grain of rice."
+      ],
+      "facts": [
+        {
+          "id": "rice_tier1_f1",
+          "text": "Rice is a very small food.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "rice_tier1_f2",
+          "text": "Rice can be white or brown.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "rice_tier1_f3",
+          "text": "We eat rice with a spoon.",
+          "category": "function",
+          "wonder_score": 1
+        },
+        {
+          "id": "rice_tier1_f4",
+          "text": "Rice grows in wet green fields.",
+          "category": "fact",
+          "wonder_score": 4
+        },
+        {
+          "id": "rice_tier1_f5",
+          "text": "Many grains of rice are in a bowl.",
+          "category": "appearance",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "rice_tier1_q1",
+          "text": "Is rice a big or small food?",
+          "type": "choice",
+          "expected_answer": "small",
+          "hint": "Look at one tiny grain of rice."
+        },
+        {
+          "id": "rice_tier1_q2",
+          "text": "What colors can rice be?",
+          "type": "open",
+          "expected_answer": "white or brown",
+          "hint": "One color is like snow. One is like dirt."
+        },
+        {
+          "id": "rice_tier1_q3",
+          "text": "What do we use to eat rice?",
+          "type": "open",
+          "expected_answer": "a spoon",
+          "hint": "It helps us scoop up all the tiny grains."
+        },
+        {
+          "id": "rice_tier1_q4",
+          "text": "Where does rice grow?",
+          "type": "open",
+          "expected_answer": "in wet green fields",
+          "hint": "It likes to have wet feet in the grass."
+        },
+        {
+          "id": "rice_tier1_q5",
+          "text": "Are there one or many grains in a bowl?",
+          "type": "choice",
+          "expected_answer": "many",
+          "hint": "Try to count all the little pieces in your bowl."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn about a tiny food we eat called rice.",
+        "Do you know about the little white grains we eat?",
+        "Rice is a yummy food that many people love to eat.",
+        "Let's find out about rice, a very popular food.",
+        "What is rice and where does it come from?"
+      ],
+      "facts": [
+        {
+          "id": "rice_tier2_f1",
+          "text": "Rice is a tiny food that is called a grain.",
+          "category": "fact",
+          "wonder_score": 2
+        },
+        {
+          "id": "rice_tier2_f2",
+          "text": "Some rice is white and some rice is brown.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "rice_tier2_f3",
+          "text": "We cook rice with water so it gets soft to eat.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "rice_tier2_f4",
+          "text": "Rice grows in big, wet fields that are full of water.",
+          "category": "fact",
+          "wonder_score": 5
+        },
+        {
+          "id": "rice_tier2_f5",
+          "text": "Lots of people all over the world eat rice.",
+          "category": "function",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "rice_tier2_q1",
+          "text": "What kind of tiny food is rice called?",
+          "type": "open-ended",
+          "expected_answer": "A grain",
+          "hint": "It is a special name for foods like rice and oats."
+        },
+        {
+          "id": "rice_tier2_q2",
+          "text": "What are two colors that rice can be?",
+          "type": "open-ended",
+          "expected_answer": "White and brown",
+          "hint": "One color is like snow, the other is like dirt."
+        },
+        {
+          "id": "rice_tier2_q3",
+          "text": "What do we add to rice to make it soft?",
+          "type": "open-ended",
+          "expected_answer": "Water",
+          "hint": "It is a clear liquid that we also drink to stay cool."
+        },
+        {
+          "id": "rice_tier2_q4",
+          "text": "Where does rice grow?",
+          "type": "open-ended",
+          "expected_answer": "In big, wet fields",
+          "hint": "Think of a large, watery place on a farm."
+        },
+        {
+          "id": "rice_tier2_q5",
+          "text": "Who eats rice all over the world?",
+          "type": "open-ended",
+          "expected_answer": "Lots of people",
+          "hint": "It is not just a few friends, but many, many of them."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Did you know that tiny grains of rice are a super important food?",
+        "Let's learn about rice, a food eaten by so many people worldwide.",
+        "Rice is a small grain that comes from a special type of tall grass.",
+        "Have you ever wondered where the rice in your dinner bowl comes from?",
+        "Rice can be cooked in many yummy ways, like steamed, fried, or in soup."
+      ],
+      "facts": [
+        {
+          "id": "rice_tier3_f1",
+          "text": "More than half of all people on Earth eat rice almost every day.",
+          "category": "fact",
+          "wonder_score": 4
+        },
+        {
+          "id": "rice_tier3_f2",
+          "text": "Rice grows in special, watery fields called paddies that look like shallow pools.",
+          "category": "relationship",
+          "wonder_score": 3
+        },
+        {
+          "id": "rice_tier3_f3",
+          "text": "There are thousands of different types of rice in many shapes and colors.",
+          "category": "fact",
+          "wonder_score": 4
+        },
+        {
+          "id": "rice_tier3_f4",
+          "text": "Brown rice is a whole grain, but white rice has its outer shell taken off.",
+          "category": "fact",
+          "wonder_score": 3
+        },
+        {
+          "id": "rice_tier3_f5",
+          "text": "In many places, people use chopsticks or even their hands to eat rice.",
+          "category": "behavior",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "rice_tier3_q1",
+          "text": "How many people in the world eat rice as a very important food?",
+          "type": "text_input",
+          "expected_answer": "More than half of all people.",
+          "hint": "Think about if it is a small number of people or a very large number."
+        },
+        {
+          "id": "rice_tier3_q2",
+          "text": "What are the special, watery fields where rice plants grow called?",
+          "type": "text_input",
+          "expected_answer": "Paddies",
+          "hint": "These fields look like big puddles or small swimming pools for plants."
+        },
+        {
+          "id": "rice_tier3_q3",
+          "text": "Are there only a few types of rice, or are there many different kinds?",
+          "type": "text_input",
+          "expected_answer": "There are thousands of different types.",
+          "hint": "The number is very big, and they don't all look the same."
+        },
+        {
+          "id": "rice_tier3_q4",
+          "text": "What is the difference between brown rice and white rice?",
+          "type": "text_input",
+          "expected_answer": "White rice has its outer shell taken off.",
+          "hint": "Think about what makes brown rice a 'whole' grain."
+        },
+        {
+          "id": "rice_tier3_q5",
+          "text": "Besides a fork or spoon, what do some people use to eat rice?",
+          "type": "text_input",
+          "expected_answer": "Chopsticks or their hands",
+          "hint": "One tool is like two small sticks, and the other is part of your body!"
+        }
+      ]
+    }
+  },
+  {
+    "id": "food_noodle",
+    "name": "Noodle",
+    "aliases": [
+      "pasta",
+      "wiggly worms",
+      "spaghetti",
+      "macaroni"
+    ],
+    "domain": "food",
+    "category": [
+      "food",
+      "lunch food",
+      "dinner food",
+      "grain food"
+    ],
+    "visual_features": {
+      "colors": [
+        "yellow",
+        "white",
+        "brown"
+      ],
+      "shapes": [
+        "long strings",
+        "short tubes",
+        "curly spirals",
+        "bows",
+        "shells"
+      ],
+      "size": "Can be very long or very small",
+      "textures": [
+        "hard",
+        "smooth",
+        "soft",
+        "slippery",
+        "squishy"
+      ],
+      "distinctive_parts": [
+        "holes in the middle",
+        "bumpy ridges",
+        "wavy edges"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Let's find out about noodles.",
+        "Do you like to eat noodles?",
+        "Noodles are yummy food.",
+        "Look! Long, soft noodles.",
+        "Time to learn about noodles."
+      ],
+      "facts": [
+        {
+          "id": "noodles_tier1_f1",
+          "text": "Noodles can be long and thin.",
+          "category": "appearance",
+          "wonder_score": 1
+        },
+        {
+          "id": "noodles_tier1_f2",
+          "text": "Some noodles are yellow or white.",
+          "category": "appearance",
+          "wonder_score": 1
+        },
+        {
+          "id": "noodles_tier1_f3",
+          "text": "We eat noodles with a fork.",
+          "category": "function",
+          "wonder_score": 2
+        },
+        {
+          "id": "noodles_tier1_f4",
+          "text": "A bowl can hold lots of noodles.",
+          "category": "relationship",
+          "wonder_score": 1
+        },
+        {
+          "id": "noodles_tier1_f5",
+          "text": "We chew noodles with our teeth.",
+          "category": "body",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "noodles_tier1_q1",
+          "text": "What do noodles look like?",
+          "type": "open",
+          "expected_answer": "Long and thin",
+          "hint": "Think about their wiggly shape."
+        },
+        {
+          "id": "noodles_tier1_q2",
+          "text": "What color can noodles be?",
+          "type": "open",
+          "expected_answer": "Yellow or white",
+          "hint": "Like the sun or a soft cloud."
+        },
+        {
+          "id": "noodles_tier1_q3",
+          "text": "What helps us eat our noodles?",
+          "type": "open",
+          "expected_answer": "A fork",
+          "hint": "It has pointy ends to get food."
+        },
+        {
+          "id": "noodles_tier1_q4",
+          "text": "What holds all the yummy noodles?",
+          "type": "open",
+          "expected_answer": "A bowl",
+          "hint": "You eat cereal from it too."
+        },
+        {
+          "id": "noodles_tier1_q5",
+          "text": "What in your mouth chews food?",
+          "type": "open",
+          "expected_answer": "Our teeth",
+          "hint": "They are white and help you bite."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn about the wiggly food called noodles.",
+        "Do you like to eat long and yummy noodles?",
+        "Noodles are a fun food that many people love.",
+        "Have you ever made a slurping sound with noodles?",
+        "Some food is long and thin, and it is called noodles."
+      ],
+      "facts": [
+        {
+          "id": "noodles_tier2_f1",
+          "text": "Noodles are often made from flour and water.",
+          "category": "fact",
+          "wonder_score": 3
+        },
+        {
+          "id": "noodles_tier2_f2",
+          "text": "Noodles can be long, short, curly, or straight.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "noodles_tier2_f3",
+          "text": "We can eat noodles in a warm soup or with sauce.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "noodles_tier2_f4",
+          "text": "Some noodles make a fun slurping sound when you eat.",
+          "category": "sound",
+          "wonder_score": 5
+        },
+        {
+          "id": "noodles_tier2_f5",
+          "text": "Spaghetti is a very long and thin type of noodle.",
+          "category": "relationship",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "noodles_tier2_q1",
+          "text": "What are noodles often made from?",
+          "type": "open_question",
+          "expected_answer": "Flour and water",
+          "hint": "You bake with one and you drink the other."
+        },
+        {
+          "id": "noodles_tier2_q2",
+          "text": "Can noodles sometimes be curly and wiggly?",
+          "type": "open_question",
+          "expected_answer": "Yes",
+          "hint": "Think about the fun shape of a spring."
+        },
+        {
+          "id": "noodles_tier2_q3",
+          "text": "True or false: You can eat noodles in a warm soup.",
+          "type": "open_question",
+          "expected_answer": "True",
+          "hint": "Think about having noodles on a cold day."
+        },
+        {
+          "id": "noodles_tier2_q4",
+          "text": "What fun sound can you make when eating noodles?",
+          "type": "open_question",
+          "expected_answer": "A slurping sound",
+          "hint": "It is a silly noise you make with your mouth."
+        },
+        {
+          "id": "noodles_tier2_q5",
+          "text": "What is a very long and thin type of noodle?",
+          "type": "open_question",
+          "expected_answer": "Spaghetti",
+          "hint": "It is a word that starts with the sound 'spa'."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Guess what food has long, stringy pieces and is fun to slurp?",
+        "Let's learn about a food that comes in many different shapes and sizes.",
+        "Noodles are a tasty food eaten by people all over the world.",
+        "Have you ever wondered where yummy noodles in your soup come from?",
+        "From spaghetti to ramen, let's explore the wonderful world of noodles!"
+      ],
+      "facts": [
+        {
+          "id": "noodles_tier3_f1",
+          "text": "Noodles were first made in China more than four thousand years ago.",
+          "category": "fact",
+          "wonder_score": 5
+        },
+        {
+          "id": "noodles_tier3_f2",
+          "text": "Most noodles are made from a simple dough of flour, water, and salt.",
+          "category": "fact",
+          "wonder_score": 3
+        },
+        {
+          "id": "noodles_tier3_f3",
+          "text": "There are hundreds of different noodle shapes, like long, curly, and flat.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "noodles_tier3_f4",
+          "text": "In some countries like Japan, slurping noodles shows you enjoy the meal.",
+          "category": "behavior",
+          "wonder_score": 5
+        },
+        {
+          "id": "noodles_tier3_f5",
+          "text": "Instant noodles were invented to help people have a quick, easy meal.",
+          "category": "function",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "noodles_tier3_q1",
+          "text": "In what country were noodles first made over four thousand years ago?",
+          "type": "short_answer",
+          "expected_answer": "China",
+          "hint": "This country is in Asia and is famous for the Great Wall."
+        },
+        {
+          "id": "noodles_tier3_q2",
+          "text": "What simple ingredients are most noodles made from?",
+          "type": "short_answer",
+          "expected_answer": "Flour, water, and salt",
+          "hint": "You use one of these ingredients to bake a cake."
+        },
+        {
+          "id": "noodles_tier3_q3",
+          "text": "Besides being long, what are some other shapes that noodles can be?",
+          "type": "short_answer",
+          "expected_answer": "Curly and flat",
+          "hint": "One shape is like a spring and the other is like a piece of paper."
+        },
+        {
+          "id": "noodles_tier3_q4",
+          "text": "In Japan, what does making a slurping sound while eating noodles show?",
+          "type": "short_answer",
+          "expected_answer": "You enjoy the meal",
+          "hint": "It is a good thing to do, not a rude one."
+        },
+        {
+          "id": "noodles_tier3_q5",
+          "text": "Why were instant noodles invented for people?",
+          "type": "short_answer",
+          "expected_answer": "To have a quick and easy meal",
+          "hint": "This food was made to help people who are busy or in a hurry."
+        }
+      ]
+    }
+  },
+  {
+    "id": "animals_fish",
+    "name": "Fish",
+    "aliases": [
+      "fishy",
+      "swimmer",
+      "pet fish",
+      "sea creature"
+    ],
+    "domain": "animals",
+    "category": [
+      "animal",
+      "pet",
+      "water animal"
+    ],
+    "visual_features": {
+      "colors": [
+        "orange",
+        "gold",
+        "silver",
+        "blue",
+        "red",
+        "yellow",
+        "black"
+      ],
+      "shapes": [
+        "long body",
+        "oval shape",
+        "round eyes",
+        "fan-shaped tail"
+      ],
+      "size": "As small as your finger or as big as a grown-up",
+      "textures": [
+        "slimy",
+        "smooth",
+        "scaly"
+      ],
+      "distinctive_parts": [
+        "fins",
+        "tail",
+        "gills",
+        "scales",
+        "big eyes"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Let's learn about the fish.",
+        "Do you see the fish swim?",
+        "A fish lives in the sea.",
+        "Look, a little fish.",
+        "Can you count the fish?"
+      ],
+      "facts": [
+        {
+          "id": "fish_tier1_f1",
+          "text": "Fish live in the water.",
+          "category": "behavior",
+          "wonder_score": 3
+        },
+        {
+          "id": "fish_tier1_f2",
+          "text": "A fish uses fins to swim.",
+          "category": "ability",
+          "wonder_score": 4
+        },
+        {
+          "id": "fish_tier1_f3",
+          "text": "Fish can be many colors.",
+          "category": "appearance",
+          "wonder_score": 5
+        },
+        {
+          "id": "fish_tier1_f4",
+          "text": "A fish has a tail.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "fish_tier1_f5",
+          "text": "A fish body has scales.",
+          "category": "appearance",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "fish_tier1_q1",
+          "text": "Where do fish live?",
+          "type": "direct",
+          "expected_answer": "In the water.",
+          "hint": "They swim in a big, wet place."
+        },
+        {
+          "id": "fish_tier1_q2",
+          "text": "What does a fish use to swim?",
+          "type": "direct",
+          "expected_answer": "Fins.",
+          "hint": "They are like little wings on its side."
+        },
+        {
+          "id": "fish_tier1_q3",
+          "text": "What colors can a fish be?",
+          "type": "direct",
+          "expected_answer": "Many colors.",
+          "hint": "They can be red, blue, or yellow."
+        },
+        {
+          "id": "fish_tier1_q4",
+          "text": "What does a fish have at its back?",
+          "type": "direct",
+          "expected_answer": "A tail.",
+          "hint": "It wags this part to move."
+        },
+        {
+          "id": "fish_tier1_q5",
+          "text": "What is on a fish's body?",
+          "type": "direct",
+          "expected_answer": "Scales.",
+          "hint": "They are small and shiny."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn all about the fish.",
+        "A fish is an animal that lives in water.",
+        "Have you ever seen a fish swim in a tank?",
+        "Fish can be big or they can be very small.",
+        "What do you know about the fish?"
+      ],
+      "facts": [
+        {
+          "id": "fish_tier2_f1",
+          "text": "Fish use special gills to breathe under the water.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "fish_tier2_f2",
+          "text": "Many fish have shiny, flat scales covering their body.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "fish_tier2_f3",
+          "text": "A fish wiggles its strong tail to help it swim.",
+          "category": "behavior",
+          "wonder_score": 3
+        },
+        {
+          "id": "fish_tier2_f4",
+          "text": "Fish are much smaller than a very big blue whale.",
+          "category": "relationship",
+          "wonder_score": 4
+        },
+        {
+          "id": "fish_tier2_f5",
+          "text": "Some fish swim together in a big group called a school.",
+          "category": "behavior",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "fish_tier2_q1",
+          "text": "What do fish use to breathe under the water?",
+          "type": "open_ended",
+          "expected_answer": "They use special gills.",
+          "hint": "It is a body part on the side of their head."
+        },
+        {
+          "id": "fish_tier2_q2",
+          "text": "What shiny things cover the body of many fish?",
+          "type": "open_ended",
+          "expected_answer": "Shiny, flat scales.",
+          "hint": "They feel a little bumpy and protect the fish's skin."
+        },
+        {
+          "id": "fish_tier2_q3",
+          "text": "How does a fish move its body to help it swim?",
+          "type": "open_ended",
+          "expected_answer": "It wiggles its strong tail.",
+          "hint": "Think about the part at the very end of its body."
+        },
+        {
+          "id": "fish_tier2_q4",
+          "text": "Is a fish bigger or smaller than a blue whale?",
+          "type": "open_ended",
+          "expected_answer": "A fish is much smaller.",
+          "hint": "A blue whale is the biggest animal in the whole world."
+        },
+        {
+          "id": "fish_tier2_q5",
+          "text": "What is a big group of fish swimming together called?",
+          "type": "open_ended",
+          "expected_answer": "A school.",
+          "hint": "It is the same word for where you go to learn things."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Did you know that fish are amazing animals that live all over the world?",
+        "Let's dive into the watery world of our finned friends, the fish!",
+        "Fish come in all shapes, sizes, and beautiful colors in oceans and rivers.",
+        "Have you ever seen a fish swimming in a tank or a pretty pond?",
+        "Learn some cool things about how fish breathe, swim, and live underwater."
+      ],
+      "facts": [
+        {
+          "id": "fish_tier3_f1",
+          "text": "Fish use special gills on the sides of their heads to breathe underwater.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "fish_tier3_f2",
+          "text": "Most fish have shiny, overlapping scales that protect their skin like armor.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "fish_tier3_f3",
+          "text": "A group of fish swimming together in the same direction is called a school.",
+          "category": "behavior",
+          "wonder_score": 3
+        },
+        {
+          "id": "fish_tier3_f4",
+          "text": "Some types of fish can change their colors to hide or show their feelings.",
+          "category": "ability",
+          "wonder_score": 5
+        },
+        {
+          "id": "fish_tier3_f5",
+          "text": "Fish were one of the very first kinds of animals to have a backbone.",
+          "category": "fact",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "fish_tier3_q1",
+          "text": "What special body part helps a fish breathe in the water?",
+          "type": "open_ended",
+          "expected_answer": "Gills",
+          "hint": "They are on the sides of a fish's head, not on its face like a nose."
+        },
+        {
+          "id": "fish_tier3_q2",
+          "text": "What covers a fish's body and protects it like a suit of armor?",
+          "type": "open_ended",
+          "expected_answer": "Scales",
+          "hint": "These are small, flat pieces that can be very shiny and colorful."
+        },
+        {
+          "id": "fish_tier3_q3",
+          "text": "What do we call a large group of fish that are all swimming together?",
+          "type": "open_ended",
+          "expected_answer": "A school",
+          "hint": "It has the same name as the place where you go to learn new things."
+        },
+        {
+          "id": "fish_tier3_q4",
+          "text": "Why would a fish want to change the color of its skin?",
+          "type": "open_ended",
+          "expected_answer": "To hide from other fish or to show its feelings.",
+          "hint": "They might do it to play hide-and-seek or to show they are happy or scared."
+        },
+        {
+          "id": "fish_tier3_q5",
+          "text": "What is special about fish in the history of animals with backbones?",
+          "type": "open_ended",
+          "expected_answer": "They were one of the first kinds of animals to have a backbone.",
+          "hint": "This means they appeared on Earth a very, very long time ago."
+        }
+      ]
+    }
+  },
+  {
+    "id": "food_watermelon",
+    "name": "Watermelon",
+    "aliases": [
+      "juicy melon",
+      "melon",
+      "summer fruit",
+      "big green fruit"
+    ],
+    "domain": "food",
+    "category": [
+      "fruit",
+      "healthy snack",
+      "dessert",
+      "plant"
+    ],
+    "visual_features": {
+      "colors": [
+        "green",
+        "red",
+        "pink",
+        "black",
+        "white"
+      ],
+      "shapes": [
+        "round",
+        "oval",
+        "triangle"
+      ],
+      "size": "A large, heavy fruit, sometimes bigger than a basketball",
+      "textures": [
+        "smooth",
+        "hard",
+        "wet",
+        "soft",
+        "juicy"
+      ],
+      "distinctive_parts": [
+        "A green striped skin on the outside",
+        "A red or pink juicy part on the inside",
+        "Small black or white seeds"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look at this big fruit!",
+        "Do you know this fun fruit?",
+        "This is a yummy fruit.",
+        "Let's learn about this fruit.",
+        "It is a sweet, red fruit."
+      ],
+      "facts": [
+        {
+          "id": "watermelon_tier1_f1",
+          "text": "It is a big, round fruit.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "watermelon_tier1_f2",
+          "text": "Its skin is green with stripes.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "watermelon_tier1_f3",
+          "text": "The inside part is bright red.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "watermelon_tier1_f4",
+          "text": "It has small black seeds inside.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "watermelon_tier1_f5",
+          "text": "This fruit is sweet and juicy.",
+          "category": "fact",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "watermelon_tier1_q1",
+          "text": "What shape is this big fruit?",
+          "type": "open_ended",
+          "expected_answer": "big and round",
+          "hint": "It can roll on the floor like a ball."
+        },
+        {
+          "id": "watermelon_tier1_q2",
+          "text": "What does the outside skin look like?",
+          "type": "open_ended",
+          "expected_answer": "green with stripes",
+          "hint": "It is the color of grass and has lines."
+        },
+        {
+          "id": "watermelon_tier1_q3",
+          "text": "What color is the part we eat?",
+          "type": "open_ended",
+          "expected_answer": "bright red",
+          "hint": "It is the same color as a fire truck."
+        },
+        {
+          "id": "watermelon_tier1_q4",
+          "text": "What little black things are inside?",
+          "type": "open_ended",
+          "expected_answer": "small black seeds",
+          "hint": "You can count them. One, two, three!"
+        },
+        {
+          "id": "watermelon_tier1_q5",
+          "text": "How does this fruit taste?",
+          "type": "open_ended",
+          "expected_answer": "sweet and juicy",
+          "hint": "It tastes like candy and has lots of water."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Do you know about a big, juicy fruit?",
+        "Let's learn about a sweet treat for summer.",
+        "This fruit has a green shell and is red inside.",
+        "Have you ever eaten a big, round, green fruit?",
+        "I know a fruit with lots of little black seeds."
+      ],
+      "facts": [
+        {
+          "id": "watermelon_tier2_f1",
+          "text": "This big fruit is round and green on the outside.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "watermelon_tier2_f2",
+          "text": "The inside of the fruit is bright red and sweet.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "watermelon_tier2_f3",
+          "text": "It has small, black seeds that you can spit out.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "watermelon_tier2_f4",
+          "text": "We eat this juicy fruit on a hot summer day.",
+          "category": "function",
+          "wonder_score": 2
+        },
+        {
+          "id": "watermelon_tier2_f5",
+          "text": "This big fruit grows on a long vine on the ground.",
+          "category": "fact",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "watermelon_tier2_q1",
+          "text": "What color is the big fruit on the outside?",
+          "type": "direct",
+          "expected_answer": "It is round and green.",
+          "hint": "It is the same color as the grass and leaves."
+        },
+        {
+          "id": "watermelon_tier2_q2",
+          "text": "What color is the fruit on the inside?",
+          "type": "direct",
+          "expected_answer": "It is bright red and sweet.",
+          "hint": "It is the color of a red stop sign."
+        },
+        {
+          "id": "watermelon_tier2_q3",
+          "text": "What little things are inside the red fruit?",
+          "type": "direct",
+          "expected_answer": "It has small, black seeds.",
+          "hint": "You can plant them to grow more fruit."
+        },
+        {
+          "id": "watermelon_tier2_q4",
+          "text": "What do we do with this juicy fruit?",
+          "type": "direct",
+          "expected_answer": "We eat it on a hot summer day.",
+          "hint": "You do this when your tummy feels hungry."
+        },
+        {
+          "id": "watermelon_tier2_q5",
+          "text": "Where does this big fruit grow?",
+          "type": "direct",
+          "expected_answer": "It grows on a long vine on the ground.",
+          "hint": "It does not grow up high in a tall tree."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Let's explore the sweet and juicy fruit called watermelon.",
+        "Watermelons are a favorite treat on a hot summer day.",
+        "This big, green fruit is full of wonderful surprises inside.",
+        "Did you know that this big fruit is mostly made of water?",
+        "Learn about the amazing journey of the watermelon from Africa."
+      ],
+      "facts": [
+        {
+          "id": "watermelon_tier3_f1",
+          "text": "A watermelon is made of over ninety percent water, which helps keep you cool.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "watermelon_tier3_f2",
+          "text": "Surprisingly, a watermelon is actually a type of very large berry.",
+          "category": "relationship",
+          "wonder_score": 5
+        },
+        {
+          "id": "watermelon_tier3_f3",
+          "text": "The first watermelons were grown thousands of years ago in Africa.",
+          "category": "fact",
+          "wonder_score": 3
+        },
+        {
+          "id": "watermelon_tier3_f4",
+          "text": "The inside of a watermelon can be red, pink, or even yellow.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "watermelon_tier3_f5",
+          "text": "Farmers can grow watermelons in square shapes by using special boxes.",
+          "category": "appearance",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "watermelon_tier3_q1",
+          "text": "What is a watermelon mostly made of that helps keep you cool?",
+          "type": "open_ended",
+          "expected_answer": "Water",
+          "hint": "You drink this every day to stay healthy."
+        },
+        {
+          "id": "watermelon_tier3_q2",
+          "text": "A watermelon is a very large version of what other kind of fruit?",
+          "type": "open_ended",
+          "expected_answer": "A berry",
+          "hint": "Think of a small, round fruit like a blueberry or a strawberry."
+        },
+        {
+          "id": "watermelon_tier3_q3",
+          "text": "On which continent were the very first watermelons grown?",
+          "type": "open_ended",
+          "expected_answer": "Africa",
+          "hint": "This large place is home to lions, elephants, and giraffes."
+        },
+        {
+          "id": "watermelon_tier3_q4",
+          "text": "Besides red and pink, what other color can the inside of a watermelon be?",
+          "type": "open_ended",
+          "expected_answer": "Yellow",
+          "hint": "This color is the same as a banana or a lemon."
+        },
+        {
+          "id": "watermelon_tier3_q5",
+          "text": "What unusual shape can farmers grow watermelons into?",
+          "type": "open_ended",
+          "expected_answer": "Square",
+          "hint": "It is a shape with four equal sides, like a building block."
+        }
+      ]
+    }
+  },
+  {
+    "id": "food_cake",
+    "name": "Cake",
+    "aliases": [
+      "sweet treat",
+      "dessert",
+      "pastry",
+      "cupcake",
+      "birthday cake"
+    ],
+    "domain": "food",
+    "category": [
+      "food",
+      "dessert",
+      "sweet treat",
+      "baked good"
+    ],
+    "visual_features": {
+      "colors": [
+        "brown",
+        "white",
+        "pink",
+        "blue",
+        "yellow",
+        "rainbow"
+      ],
+      "shapes": [
+        "round",
+        "square",
+        "rectangle",
+        "slice"
+      ],
+      "size": "From a small cupcake to a very large party cake",
+      "textures": [
+        "soft",
+        "spongy",
+        "smooth",
+        "creamy",
+        "crunchy"
+      ],
+      "distinctive_parts": [
+        "frosting",
+        "sprinkles",
+        "candles",
+        "layers"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look! It is a yummy cake!",
+        "Let's learn all about cake.",
+        "Do you like to eat cake?",
+        "Here is a sweet, soft cake.",
+        "Let's see the big, round cake."
+      ],
+      "facts": [
+        {
+          "id": "cake_tier1_f1",
+          "text": "A cake can be round.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "cake_tier1_f2",
+          "text": "A cake has soft frosting.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "cake_tier1_f3",
+          "text": "We eat cake on a birth day.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "cake_tier1_f4",
+          "text": "Cakes can have small bright candles.",
+          "category": "appearance",
+          "wonder_score": 5
+        },
+        {
+          "id": "cake_tier1_f5",
+          "text": "A cake can be pink or blue.",
+          "category": "appearance",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "cake_tier1_q1",
+          "text": "What shape can a cake be?",
+          "type": "open_ended",
+          "expected_answer": "Round",
+          "hint": "It looks like a ball or a wheel."
+        },
+        {
+          "id": "cake_tier1_q2",
+          "text": "What soft thing is on a cake?",
+          "type": "open_ended",
+          "expected_answer": "Frosting",
+          "hint": "It is sweet and creamy."
+        },
+        {
+          "id": "cake_tier1_q3",
+          "text": "When do we eat a yummy cake?",
+          "type": "open_ended",
+          "expected_answer": "On a birth day",
+          "hint": "It is your special day!"
+        },
+        {
+          "id": "cake_tier1_q4",
+          "text": "What bright things can be on cake?",
+          "type": "open_ended",
+          "expected_answer": "Candles",
+          "hint": "You can blow them out."
+        },
+        {
+          "id": "cake_tier1_q5",
+          "text": "What colors can a cake be?",
+          "type": "open_ended",
+          "expected_answer": "Pink or blue",
+          "hint": "Think of a pig or the sky."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn about a yummy, sweet treat.",
+        "This is a soft food for a fun party.",
+        "We can learn about the sweet treat called cake.",
+        "Do you want to know more about cake?",
+        "It is time to learn about yummy cakes."
+      ],
+      "facts": [
+        {
+          "id": "cake_tier2_f1",
+          "text": "A cake is a sweet food we eat for dessert.",
+          "category": "function",
+          "wonder_score": 2
+        },
+        {
+          "id": "cake_tier2_f2",
+          "text": "We eat cake to celebrate a very special day.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "cake_tier2_f3",
+          "text": "Many cakes have soft, creamy frosting on top.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "cake_tier2_f4",
+          "text": "A cake can be round, square, or other fun shapes.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "cake_tier2_f5",
+          "text": "A cake is much softer to eat than a cookie.",
+          "category": "relationship",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "cake_tier2_q1",
+          "text": "What kind of food is a sweet, yummy cake?",
+          "type": "open-ended",
+          "expected_answer": "A sweet food we eat for dessert",
+          "hint": "It is a treat you might eat after dinner."
+        },
+        {
+          "id": "cake_tier2_q2",
+          "text": "When do we often eat a yummy slice of cake?",
+          "type": "open-ended",
+          "expected_answer": "To celebrate a very special day",
+          "hint": "Think about a day that is all about you, like a birthday."
+        },
+        {
+          "id": "cake_tier2_q3",
+          "text": "What is the yummy, soft stuff on top of a cake?",
+          "type": "open-ended",
+          "expected_answer": "Soft, creamy frosting",
+          "hint": "It is sweet and comes in many fun colors."
+        },
+        {
+          "id": "cake_tier2_q4",
+          "text": "What are some shapes that a cake can be?",
+          "type": "open-ended",
+          "expected_answer": "Round, square, or other fun shapes",
+          "hint": "Think of a ball or a square block for ideas."
+        },
+        {
+          "id": "cake_tier2_q5",
+          "text": "What is softer to eat, a cake or a cookie?",
+          "type": "open-ended",
+          "expected_answer": "A cake",
+          "hint": "One is soft and spongy, and one is hard and crunchy."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Have you ever had a sweet, soft treat at a birthday party?",
+        "A cake is a special dessert that we often eat to celebrate things.",
+        "Let's learn about the yummy food that is decorated with frosting.",
+        "Cakes can be big or small, and they come in many different flavors.",
+        "From chocolate to vanilla, almost everyone has a favorite kind of cake."
+      ],
+      "facts": [
+        {
+          "id": "cake_tier3_f1",
+          "text": "Most cakes are made from a mix of flour, sugar, eggs, and butter.",
+          "category": "fact",
+          "wonder_score": 2
+        },
+        {
+          "id": "cake_tier3_f2",
+          "text": "Baking powder creates tiny air bubbles to make the cake light and fluffy.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "cake_tier3_f3",
+          "text": "The ancient Romans were some of the first people to make birthday cakes.",
+          "category": "fact",
+          "wonder_score": 5
+        },
+        {
+          "id": "cake_tier3_f4",
+          "text": "Frosting is a sweet topping that adds flavor and decoration to cakes.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "cake_tier3_f5",
+          "text": "A very tall cake, called a wedding cake, is often shared at weddings.",
+          "category": "fact",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "cake_tier3_q1",
+          "text": "What four main ingredients are usually mixed together to make a cake?",
+          "type": "knowledge",
+          "expected_answer": "Flour, sugar, eggs, and butter.",
+          "hint": "You can find these common items in almost any kitchen for baking."
+        },
+        {
+          "id": "cake_tier3_q2",
+          "text": "What ingredient makes a cake fluffy by creating little bubbles of air?",
+          "type": "knowledge",
+          "expected_answer": "Baking powder.",
+          "hint": "It is a white powder that makes batter puff up in the oven."
+        },
+        {
+          "id": "cake_tier3_q3",
+          "text": "Which group of people from long ago first started making birthday cakes?",
+          "type": "knowledge",
+          "expected_answer": "The ancient Romans.",
+          "hint": "They lived in a country that is shaped like a boot a long time ago."
+        },
+        {
+          "id": "cake_tier3_q4",
+          "text": "What is the name for the sweet, creamy topping used to decorate a cake?",
+          "type": "knowledge",
+          "expected_answer": "Frosting.",
+          "hint": "It can be spread on with a knife and is often very colorful."
+        },
+        {
+          "id": "cake_tier3_q5",
+          "text": "What do people call the tall, special cake served at a wedding?",
+          "type": "knowledge",
+          "expected_answer": "A wedding cake.",
+          "hint": "The name of the cake is the same as the name of the party."
+        }
+      ]
+    }
+  },
+  {
+    "id": "food_ice_cream",
+    "name": "Ice Cream",
+    "aliases": [
+      "scoops",
+      "sundae",
+      "ice cream cone",
+      "frozen treat"
+    ],
+    "domain": "food",
+    "category": [
+      "dessert",
+      "sweet treat",
+      "frozen food"
+    ],
+    "visual_features": {
+      "colors": [
+        "white",
+        "brown",
+        "pink",
+        "green",
+        "yellow",
+        "blue"
+      ],
+      "shapes": [
+        "scoop",
+        "ball",
+        "swirl",
+        "block"
+      ],
+      "size": "One scoop or a big tub",
+      "textures": [
+        "cold",
+        "smooth",
+        "soft",
+        "creamy",
+        "melty",
+        "sticky"
+      ],
+      "distinctive_parts": [
+        "cone",
+        "sprinkles",
+        "chocolate chips",
+        "syrup",
+        "fruit pieces"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look, it's ice cream!",
+        "Time for a sweet treat.",
+        "Here is some ice cream.",
+        "Let's learn about ice cream.",
+        "What is this yummy food?"
+      ],
+      "facts": [
+        {
+          "id": "ice_cream_tier1_f1",
+          "text": "Ice cream can be pink or brown.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "ice_cream_tier1_f2",
+          "text": "A cone holds the ice cream.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "ice_cream_tier1_f3",
+          "text": "Ice cream feels cold on your tongue.",
+          "category": "fact",
+          "wonder_score": 4
+        },
+        {
+          "id": "ice_cream_tier1_f4",
+          "text": "Ice cream is a sweet treat.",
+          "category": "fact",
+          "wonder_score": 2
+        },
+        {
+          "id": "ice_cream_tier1_f5",
+          "text": "You can get one or two scoops.",
+          "category": "appearance",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "ice_cream_tier1_q1",
+          "text": "What color can ice cream be?",
+          "type": "open_ended",
+          "expected_answer": "pink or brown",
+          "hint": "Think of a pig or a bear."
+        },
+        {
+          "id": "ice_cream_tier1_q2",
+          "text": "What holds the ice cream?",
+          "type": "open_ended",
+          "expected_answer": "a cone",
+          "hint": "It is pointy at the end."
+        },
+        {
+          "id": "ice_cream_tier1_q3",
+          "text": "How does ice cream feel?",
+          "type": "open_ended",
+          "expected_answer": "cold",
+          "hint": "Like snow or ice."
+        },
+        {
+          "id": "ice_cream_tier1_q4",
+          "text": "What does ice cream taste like?",
+          "type": "open_ended",
+          "expected_answer": "sweet",
+          "hint": "It is not sour like a lemon."
+        },
+        {
+          "id": "ice_cream_tier1_q5",
+          "text": "How many scoops can you get?",
+          "type": "open_ended",
+          "expected_answer": "one or two",
+          "hint": "Let's count them on our hands."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn about a yummy, cold treat.",
+        "Do you know about the food called ice cream?",
+        "Ice cream is a sweet dessert that is frozen.",
+        "We can eat ice cream on a hot, sunny day.",
+        "Let's find out more about tasty ice cream."
+      ],
+      "facts": [
+        {
+          "id": "ice_cream_tier2_f1",
+          "text": "Ice cream is a sweet treat that is very cold.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "ice_cream_tier2_f2",
+          "text": "It comes in lots of colors like pink or brown.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "ice_cream_tier2_f3",
+          "text": "Ice cream will melt and turn into a liquid.",
+          "category": "behavior",
+          "wonder_score": 5
+        },
+        {
+          "id": "ice_cream_tier2_f4",
+          "text": "You can eat ice cream from a cone or a bowl.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "ice_cream_tier2_f5",
+          "text": "Ice cream is made with milk, cream, and sugar.",
+          "category": "fact",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "ice_cream_tier2_q1",
+          "text": "Is ice cream a hot food or a cold food?",
+          "type": "open-ended",
+          "expected_answer": "Ice cream is a sweet treat that is very cold.",
+          "hint": "Think about how you feel on a snowy winter day."
+        },
+        {
+          "id": "ice_cream_tier2_q2",
+          "text": "What are some colors that ice cream can be?",
+          "type": "open-ended",
+          "expected_answer": "It comes in lots of colors like pink or brown.",
+          "hint": "Think about a strawberry or a piece of chocolate."
+        },
+        {
+          "id": "ice_cream_tier2_q3",
+          "text": "What happens to ice cream when it gets too warm?",
+          "type": "open-ended",
+          "expected_answer": "Ice cream will melt and turn into a liquid.",
+          "hint": "It changes from a solid food to a drippy puddle."
+        },
+        {
+          "id": "ice_cream_tier2_q4",
+          "text": "What are two ways you can hold your ice cream?",
+          "type": "open-ended",
+          "expected_answer": "You can eat ice cream from a cone or a bowl.",
+          "hint": "One is pointy and you can eat it. One holds it for a spoon."
+        },
+        {
+          "id": "ice_cream_tier2_q5",
+          "text": "What things are used to make ice cream?",
+          "type": "open-ended",
+          "expected_answer": "Ice cream is made with milk, cream, and sugar.",
+          "hint": "One comes from a cow and one makes things taste sweet."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Ice cream is a sweet, frozen treat loved all around the world.",
+        "Have you ever had a delicious scoop of ice cream on a cone?",
+        "It comes in many yummy flavors like chocolate, vanilla, and strawberry.",
+        "Let's learn some cool secrets about this creamy and sweet dessert.",
+        "On a hot summer day, a bowl of ice cream is a perfect treat."
+      ],
+      "facts": [
+        {
+          "id": "ice_cream_tier3_f1",
+          "text": "Ice cream is made by freezing a sweet mixture of milk and cream.",
+          "category": "fact",
+          "wonder_score": 2
+        },
+        {
+          "id": "ice_cream_tier3_f2",
+          "text": "It turns from a solid into a liquid when it gets too warm.",
+          "category": "behavior",
+          "wonder_score": 3
+        },
+        {
+          "id": "ice_cream_tier3_f3",
+          "text": "The ice cream cone was invented by accident at a big world fair.",
+          "category": "fact",
+          "wonder_score": 5
+        },
+        {
+          "id": "ice_cream_tier3_f4",
+          "text": "Tiny air bubbles are whipped into ice cream to make it soft and fluffy.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "ice_cream_tier3_f5",
+          "text": "Eating ice cream too fast can give you a headache called 'brain freeze'.",
+          "category": "relationship",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "ice_cream_tier3_q1",
+          "text": "What sweet, white liquids are frozen to make creamy ice cream?",
+          "type": "open_ended",
+          "expected_answer": "A mixture of milk and cream",
+          "hint": "These two things both come from cows and are used in cereal."
+        },
+        {
+          "id": "ice_cream_tier3_q2",
+          "text": "What happens to ice cream when it sits outside of the freezer?",
+          "type": "open_ended",
+          "expected_answer": "It turns from a solid into a liquid.",
+          "hint": "Think about what happens to an ice cube on a warm day."
+        },
+        {
+          "id": "ice_cream_tier3_q3",
+          "text": "Where was the ice cream cone invented by accident a long time ago?",
+          "type": "open_ended",
+          "expected_answer": "At a big world fair",
+          "hint": "It was a huge event with rides, food, and people from everywhere."
+        },
+        {
+          "id": "ice_cream_tier3_q4",
+          "text": "Why is ice cream soft and fluffy instead of a hard block of ice?",
+          "type": "open_ended",
+          "expected_answer": "Tiny air bubbles are whipped into it.",
+          "hint": "Something invisible is mixed in to make it light."
+        },
+        {
+          "id": "ice_cream_tier3_q5",
+          "text": "What can happen to your head if you eat ice cream too quickly?",
+          "type": "open_ended",
+          "expected_answer": "You can get a headache called 'brain freeze'.",
+          "hint": "It is a short, sharp pain that happens when you eat cold things."
+        }
+      ]
+    }
+  },
+  {
+    "id": "food_tomato",
+    "name": "Tomato",
+    "aliases": [
+      "red ball",
+      "cherry tomato",
+      "sauce maker",
+      "grape tomato"
+    ],
+    "domain": "food",
+    "category": [
+      "fruit",
+      "vegetable",
+      "healthy food",
+      "plant"
+    ],
+    "visual_features": {
+      "colors": [
+        "red",
+        "green",
+        "yellow",
+        "orange"
+      ],
+      "shapes": [
+        "round",
+        "oval",
+        "ball-shaped"
+      ],
+      "size": "As small as a bouncy ball or as big as an apple",
+      "textures": [
+        "smooth",
+        "soft",
+        "squishy",
+        "juicy"
+      ],
+      "distinctive_parts": [
+        "green leafy top",
+        "tiny seeds inside",
+        "shiny skin"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look! It is a tomato.",
+        "Can you see this red fruit?",
+        "Let's learn all about a tomato.",
+        "This is a round, red tomato.",
+        "Wow, look at this yummy tomato."
+      ],
+      "facts": [
+        {
+          "id": "tomato_tier1_f1",
+          "text": "A tomato is a red, round fruit.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "tomato_tier1_f2",
+          "text": "It has small seeds on the inside.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "tomato_tier1_f3",
+          "text": "A tomato grows on a green plant.",
+          "category": "relationship",
+          "wonder_score": 3
+        },
+        {
+          "id": "tomato_tier1_f4",
+          "text": "The tomato has a small green top.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "tomato_tier1_f5",
+          "text": "We can eat the whole red tomato.",
+          "category": "function",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "tomato_tier1_q1",
+          "text": "What color is a tomato?",
+          "type": "open_ended",
+          "expected_answer": "Red",
+          "hint": "It is the same color as a fire truck."
+        },
+        {
+          "id": "tomato_tier1_q2",
+          "text": "What is inside of a tomato?",
+          "type": "open_ended",
+          "expected_answer": "Small seeds",
+          "hint": "You can see them when you cut it open."
+        },
+        {
+          "id": "tomato_tier1_q3",
+          "text": "Where does a tomato grow?",
+          "type": "open_ended",
+          "expected_answer": "On a green plant",
+          "hint": "It grows up from the ground in a garden."
+        },
+        {
+          "id": "tomato_tier1_q4",
+          "text": "What color is the top of a tomato?",
+          "type": "open_ended",
+          "expected_answer": "Green",
+          "hint": "It looks like a small green hat."
+        },
+        {
+          "id": "tomato_tier1_q5",
+          "text": "Can we eat a tomato?",
+          "type": "yes_no",
+          "expected_answer": "Yes",
+          "hint": "We can put it in a yummy salad."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn all about the round and red tomato.",
+        "Tomatoes are a yummy food that many people like.",
+        "You can see tomatoes in salads and on pizza.",
+        "Have you ever seen a tomato grow on a plant?",
+        "Let's talk about the juicy and sweet tomato."
+      ],
+      "facts": [
+        {
+          "id": "tomato_tier2_f1",
+          "text": "A tomato is a type of fruit that grows on a plant.",
+          "category": "fact",
+          "wonder_score": 3
+        },
+        {
+          "id": "tomato_tier2_f2",
+          "text": "Most tomatoes are round and red when they are ripe.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "tomato_tier2_f3",
+          "text": "We can eat tomatoes raw or cook them in sauces.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "tomato_tier2_f4",
+          "text": "Some small tomatoes are as little as a big grape.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "tomato_tier2_f5",
+          "text": "A tomato has soft, juicy pulp and tiny seeds inside.",
+          "category": "body",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "tomato_tier2_q1",
+          "text": "What kind of food is a tomato that grows on a plant?",
+          "type": "text",
+          "expected_answer": "A fruit",
+          "hint": "It is not a veggie, but we often eat it like one."
+        },
+        {
+          "id": "tomato_tier2_q2",
+          "text": "What color are most tomatoes when they are ready to eat?",
+          "type": "text",
+          "expected_answer": "Red",
+          "hint": "It is the same color as a fire truck or a stop sign."
+        },
+        {
+          "id": "tomato_tier2_q3",
+          "text": "What is one way we can cook tomatoes to eat them?",
+          "type": "text",
+          "expected_answer": "In sauces",
+          "hint": "This red sauce goes on yummy pasta or pizza."
+        },
+        {
+          "id": "tomato_tier2_q4",
+          "text": "What fruit are some small tomatoes compared to for their size?",
+          "type": "text",
+          "expected_answer": "A grape",
+          "hint": "It is a small, round fruit that can be green or purple."
+        },
+        {
+          "id": "tomato_tier2_q5",
+          "text": "What tiny things can you find inside of a tomato?",
+          "type": "text",
+          "expected_answer": "Seeds",
+          "hint": "You can plant these to grow a new tomato plant."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Did you know that the juicy red tomato has some very fun secrets?",
+        "Let's learn about the tomato, a popular food found all over the world.",
+        "You might have eaten a tomato on a pizza or in a delicious salad.",
+        "Get ready to explore the surprising world of the round, red tomato!",
+        "Is it a fruit? Is it a vegetable? Let's find out about tomatoes."
+      ],
+      "facts": [
+        {
+          "id": "tomato_tier3_f1",
+          "text": "A tomato is a type of fruit, not a vegetable like many people think.",
+          "category": "fact",
+          "wonder_score": 5
+        },
+        {
+          "id": "tomato_tier3_f2",
+          "text": "Tomatoes first grew a long time ago in the mountains of South America.",
+          "category": "fact",
+          "wonder_score": 3
+        },
+        {
+          "id": "tomato_tier3_f3",
+          "text": "Tomatoes can be red, yellow, orange, green, and even purple when they are ripe.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "tomato_tier3_f4",
+          "text": "It takes about ten whole tomatoes to make one regular bottle of ketchup.",
+          "category": "relationship",
+          "wonder_score": 5
+        },
+        {
+          "id": "tomato_tier3_f5",
+          "text": "The name 'tomato' comes from an old word 'tomatl' used by Aztec people.",
+          "category": "fact",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "tomato_tier3_q1",
+          "text": "Is a tomato a fruit or a vegetable?",
+          "type": "multiple_choice",
+          "expected_answer": "A fruit",
+          "hint": "It has seeds on the inside, just like an apple or an orange."
+        },
+        {
+          "id": "tomato_tier3_q2",
+          "text": "Where did tomatoes first grow a long time ago?",
+          "type": "open_ended",
+          "expected_answer": "In the mountains of South America.",
+          "hint": "Think of a large continent far to the south."
+        },
+        {
+          "id": "tomato_tier3_q3",
+          "text": "What colors can a ripe tomato be, besides just red?",
+          "type": "open_ended",
+          "expected_answer": "Yellow, orange, green, and even purple.",
+          "hint": "Think about some of the colors you would see in a rainbow."
+        },
+        {
+          "id": "tomato_tier3_q4",
+          "text": "How many tomatoes does it take to make one bottle of ketchup?",
+          "type": "open_ended",
+          "expected_answer": "About ten whole tomatoes.",
+          "hint": "Try counting all of your fingers."
+        },
+        {
+          "id": "tomato_tier3_q5",
+          "text": "Where does the name 'tomato' come from?",
+          "type": "open_ended",
+          "expected_answer": "From an old Aztec word 'tomatl'.",
+          "hint": "It comes from the language of an ancient group of people in Mexico."
+        }
+      ]
+    }
+  },
+  {
+    "id": "food_corn",
+    "name": "Corn",
+    "aliases": [
+      "corn on the cob",
+      "kernels",
+      "sweetcorn",
+      "popcorn"
+    ],
+    "domain": "food",
+    "category": [
+      "vegetable",
+      "plant",
+      "food",
+      "snack"
+    ],
+    "visual_features": {
+      "colors": [
+        "yellow",
+        "green",
+        "white",
+        "brown"
+      ],
+      "shapes": [
+        "long oval",
+        "bumpy",
+        "pointed top"
+      ],
+      "size": "About as long as a grown-up's hand",
+      "textures": [
+        "bumpy",
+        "smooth",
+        "stringy",
+        "leafy"
+      ],
+      "distinctive_parts": [
+        "kernels",
+        "cob",
+        "husk",
+        "silk"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Do you see the corn?",
+        "Let's look at the corn.",
+        "Here is some yellow corn.",
+        "Corn is a yummy food.",
+        "Wow, look at the tall corn!"
+      ],
+      "facts": [
+        {
+          "id": "corn_tier1_f1",
+          "text": "Corn can be bright yellow.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "corn_tier1_f2",
+          "text": "Corn has lots of little bumps.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "corn_tier1_f3",
+          "text": "Corn grows on a tall stalk.",
+          "category": "relationship",
+          "wonder_score": 4
+        },
+        {
+          "id": "corn_tier1_f4",
+          "text": "A green husk wraps the corn.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "corn_tier1_f5",
+          "text": "We can eat yummy corn.",
+          "category": "function",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "corn_tier1_q1",
+          "text": "What color can corn be?",
+          "type": "what",
+          "expected_answer": "Bright yellow",
+          "hint": "It is a happy, sunny color."
+        },
+        {
+          "id": "corn_tier1_q2",
+          "text": "What does corn have on it?",
+          "type": "what",
+          "expected_answer": "Lots of little bumps",
+          "hint": "They are small and all in a row."
+        },
+        {
+          "id": "corn_tier1_q3",
+          "text": "Where does corn grow?",
+          "type": "where",
+          "expected_answer": "On a tall stalk",
+          "hint": "It grows up high on a big plant."
+        },
+        {
+          "id": "corn_tier1_q4",
+          "text": "What wraps around the corn?",
+          "type": "what",
+          "expected_answer": "A green husk",
+          "hint": "It is like a green leaf coat."
+        },
+        {
+          "id": "corn_tier1_q5",
+          "text": "Can we eat corn?",
+          "type": "yes_no",
+          "expected_answer": "Yes",
+          "hint": "It is a food we can chew."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn all about corn.",
+        "Corn is a yummy food we eat.",
+        "Have you ever seen a tall corn plant?",
+        "Do you want to know about corn?",
+        "I can tell you a cool fact about corn."
+      ],
+      "facts": [
+        {
+          "id": "corn_tier2_f1",
+          "text": "Corn grows in long, neat rows on a cob.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "corn_tier2_f2",
+          "text": "People can eat yummy corn right off the cob.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "corn_tier2_f3",
+          "text": "A special kind of corn pops to make popcorn.",
+          "category": "function",
+          "wonder_score": 5
+        },
+        {
+          "id": "corn_tier2_f4",
+          "text": "Corn is a type of tall, green grass plant.",
+          "category": "relationship",
+          "wonder_score": 4
+        },
+        {
+          "id": "corn_tier2_f5",
+          "text": "Corn can be yellow, white, or many other colors.",
+          "category": "appearance",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "corn_tier2_q1",
+          "text": "How does corn grow on a cob?",
+          "type": "open-ended",
+          "expected_answer": "It grows in long, neat rows.",
+          "hint": "Look at a corn cob. How are the little pieces placed?"
+        },
+        {
+          "id": "corn_tier2_q2",
+          "text": "How can people eat corn on the cob?",
+          "type": "open-ended",
+          "expected_answer": "They can eat it right off the cob.",
+          "hint": "You can hold it with two hands and take a big bite."
+        },
+        {
+          "id": "corn_tier2_q3",
+          "text": "What snack is made from a special kind of corn?",
+          "type": "open-ended",
+          "expected_answer": "Popcorn is made from a special kind of corn.",
+          "hint": "It is a fun snack you might eat at the movies."
+        },
+        {
+          "id": "corn_tier2_q4",
+          "text": "What kind of plant is a corn plant?",
+          "type": "open-ended",
+          "expected_answer": "Corn is a type of tall, green grass plant.",
+          "hint": "It is in the same family as the grass in a yard."
+        },
+        {
+          "id": "corn_tier2_q5",
+          "text": "What colors can corn be?",
+          "type": "open-ended",
+          "expected_answer": "Corn can be yellow, white, or many other colors.",
+          "hint": "It is not just one color like a banana."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Let's learn about the sunny, yellow vegetable called corn.",
+        "Did you know that yummy popcorn comes from a special plant?",
+        "Corn is a tasty food that grows on tall green stalks.",
+        "You might see huge, green fields of corn growing on a farm.",
+        "This tall plant gives us a delicious and golden snack."
+      ],
+      "facts": [
+        {
+          "id": "corn_tier3_f1",
+          "text": "Each corn kernel is actually a seed that can grow a new plant.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "corn_tier3_f2",
+          "text": "Long ago, people grew a wild grass called teosinte to make corn.",
+          "category": "relationship",
+          "wonder_score": 5
+        },
+        {
+          "id": "corn_tier3_f3",
+          "text": "A special type of corn with a hard shell makes fluffy popcorn.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "corn_tier3_f4",
+          "text": "Corn plants can grow taller than a grown-up in just one summer.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "corn_tier3_f5",
+          "text": "Corn is a type of grass, making it related to bamboo and wheat.",
+          "category": "relationship",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "corn_tier3_q1",
+          "text": "What is each tiny yellow piece of corn on the cob really?",
+          "type": "direct",
+          "expected_answer": "Each kernel is a seed that can grow a new plant.",
+          "hint": "You plant them in the ground to grow more corn."
+        },
+        {
+          "id": "corn_tier3_q2",
+          "text": "What plant did people grow a long time ago to first make corn?",
+          "type": "direct",
+          "expected_answer": "A wild grass called teosinte.",
+          "hint": "It was corn's great-great-grandparent plant from long ago."
+        },
+        {
+          "id": "corn_tier3_q3",
+          "text": "Why can some corn turn into fluffy popcorn when you heat it?",
+          "type": "direct",
+          "expected_answer": "It is a special type that has a hard shell.",
+          "hint": "Not all corn can do this, only a specific kind can pop."
+        },
+        {
+          "id": "corn_tier3_q4",
+          "text": "How tall can a corn plant grow during just one summer season?",
+          "type": "direct",
+          "expected_answer": "It can grow taller than a grown-up.",
+          "hint": "Think about how big it gets compared to an adult person."
+        },
+        {
+          "id": "corn_tier3_q5",
+          "text": "What big plant family is corn a part of?",
+          "type": "direct",
+          "expected_answer": "Corn is a type of grass.",
+          "hint": "It is in the same family as the green stuff in your yard."
+        }
+      ]
+    }
+  },
+  {
+    "id": "food_dumpling",
+    "name": "Dumpling",
+    "aliases": [
+      "little pocket",
+      "potsticker",
+      "wonton",
+      "food pouch",
+      "gyoza"
+    ],
+    "domain": "food",
+    "category": [
+      "food",
+      "meal",
+      "snack",
+      "finger food"
+    ],
+    "visual_features": {
+      "colors": [
+        "white",
+        "light brown",
+        "golden brown"
+      ],
+      "shapes": [
+        "half-moon",
+        "crescent",
+        "round",
+        "pouch"
+      ],
+      "size": "Fits in the palm of your hand",
+      "textures": [
+        "soft",
+        "squishy",
+        "smooth",
+        "chewy",
+        "crispy"
+      ],
+      "distinctive_parts": [
+        "wrapper",
+        "filling",
+        "crimped edge",
+        "flat bottom"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Let's learn of yummy dumplings.",
+        "Do you like to eat this food?",
+        "Look at this small, soft food.",
+        "This is a food called a dumpling.",
+        "We can eat many dumplings."
+      ],
+      "facts": [
+        {
+          "id": "dumplings_tier1_f1",
+          "text": "Dumplings are small and soft.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "dumplings_tier1_f2",
+          "text": "Some dumplings look like half-moons.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "dumplings_tier1_f3",
+          "text": "Dumplings have yummy food inside.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "dumplings_tier1_f4",
+          "text": "You can eat them with a fork.",
+          "category": "function",
+          "wonder_score": 2
+        },
+        {
+          "id": "dumplings_tier1_f5",
+          "text": "We can eat many dumplings.",
+          "category": "fact",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "dumplings_tier1_q1",
+          "text": "Are dumplings big and hard?",
+          "type": "yes_no",
+          "expected_answer": "No",
+          "hint": "Think if they are easy to chew."
+        },
+        {
+          "id": "dumplings_tier1_q2",
+          "text": "What shape do some dumplings have?",
+          "type": "free_text",
+          "expected_answer": "Half-moons",
+          "hint": "Look up at the sky at night."
+        },
+        {
+          "id": "dumplings_tier1_q3",
+          "text": "Is a dumpling empty inside?",
+          "type": "yes_no",
+          "expected_answer": "No",
+          "hint": "Take a bite! What do you find?"
+        },
+        {
+          "id": "dumplings_tier1_q4",
+          "text": "What can you use to eat a dumpling?",
+          "type": "free_text",
+          "expected_answer": "A fork",
+          "hint": "It is a tool with pointy bits."
+        },
+        {
+          "id": "dumplings_tier1_q5",
+          "text": "Can you eat lots of dumplings?",
+          "type": "yes_no",
+          "expected_answer": "Yes",
+          "hint": "Count how many are in the bowl."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Do you know about little food pockets called dumplings?",
+        "Let's learn about a yummy food called dumplings.",
+        "Dumplings are a special treat for many people.",
+        "Have you ever seen a small, soft food pocket?",
+        "These little bites of food are called dumplings."
+      ],
+      "facts": [
+        {
+          "id": "dumplings_tier2_f1",
+          "text": "Dumplings are soft dough with yummy stuff held inside.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "dumplings_tier2_f2",
+          "text": "Some dumplings are shaped to look like little half-moons.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "dumplings_tier2_f3",
+          "text": "People cook dumplings by boiling them or by frying them.",
+          "category": "function",
+          "wonder_score": 2
+        },
+        {
+          "id": "dumplings_tier2_f4",
+          "text": "You can dip your dumplings in a very tasty sauce.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "dumplings_tier2_f5",
+          "text": "Dumplings can have meat or sweet veggies inside them.",
+          "category": "body",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "dumplings_tier2_q1",
+          "text": "What is the soft outside of a dumpling made of?",
+          "type": "open_ended",
+          "expected_answer": "Soft dough",
+          "hint": "It is the part that holds all the yummy stuff."
+        },
+        {
+          "id": "dumplings_tier2_q2",
+          "text": "What shape do some dumplings look like?",
+          "type": "open_ended",
+          "expected_answer": "Little half-moons",
+          "hint": "You can see this shape in the sky at night."
+        },
+        {
+          "id": "dumplings_tier2_q3",
+          "text": "What are two ways that people can cook dumplings?",
+          "type": "open_ended",
+          "expected_answer": "By boiling them or by frying them",
+          "hint": "One way uses hot water, and one way uses hot oil."
+        },
+        {
+          "id": "dumplings_tier2_q4",
+          "text": "What can you dip a dumpling into for more flavor?",
+          "type": "open_ended",
+          "expected_answer": "A very tasty sauce",
+          "hint": "It is a liquid that you can put on your food."
+        },
+        {
+          "id": "dumplings_tier2_q5",
+          "text": "What kinds of things can be inside of a dumpling?",
+          "type": "open_ended",
+          "expected_answer": "Meat or sweet veggies",
+          "hint": "It can come from an animal or from a garden."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Have you ever eaten a little pocket of food called a dumpling?",
+        "Dumplings are yummy little parcels with a surprise filling inside.",
+        "People all over the world love to make and eat dumplings.",
+        "You can dip your tasty dumplings in all kinds of yummy sauces.",
+        "There are so many different shapes and kinds of dumplings to try."
+      ],
+      "facts": [
+        {
+          "id": "dumplings_tier3_f1",
+          "text": "A kind doctor made the first dumplings to look like little ears.",
+          "category": "relationship",
+          "wonder_score": 5
+        },
+        {
+          "id": "dumplings_tier3_f2",
+          "text": "The folds on a dumpling can seal the tasty filling safely inside.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "dumplings_tier3_f3",
+          "text": "Many families eat dumplings together to celebrate the New Year.",
+          "category": "fact",
+          "wonder_score": 4
+        },
+        {
+          "id": "dumplings_tier3_f4",
+          "text": "Dumplings can be shaped like moons, purses, stars, or little boats.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "dumplings_tier3_f5",
+          "text": "Dumplings can be boiled in water, steamed in a basket, or fried.",
+          "category": "fact",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "dumplings_tier3_q1",
+          "text": "According to a famous story, what did the first dumplings look like?",
+          "type": "text_input",
+          "expected_answer": "They looked like little ears.",
+          "hint": "A doctor made them to help people's ears in the cold."
+        },
+        {
+          "id": "dumplings_tier3_q2",
+          "text": "What important job do the pretty folds on a dumpling have?",
+          "type": "text_input",
+          "expected_answer": "They seal the tasty filling safely inside.",
+          "hint": "It is like closing a little pocket so nothing yummy falls out."
+        },
+        {
+          "id": "dumplings_tier3_q3",
+          "text": "What special holiday do many families celebrate by eating dumplings?",
+          "type": "text_input",
+          "expected_answer": "The New Year.",
+          "hint": "It is a time for new beginnings and big family meals."
+        },
+        {
+          "id": "dumplings_tier3_q4",
+          "text": "What are some fun shapes that dumplings can be, besides moons?",
+          "type": "text_input",
+          "expected_answer": "They can be shaped like purses, stars, or little boats.",
+          "hint": "Think of something you see in the night sky or on the water."
+        },
+        {
+          "id": "dumplings_tier3_q5",
+          "text": "What are the different ways you can cook delicious dumplings?",
+          "type": "text_input",
+          "expected_answer": "They can be boiled, steamed, or fried.",
+          "hint": "Think about using hot water, hot air, or hot oil to cook food."
+        }
+      ]
+    }
+  },
+  {
+    "id": "food_noodles",
+    "name": "Noodles",
+    "aliases": [
+      "macaroni",
+      "worms",
+      "spaghetti",
+      "strings",
+      "pasta",
+      "ramen"
+    ],
+    "domain": "food",
+    "category": [
+      "food",
+      "dinner food",
+      "lunch food",
+      "warm food"
+    ],
+    "visual_features": {
+      "colors": [
+        "White",
+        "Yellow",
+        "Orange",
+        "Green",
+        "Brown"
+      ],
+      "shapes": [
+        "Long strings",
+        "Twisty shapes",
+        "Tiny tubes",
+        "Flat ribbons",
+        "Circles"
+      ],
+      "size": "Small to long strings",
+      "textures": [
+        "Soft",
+        "Slippery",
+        "Chewy",
+        "Hard",
+        "Bumpy"
+      ],
+      "distinctive_parts": [
+        "Long strands",
+        "Curvy pieces",
+        "Holes",
+        "Ridges"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Let's learn about noodles.",
+        "Noodles are yummy food.",
+        "See the long noodles.",
+        "Do you like noodles?",
+        "Noodles are fun to eat."
+      ],
+      "facts": [
+        {
+          "id": "noodles_tier1_f1",
+          "text": "Noodles are long and thin.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "noodles_tier1_f2",
+          "text": "Noodles can be yellow.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "noodles_tier1_f3",
+          "text": "You can eat noodles.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "noodles_tier1_f4",
+          "text": "You can see many noodles.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "noodles_tier1_f5",
+          "text": "Noodles are in a bowl.",
+          "category": "relationship",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "noodles_tier1_q1",
+          "text": "What shape are noodles?",
+          "type": "find_property",
+          "expected_answer": "Long and thin.",
+          "hint": "Look at the noodle's shape."
+        },
+        {
+          "id": "noodles_tier1_q2",
+          "text": "What color can noodles be?",
+          "type": "find_property",
+          "expected_answer": "Yellow.",
+          "hint": "Think of a sun's color."
+        },
+        {
+          "id": "noodles_tier1_q3",
+          "text": "What do you do with noodles?",
+          "type": "find_action",
+          "expected_answer": "Eat them.",
+          "hint": "We put food in our mouth."
+        },
+        {
+          "id": "noodles_tier1_q4",
+          "text": "How many noodles can you see?",
+          "type": "count",
+          "expected_answer": "Many.",
+          "hint": "Is it just one, or a lot?"
+        },
+        {
+          "id": "noodles_tier1_q5",
+          "text": "Where are noodles often found?",
+          "type": "find_location",
+          "expected_answer": "In a bowl.",
+          "hint": "We eat food from it."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Noodles are fun food to eat.",
+        "Do you like yummy noodles?",
+        "Noodles are long, thin food.",
+        "Let's learn about noodles now.",
+        "Noodles are good food for you."
+      ],
+      "facts": [
+        {
+          "id": "noodles_tier2_f1",
+          "text": "Noodles are long and thin like string.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "noodles_tier2_f2",
+          "text": "Noodles are a food that helps fill your tummy.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "noodles_tier2_f3",
+          "text": "We cook noodles in hot water to make them soft.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "noodles_tier2_f4",
+          "text": "Some noodles are curly, like little yummy springs.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "noodles_tier2_f5",
+          "text": "You can eat noodles with a fork or chopsticks.",
+          "category": "function",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "noodles_tier2_q1",
+          "text": "What shape are noodles often like?",
+          "type": "open_ended",
+          "expected_answer": "Long and thin like string.",
+          "hint": "Think about how noodles look."
+        },
+        {
+          "id": "noodles_tier2_q2",
+          "text": "What do noodles help do for your tummy?",
+          "type": "open_ended",
+          "expected_answer": "Fill your tummy.",
+          "hint": "They make you feel full."
+        },
+        {
+          "id": "noodles_tier2_q3",
+          "text": "How do we make noodles soft to eat?",
+          "type": "open_ended",
+          "expected_answer": "Cook them in hot water.",
+          "hint": "We use water and heat."
+        },
+        {
+          "id": "noodles_tier2_q4",
+          "text": "What do some curly noodles look like?",
+          "type": "open_ended",
+          "expected_answer": "Little yummy springs.",
+          "hint": "They are bouncy and round."
+        },
+        {
+          "id": "noodles_tier2_q5",
+          "text": "What two things can you use to eat noodles?",
+          "type": "open_ended",
+          "expected_answer": "A fork or chopsticks.",
+          "hint": "You use these tools to pick up food."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Have you ever slurped a long, yummy noodle?",
+        "Noodles are a favorite food for many children.",
+        "Let's learn about these fun, wiggly food strands.",
+        "Do you know what makes noodles so special?",
+        "Get ready to discover the world of delicious noodles!"
+      ],
+      "facts": [
+        {
+          "id": "noodles_tier3_f1",
+          "text": "Noodles are long, thin strips made from dough.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "noodles_tier3_f2",
+          "text": "You cook noodles in hot water to make them soft.",
+          "category": "function",
+          "wonder_score": 2
+        },
+        {
+          "id": "noodles_tier3_f3",
+          "text": "People all over the world eat many kinds of noodles.",
+          "category": "relationship",
+          "wonder_score": 3
+        },
+        {
+          "id": "noodles_tier3_f4",
+          "text": "Most noodles are made from flour, water, and sometimes eggs.",
+          "category": "fact",
+          "wonder_score": 2
+        },
+        {
+          "id": "noodles_tier3_f5",
+          "text": "Eating long noodles can sometimes make a fun slurping sound.",
+          "category": "behavior",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "noodles_tier3_q1",
+          "text": "What shape are noodles often made into?",
+          "type": "simple_recall",
+          "expected_answer": "Long, thin strips",
+          "hint": "Think about how they look on your plate."
+        },
+        {
+          "id": "noodles_tier3_q2",
+          "text": "How do you make noodles soft enough to eat?",
+          "type": "simple_recall",
+          "expected_answer": "Cook them in hot water",
+          "hint": "What happens to pasta in boiling water?"
+        },
+        {
+          "id": "noodles_tier3_q3",
+          "text": "Where do people enjoy eating many kinds of noodles?",
+          "type": "simple_recall",
+          "expected_answer": "All over the world",
+          "hint": "Think about how far food travels."
+        },
+        {
+          "id": "noodles_tier3_q4",
+          "text": "What main things are most noodles made from?",
+          "type": "simple_recall",
+          "expected_answer": "Flour, water, and sometimes eggs",
+          "hint": "What are the basic ingredients for bread?"
+        },
+        {
+          "id": "noodles_tier3_q5",
+          "text": "What sound might you make when eating long noodles?",
+          "type": "simple_recall",
+          "expected_answer": "A fun slurping sound",
+          "hint": "Listen closely when you eat spaghetti."
+        }
+      ]
+    }
+  }
+]

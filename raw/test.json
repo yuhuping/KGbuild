@@ -1,0 +1,284 @@
+[
+  {
+    "id": "food_ice_cream",
+    "name": "Ice Cream",
+    "aliases": [
+      "scoops",
+      "sundae",
+      "ice cream cone",
+      "frozen treat"
+    ],
+    "domain": "food",
+    "category": [
+      "dessert",
+      "sweet treat",
+      "frozen food"
+    ],
+    "visual_features": {
+      "colors": [
+        "white",
+        "brown",
+        "pink",
+        "green",
+        "yellow",
+        "blue"
+      ],
+      "shapes": [
+        "scoop",
+        "ball",
+        "swirl",
+        "block"
+      ],
+      "size": "One scoop or a big tub",
+      "textures": [
+        "cold",
+        "smooth",
+        "soft",
+        "creamy",
+        "melty",
+        "sticky"
+      ],
+      "distinctive_parts": [
+        "cone",
+        "sprinkles",
+        "chocolate chips",
+        "syrup",
+        "fruit pieces"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look, it's ice cream!",
+        "Time for a sweet treat.",
+        "Here is some ice cream.",
+        "Let's learn about ice cream.",
+        "What is this yummy food?"
+      ],
+      "facts": [
+        {
+          "id": "ice_cream_tier1_f1",
+          "text": "Ice cream can be pink or brown.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "ice_cream_tier1_f2",
+          "text": "A cone holds the ice cream.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "ice_cream_tier1_f3",
+          "text": "Ice cream feels cold on your tongue.",
+          "category": "fact",
+          "wonder_score": 4
+        },
+        {
+          "id": "ice_cream_tier1_f4",
+          "text": "Ice cream is a sweet treat.",
+          "category": "fact",
+          "wonder_score": 2
+        },
+        {
+          "id": "ice_cream_tier1_f5",
+          "text": "You can get one or two scoops.",
+          "category": "appearance",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "ice_cream_tier1_q1",
+          "text": "What color can ice cream be?",
+          "type": "open_ended",
+          "expected_answer": "pink or brown",
+          "hint": "Think of a pig or a bear."
+        },
+        {
+          "id": "ice_cream_tier1_q2",
+          "text": "What holds the ice cream?",
+          "type": "open_ended",
+          "expected_answer": "a cone",
+          "hint": "It is pointy at the end."
+        },
+        {
+          "id": "ice_cream_tier1_q3",
+          "text": "How does ice cream feel?",
+          "type": "open_ended",
+          "expected_answer": "cold",
+          "hint": "Like snow or ice."
+        },
+        {
+          "id": "ice_cream_tier1_q4",
+          "text": "What does ice cream taste like?",
+          "type": "open_ended",
+          "expected_answer": "sweet",
+          "hint": "It is not sour like a lemon."
+        },
+        {
+          "id": "ice_cream_tier1_q5",
+          "text": "How many scoops can you get?",
+          "type": "open_ended",
+          "expected_answer": "one or two",
+          "hint": "Let's count them on our hands."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn about a yummy, cold treat.",
+        "Do you know about the food called ice cream?",
+        "Ice cream is a sweet dessert that is frozen.",
+        "We can eat ice cream on a hot, sunny day.",
+        "Let's find out more about tasty ice cream."
+      ],
+      "facts": [
+        {
+          "id": "ice_cream_tier2_f1",
+          "text": "Ice cream is a sweet treat that is very cold.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "ice_cream_tier2_f2",
+          "text": "It comes in lots of colors like pink or brown.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "ice_cream_tier2_f3",
+          "text": "Ice cream will melt and turn into a liquid.",
+          "category": "behavior",
+          "wonder_score": 5
+        },
+        {
+          "id": "ice_cream_tier2_f4",
+          "text": "You can eat ice cream from a cone or a bowl.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "ice_cream_tier2_f5",
+          "text": "Ice cream is made with milk, cream, and sugar.",
+          "category": "fact",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "ice_cream_tier2_q1",
+          "text": "Is ice cream a hot food or a cold food?",
+          "type": "open-ended",
+          "expected_answer": "Ice cream is a sweet treat that is very cold.",
+          "hint": "Think about how you feel on a snowy winter day."
+        },
+        {
+          "id": "ice_cream_tier2_q2",
+          "text": "What are some colors that ice cream can be?",
+          "type": "open-ended",
+          "expected_answer": "It comes in lots of colors like pink or brown.",
+          "hint": "Think about a strawberry or a piece of chocolate."
+        },
+        {
+          "id": "ice_cream_tier2_q3",
+          "text": "What happens to ice cream when it gets too warm?",
+          "type": "open-ended",
+          "expected_answer": "Ice cream will melt and turn into a liquid.",
+          "hint": "It changes from a solid food to a drippy puddle."
+        },
+        {
+          "id": "ice_cream_tier2_q4",
+          "text": "What are two ways you can hold your ice cream?",
+          "type": "open-ended",
+          "expected_answer": "You can eat ice cream from a cone or a bowl.",
+          "hint": "One is pointy and you can eat it. One holds it for a spoon."
+        },
+        {
+          "id": "ice_cream_tier2_q5",
+          "text": "What things are used to make ice cream?",
+          "type": "open-ended",
+          "expected_answer": "Ice cream is made with milk, cream, and sugar.",
+          "hint": "One comes from a cow and one makes things taste sweet."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Ice cream is a sweet, frozen treat loved all around the world.",
+        "Have you ever had a delicious scoop of ice cream on a cone?",
+        "It comes in many yummy flavors like chocolate, vanilla, and strawberry.",
+        "Let's learn some cool secrets about this creamy and sweet dessert.",
+        "On a hot summer day, a bowl of ice cream is a perfect treat."
+      ],
+      "facts": [
+        {
+          "id": "ice_cream_tier3_f1",
+          "text": "Ice cream is made by freezing a sweet mixture of milk and cream.",
+          "category": "fact",
+          "wonder_score": 2
+        },
+        {
+          "id": "ice_cream_tier3_f2",
+          "text": "It turns from a solid into a liquid when it gets too warm.",
+          "category": "behavior",
+          "wonder_score": 3
+        },
+        {
+          "id": "ice_cream_tier3_f3",
+          "text": "The ice cream cone was invented by accident at a big world fair.",
+          "category": "fact",
+          "wonder_score": 5
+        },
+        {
+          "id": "ice_cream_tier3_f4",
+          "text": "Tiny air bubbles are whipped into ice cream to make it soft and fluffy.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "ice_cream_tier3_f5",
+          "text": "Eating ice cream too fast can give you a headache called 'brain freeze'.",
+          "category": "relationship",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "ice_cream_tier3_q1",
+          "text": "What sweet, white liquids are frozen to make creamy ice cream?",
+          "type": "open_ended",
+          "expected_answer": "A mixture of milk and cream",
+          "hint": "These two things both come from cows and are used in cereal."
+        },
+        {
+          "id": "ice_cream_tier3_q2",
+          "text": "What happens to ice cream when it sits outside of the freezer?",
+          "type": "open_ended",
+          "expected_answer": "It turns from a solid into a liquid.",
+          "hint": "Think about what happens to an ice cube on a warm day."
+        },
+        {
+          "id": "ice_cream_tier3_q3",
+          "text": "Where was the ice cream cone invented by accident a long time ago?",
+          "type": "open_ended",
+          "expected_answer": "At a big world fair",
+          "hint": "It was a huge event with rides, food, and people from everywhere."
+        },
+        {
+          "id": "ice_cream_tier3_q4",
+          "text": "Why is ice cream soft and fluffy instead of a hard block of ice?",
+          "type": "open_ended",
+          "expected_answer": "Tiny air bubbles are whipped into it.",
+          "hint": "Something invisible is mixed in to make it light."
+        },
+        {
+          "id": "ice_cream_tier3_q5",
+          "text": "What can happen to your head if you eat ice cream too quickly?",
+          "type": "open_ended",
+          "expected_answer": "You can get a headache called 'brain freeze'.",
+          "hint": "It is a short, sharp pain that happens when you eat cold things."
+        }
+      ]
+    }
+  }
+]

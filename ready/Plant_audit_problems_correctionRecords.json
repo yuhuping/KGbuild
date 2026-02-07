@@ -1,0 +1,30 @@
+[
+  {
+    "problem_id": "lotus_flowers_tier3_q5",
+    "original_question": "Why is the lotus flower special to humans?",
+    "original_answer": "It is very important to people in many parts of the world.",
+    "new_question": "Do lots of people love this flower?",
+    "new_answer": "Yes, lots of people love it."
+  },
+  {
+    "problem_id": "dandelions_tier1_q2",
+    "original_question": "How many stems does it have?",
+    "original_answer": "One",
+    "new_question": "What color is the long stem?",
+    "new_answer": "Green"
+  },
+  {
+    "problem_id": "dandelions_tier1_q4",
+    "original_question": "What is inside the white puff?",
+    "original_answer": "Lots of seeds",
+    "new_question": "Is there one seed or many seeds?",
+    "new_answer": "Many seeds"
+  },
+  {
+    "problem_id": "dandelions_tier1_q5",
+    "original_question": "What do the leaves look like?",
+    "original_answer": "Small teeth",
+    "new_question": "The leaf has bumps like little... what?",
+    "new_answer": "Teeth"
+  }
+]

@@ -1,0 +1,159 @@
+2026-01-29 11:36:57,697 | INFO | Processing domain: Animal
+2026-01-29 11:36:57,697 | INFO | [INFO] Generating knowledge for entity: dog
+2026-01-29 11:38:16,852 | INFO | [INFO] Saved dog to Animal.json
+2026-01-29 11:38:16,852 | INFO | [INFO] Generating knowledge for entity: cat
+2026-01-29 11:39:43,035 | INFO | [INFO] Saved cat to Animal.json
+2026-01-29 11:39:43,035 | INFO | [INFO] Generating knowledge for entity: rabbit
+2026-01-29 11:41:10,383 | INFO | [INFO] Saved rabbit to Animal.json
+2026-01-29 11:41:10,383 | INFO | [INFO] Generating knowledge for entity: elephant
+2026-01-29 11:42:31,157 | INFO | [INFO] Saved elephant to Animal.json
+2026-01-29 11:42:31,158 | INFO | [INFO] Generating knowledge for entity: lion
+2026-01-29 11:43:54,407 | INFO | [INFO] Saved lion to Animal.json
+2026-01-29 11:43:54,407 | INFO | [INFO] Generating knowledge for entity: tiger
+2026-01-29 11:44:04,961 | ERROR | [ERROR] Failed to generate tiger: Failed to parse entity profile JSON for entity 'tiger': Expecting value: line 14 column 1 (char 201)
+2026-01-29 11:44:04,961 | INFO | [INFO] Generating knowledge for entity: giraffe
+2026-01-29 11:45:37,575 | INFO | [INFO] Saved giraffe to Animal.json
+2026-01-29 11:45:37,575 | INFO | [INFO] Generating knowledge for entity: monkey
+2026-01-29 11:47:03,986 | INFO | [INFO] Saved monkey to Animal.json
+2026-01-29 11:47:03,986 | INFO | [INFO] Generating knowledge for entity: panda
+2026-01-29 11:48:35,759 | INFO | [INFO] Saved panda to Animal.json
+2026-01-29 11:48:35,759 | INFO | [INFO] Generating knowledge for entity: cow
+2026-01-29 11:49:54,529 | INFO | [INFO] Saved cow to Animal.json
+2026-01-29 11:49:54,529 | INFO | [INFO] Generating knowledge for entity: horse
+2026-01-29 11:51:21,682 | INFO | [INFO] Saved horse to Animal.json
+2026-01-29 11:51:21,682 | INFO | [INFO] Generating knowledge for entity: sheep
+2026-01-29 11:52:49,243 | INFO | [INFO] Saved sheep to Animal.json
+2026-01-29 11:52:49,243 | INFO | [INFO] Generating knowledge for entity: pig
+2026-01-29 11:54:15,924 | INFO | [INFO] Saved pig to Animal.json
+2026-01-29 11:54:15,924 | INFO | [INFO] Generating knowledge for entity: duck
+2026-01-29 11:55:51,443 | INFO | [INFO] Saved duck to Animal.json
+2026-01-29 11:55:51,443 | INFO | [INFO] Generating knowledge for entity: chicken
+2026-01-29 11:57:09,917 | INFO | [INFO] Saved chicken to Animal.json
+2026-01-29 11:57:09,917 | INFO | [INFO] Generating knowledge for entity: bird
+2026-01-29 11:58:39,838 | INFO | [INFO] Saved bird to Animal.json
+2026-01-29 11:58:39,838 | INFO | [INFO] Domain Animal completed.
+2026-01-29 11:58:39,838 | INFO | Processing domain: Food
+2026-01-29 11:58:39,838 | INFO | [INFO] Generating knowledge for entity: apple
+2026-01-29 12:00:02,488 | INFO | [INFO] Saved apple to Food.json
+2026-01-29 12:00:02,488 | INFO | [INFO] Generating knowledge for entity: banana
+2026-01-29 12:01:29,899 | INFO | [INFO] Saved banana to Food.json
+2026-01-29 12:01:29,899 | INFO | [INFO] Generating knowledge for entity: carrot
+2026-01-29 12:02:52,120 | INFO | [INFO] Saved carrot to Food.json
+2026-01-29 12:02:52,120 | INFO | [INFO] Generating knowledge for entity: egg
+2026-01-29 12:04:28,284 | INFO | [INFO] Saved egg to Food.json
+2026-01-29 12:04:28,284 | INFO | [INFO] Generating knowledge for entity: bread
+2026-01-29 12:06:06,179 | INFO | [INFO] Saved bread to Food.json
+2026-01-29 12:06:06,179 | INFO | [INFO] Generating knowledge for entity: milk
+2026-01-29 12:07:36,982 | INFO | [INFO] Saved milk to Food.json
+2026-01-29 12:07:36,983 | INFO | [INFO] Generating knowledge for entity: strawberry
+2026-01-29 12:09:18,081 | INFO | [INFO] Saved strawberry to Food.json
+2026-01-29 12:09:18,082 | INFO | [INFO] Generating knowledge for entity: rice
+2026-01-29 12:10:46,356 | INFO | [INFO] Saved rice to Food.json
+2026-01-29 12:10:46,356 | INFO | [INFO] Generating knowledge for entity: noodles
+2026-01-29 12:12:31,992 | INFO | [INFO] Saved noodles to Food.json
+2026-01-29 12:12:31,992 | INFO | [INFO] Generating knowledge for entity: fish
+2026-01-29 12:13:42,832 | INFO | [INFO] Saved fish to Food.json
+2026-01-29 12:13:42,832 | INFO | [INFO] Generating knowledge for entity: watermelon
+2026-01-29 12:15:21,781 | INFO | [INFO] Saved watermelon to Food.json
+2026-01-29 12:15:21,781 | INFO | [INFO] Generating knowledge for entity: cake
+2026-01-29 12:16:49,092 | INFO | [INFO] Saved cake to Food.json
+2026-01-29 12:16:49,092 | INFO | [INFO] Generating knowledge for entity: ice cream
+2026-01-29 12:18:08,312 | INFO | [INFO] Saved ice cream to Food.json
+2026-01-29 12:18:08,312 | INFO | [INFO] Generating knowledge for entity: tomato
+2026-01-29 12:19:42,742 | INFO | [INFO] Saved tomato to Food.json
+2026-01-29 12:19:42,742 | INFO | [INFO] Generating knowledge for entity: corn
+2026-01-29 12:21:11,920 | INFO | [INFO] Saved corn to Food.json
+2026-01-29 12:21:11,920 | INFO | [INFO] Generating knowledge for entity: dumplings
+2026-01-29 12:22:26,978 | INFO | [INFO] Saved dumplings to Food.json
+2026-01-29 12:22:26,978 | INFO | [INFO] Domain Food completed.
+2026-01-29 12:22:26,978 | INFO | Processing domain: Plant
+2026-01-29 12:22:26,978 | INFO | [INFO] Generating knowledge for entity: trees
+2026-01-29 12:24:04,510 | INFO | [INFO] Saved trees to Plant.json
+2026-01-29 12:24:04,510 | INFO | [INFO] Generating knowledge for entity: flowers
+2026-01-29 12:25:30,320 | INFO | [INFO] Saved flowers to Plant.json
+2026-01-29 12:25:30,320 | INFO | [INFO] Generating knowledge for entity: grass
+2026-01-29 12:26:46,832 | INFO | [INFO] Saved grass to Plant.json
+2026-01-29 12:26:46,832 | INFO | [INFO] Generating knowledge for entity: sunflowers
+2026-01-29 12:28:05,999 | INFO | [INFO] Saved sunflowers to Plant.json
+2026-01-29 12:28:05,999 | INFO | [INFO] Generating knowledge for entity: roses
+2026-01-29 12:29:20,245 | INFO | [INFO] Saved roses to Plant.json
+2026-01-29 12:29:20,245 | INFO | [INFO] Generating knowledge for entity: bamboo
+2026-01-29 12:30:57,757 | INFO | [INFO] Saved bamboo to Plant.json
+2026-01-29 12:30:57,758 | INFO | [INFO] Generating knowledge for entity: mushrooms
+2026-01-29 12:32:33,900 | INFO | [INFO] Saved mushrooms to Plant.json
+2026-01-29 12:32:33,900 | INFO | [INFO] Generating knowledge for entity: cacti
+2026-01-29 12:33:51,155 | INFO | [INFO] Saved cacti to Plant.json
+2026-01-29 12:33:51,155 | INFO | [INFO] Generating knowledge for entity: lotus flowers
+2026-01-29 12:35:28,664 | INFO | [INFO] Saved lotus flowers to Plant.json
+2026-01-29 12:35:28,664 | INFO | [INFO] Generating knowledge for entity: dandelions
+2026-01-29 12:36:39,862 | INFO | [INFO] Saved dandelions to Plant.json
+2026-01-29 12:36:39,862 | INFO | [INFO] Generating knowledge for entity: pine trees
+2026-01-29 12:37:56,566 | INFO | [INFO] Saved pine trees to Plant.json
+2026-01-29 12:37:56,566 | INFO | [INFO] Domain Plant completed.
+2026-01-29 12:37:56,566 | INFO | Processing domain: Vehicle
+2026-01-29 12:37:56,566 | INFO | [INFO] Generating knowledge for entity: car
+2026-01-29 12:39:14,678 | INFO | [INFO] Saved car to Vehicle.json
+2026-01-29 12:39:14,678 | INFO | [INFO] Generating knowledge for entity: bus
+2026-01-29 12:40:47,511 | INFO | [INFO] Saved bus to Vehicle.json
+2026-01-29 12:40:47,511 | INFO | [INFO] Generating knowledge for entity: bicycle
+2026-01-29 12:42:15,701 | INFO | [INFO] Saved bicycle to Vehicle.json
+2026-01-29 12:42:15,701 | INFO | [INFO] Generating knowledge for entity: train
+2026-01-29 12:43:34,416 | INFO | [INFO] Saved train to Vehicle.json
+2026-01-29 12:43:34,416 | INFO | [INFO] Generating knowledge for entity: plane
+2026-01-29 12:44:55,122 | INFO | [INFO] Saved plane to Vehicle.json
+2026-01-29 12:44:55,122 | INFO | [INFO] Generating knowledge for entity: boat
+2026-01-29 12:46:22,632 | INFO | [INFO] Saved boat to Vehicle.json
+2026-01-29 12:46:22,632 | INFO | [INFO] Generating knowledge for entity: motorcycle
+2026-01-29 12:48:01,954 | INFO | [INFO] Saved motorcycle to Vehicle.json
+2026-01-29 12:48:01,954 | INFO | [INFO] Generating knowledge for entity: subway
+2026-01-29 12:49:35,186 | INFO | [INFO] Saved subway to Vehicle.json
+2026-01-29 12:49:35,186 | INFO | [INFO] Generating knowledge for entity: truck
+2026-01-29 12:51:06,288 | INFO | [INFO] Saved truck to Vehicle.json
+2026-01-29 12:51:06,288 | INFO | [INFO] Generating knowledge for entity: helicopter
+2026-01-29 12:52:30,367 | INFO | [INFO] Saved helicopter to Vehicle.json
+2026-01-29 12:52:30,367 | INFO | [INFO] Generating knowledge for entity: streetcar
+2026-01-29 12:54:08,273 | INFO | [INFO] Saved streetcar to Vehicle.json
+2026-01-29 12:54:08,273 | INFO | [INFO] Generating knowledge for entity: scooter
+2026-01-29 12:55:29,906 | INFO | [INFO] Saved scooter to Vehicle.json
+2026-01-29 12:55:29,906 | INFO | [INFO] Generating knowledge for entity: skateboard
+2026-01-29 12:57:00,455 | INFO | [INFO] Saved skateboard to Vehicle.json
+2026-01-29 12:57:00,455 | INFO | [INFO] Generating knowledge for entity: ambulance
+2026-01-29 12:58:22,343 | INFO | [INFO] Saved ambulance to Vehicle.json
+2026-01-29 12:58:22,343 | INFO | [INFO] Generating knowledge for entity: police car
+2026-01-29 13:00:11,573 | INFO | [INFO] Saved police car to Vehicle.json
+2026-01-29 13:00:11,573 | INFO | [INFO] Generating knowledge for entity: fire engine
+2026-01-29 13:01:33,810 | INFO | [INFO] Saved fire engine to Vehicle.json
+2026-01-29 13:01:33,810 | INFO | [INFO] Generating knowledge for entity: taxi
+2026-01-29 13:02:58,978 | INFO | [INFO] Saved taxi to Vehicle.json
+2026-01-29 13:02:58,979 | INFO | [INFO] Generating knowledge for entity: ferry
+2026-01-29 13:04:16,862 | INFO | [INFO] Saved ferry to Vehicle.json
+2026-01-29 13:04:16,862 | INFO | [INFO] Domain Vehicle completed.
+2026-01-29 13:04:16,862 | INFO | 
+[INFO] All domains processed.
+2026-01-29 17:35:55,367 | INFO | Processing domain: Animal
+2026-01-29 17:35:55,368 | INFO | [INFO] Generating knowledge for entity: tiger
+2026-01-29 17:36:43,033 | INFO | [INFO] Saved tiger to Animal.json
+2026-01-29 17:36:43,033 | INFO | [INFO] Domain Animal completed.
+2026-01-29 17:36:43,033 | INFO | Processing domain: Food
+2026-01-29 17:36:43,033 | INFO | [INFO] Generating knowledge for entity: noodles
+2026-01-29 17:37:21,489 | INFO | [INFO] Saved noodles to Food.json
+2026-01-29 17:37:21,489 | INFO | [INFO] Generating knowledge for entity: dumplings
+2026-02-03 17:05:17,305 | INFO | 
+2026-02-03 17:45:37,302 | INFO | 
+
+2026-02-03 17:45:37,857 | INFO | Processing domain: Animal
+2026-02-03 17:45:37,858 | INFO | [INFO] Generating knowledge for entity: ant
+2026-02-03 17:57:08,069 | INFO | 
+
+2026-02-03 17:57:08,626 | INFO | Processing domain: Animal
+2026-02-03 17:57:08,627 | INFO | [INFO] Generating knowledge for entity: ant
+2026-02-03 17:58:39,769 | INFO | [INFO] Saved ant to ./raw/Animal.json
+2026-02-03 17:58:39,769 | INFO | [INFO] Domain Animal completed.
+2026-02-03 17:58:39,769 | INFO | Processing domain: Food
+2026-02-03 17:58:39,770 | INFO | [INFO] Domain Food completed.
+2026-02-03 17:58:39,770 | INFO | Processing domain: Plant
+2026-02-03 17:58:39,771 | INFO | [INFO] Domain Plant completed.
+2026-02-03 17:58:39,771 | INFO | Processing domain: Vehicle
+2026-02-03 17:58:39,772 | INFO | [INFO] Domain Vehicle completed.
+2026-02-03 17:58:39,772 | INFO | 
+[INFO] All domains processed.

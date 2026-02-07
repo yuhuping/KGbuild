@@ -1,0 +1,62 @@
+[
+  {
+    "entity_name": "Motorcycle",
+    "entity_id": "vehicles_motorcycle",
+    "tier": "tier2",
+    "question_id": "motorcycle_tier2_q1",
+    "question_text": "What does a motorcycle have that is also on a bicycle?",
+    "expected_answer": "Two wheels",
+    "child_answer": "Round wheels!",
+    "fact": "A motorcycle has two wheels, just like a bicycle does.",
+    "reason": "INCORRECT - The child described the shape of the wheels, not the quantity, which was the key concept from the fact.",
+    "hint": "They are round and help the bike roll on the ground."
+  },
+  {
+    "entity_name": "Subway",
+    "entity_id": "vehicles_subway",
+    "tier": "tier2",
+    "question_id": "subway_tier2_q1",
+    "question_text": "What does a subway do for people in a big city?",
+    "expected_answer": "It carries people around the city.",
+    "child_answer": "Go fast!",
+    "fact": "A subway is a train that carries people around a city.",
+    "reason": "INCORRECT - The child's answer describes a characteristic of a subway (speed), but does not mention the key concept from the fact, which is that it carries people.",
+    "hint": "Think about how it helps people get from place to place."
+  },
+  {
+    "entity_name": "Skateboard",
+    "entity_id": "vehicles_skateboard",
+    "tier": "tier1",
+    "question_id": "skateboard_tier1_q3",
+    "question_text": "What do you do on a skateboard?",
+    "expected_answer": "Stand on it",
+    "child_answer": "Push, push!",
+    "fact": "You can stand on the board.",
+    "reason": "INCORRECT - The child's answer describes pushing the board, which is a different action from standing on it.",
+    "hint": "You use your feet on the top part."
+  },
+  {
+    "entity_name": "Ambulance",
+    "entity_id": "vehicles_ambulance",
+    "tier": "tier1",
+    "question_id": "ambulance_tier1_q2",
+    "question_text": "How many wheels does it have?",
+    "expected_answer": "four",
+    "child_answer": "Two wheels!",
+    "fact": "An ambulance has four big wheels.",
+    "reason": "INCORRECT - The child's answer is a specific number that is factually different from the correct number.",
+    "hint": "Let's count them. One, two..."
+  },
+  {
+    "entity_name": "Police Car",
+    "entity_id": "vehicles_police_car",
+    "tier": "tier1",
+    "question_id": "police_car_tier1_q4",
+    "question_text": "How many wheels does it have?",
+    "expected_answer": "Four",
+    "child_answer": "Two!",
+    "fact": "A police car has four wheels.",
+    "reason": "INCORRECT - The child's answer is a different number and does not contain the key concept of 'four'.",
+    "hint": "Let's count them: one, two..."
+  }
+]

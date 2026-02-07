@@ -1,0 +1,14 @@
+[
+  {
+    "entity_name": "Lion",
+    "entity_id": "animals_lion",
+    "tier": "tier1",
+    "question_id": "lion_tier1_q5",
+    "question_text": "What do we call a baby lion?",
+    "expected_answer": "A cub",
+    "child_answer": "Baby lion!",
+    "fact": "A baby lion is a cub.",
+    "reason": "INCORRECT - The child repeated the subject of the question instead of providing the answer.",
+    "hint": "It is a small baby cat."
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "entity_name": "Apple",
+    "entity_id": "food_apple",
+    "tier": "tier3",
+    "question_id": "apple_tier3_q1",
+    "question_text": "Where did the very first apples grow a long, long time ago?",
+    "expected_answer": "They grew in faraway mountains.",
+    "child_answer": "Big tree!",
+    "fact": "The very first apples grew a long time ago in faraway mountains.",
+    "reason": "INCORRECT - The child's answer describes what apples grow on, not the location mentioned in the fact.",
+    "hint": "Think about very high places on the land with lots of rocks and trees."
+  },
+  {
+    "entity_name": "Banana",
+    "entity_id": "food_banana",
+    "tier": "tier3",
+    "question_id": "banana_tier3_q5",
+    "question_text": "On which continent did people first start to grow bananas?",
+    "expected_answer": "People first started growing them in Asia.",
+    "child_answer": "Big place!",
+    "fact": "People first started growing bananas many thousands of years ago in Asia.",
+    "reason": "INCORRECT - The answer is too generic and does not contain the key concept of \"Asia\" or a related location.",
+    "hint": "It is the largest continent in the world."
+  },
+  {
+    "entity_name": "Carrot",
+    "entity_id": "food_carrot",
+    "tier": "tier3",
+    "question_id": "carrot_tier3_q2",
+    "question_text": "Which part of the carrot plant do we eat that grows underground?",
+    "expected_answer": "The root",
+    "child_answer": "Carrot.",
+    "fact": "Carrots are the root of a plant that grows underground.",
+    "reason": "INCORRECT - The child named the vegetable itself, not the part of the plant it is (the root).",
+    "hint": "This part of the plant soaks up water from the dirt."
+  },
+  {
+    "entity_name": "Bread",
+    "entity_id": "food_bread",
+    "tier": "tier3",
+    "question_id": "bread_tier3_q1",
+    "question_text": "What tiny living thing helps bread become big and fluffy?",
+    "expected_answer": "Yeast",
+    "child_answer": "Magic!",
+    "fact": "Tiny living things called yeast make bread get big and fluffy.",
+    "reason": "INCORRECT - The child's answer does not contain the key concept of \"yeast\" or refer to a living thing.",
+    "hint": "It's a funny-sounding word for something that helps dough grow."
+  },
+  {
+    "entity_name": "Rice",
+    "entity_id": "food_rice",
+    "tier": "tier3",
+    "question_id": "rice_tier3_q4",
+    "question_text": "What is the difference between brown rice and white rice?",
+    "expected_answer": "White rice has its outer shell taken off.",
+    "child_answer": "Brown is brown.",
+    "fact": "Brown rice is a whole grain, but white rice has its outer shell taken off.",
+    "reason": "INCORRECT - The child's answer only refers to the color and does not mention the key concept of the outer shell.",
+    "hint": "Think about what makes brown rice a 'whole' grain."
+  },
+  {
+    "entity_name": "Ice Cream",
+    "entity_id": "food_ice_cream",
+    "tier": "tier1",
+    "question_id": "ice_cream_tier1_q5",
+    "question_text": "How many scoops can you get?",
+    "expected_answer": "one or two",
+    "child_answer": "Me get five!",
+    "fact": "You can get one or two scoops.",
+    "reason": "INCORRECT - The child's answer of \"five\" does not contain the correct options of \"one\" or \"two\".",
+    "hint": "Let's count them on our hands."
+  },
+  {
+    "entity_name": "Noodles",
+    "entity_id": "food_noodles",
+    "tier": "tier2",
+    "question_id": "noodles_tier2_q4",
+    "question_text": "What do some curly noodles look like?",
+    "expected_answer": "Little yummy springs.",
+    "child_answer": "Round balls!",
+    "fact": "Some noodles are curly, like little yummy springs.",
+    "reason": "INCORRECT - The child's answer describes a different shape (spherical) than the fact (curly/springs).",
+    "hint": "They are bouncy and round."
+  }
+]

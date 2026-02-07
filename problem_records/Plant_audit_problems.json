@@ -1,0 +1,50 @@
+[
+  {
+    "entity_name": "Lotus Flower",
+    "entity_id": "plants_lotus_flower",
+    "tier": "tier3",
+    "question_id": "lotus_flowers_tier3_q5",
+    "question_text": "Why is the lotus flower special to humans?",
+    "expected_answer": "It is very important to people in many parts of the world.",
+    "child_answer": "So pretty!",
+    "fact": "This flower is very important to people in many parts of the world.",
+    "reason": "INCORRECT - The child's answer is an observation about the flower's appearance, but it does not mention the key concept of its importance.",
+    "hint": "Think about if this flower means something to people in different countries."
+  },
+  {
+    "entity_name": "Dandelion",
+    "entity_id": "plants_dandelion",
+    "tier": "tier1",
+    "question_id": "dandelions_tier1_q2",
+    "question_text": "How many stems does it have?",
+    "expected_answer": "One",
+    "child_answer": "Two! Two!",
+    "fact": "It has one long green stem.",
+    "reason": "INCORRECT - The child's answer is a different number from the one in the fact.",
+    "hint": "Count the long green parts."
+  },
+  {
+    "entity_name": "Dandelion",
+    "entity_id": "plants_dandelion",
+    "tier": "tier1",
+    "question_id": "dandelions_tier1_q4",
+    "question_text": "What is inside the white puff?",
+    "expected_answer": "Lots of seeds",
+    "child_answer": "Little seeds.",
+    "fact": "The white puff has lots of seeds.",
+    "reason": "INCORRECT - The child described the size of the seeds (\"little\"), not the quantity (\"lots of\"), which was the main idea of the fact.",
+    "hint": "They are tiny things that can fly."
+  },
+  {
+    "entity_name": "Dandelion",
+    "entity_id": "plants_dandelion",
+    "tier": "tier1",
+    "question_id": "dandelions_tier1_q5",
+    "question_text": "What do the leaves look like?",
+    "expected_answer": "Small teeth",
+    "child_answer": "Green, green!",
+    "fact": "The leaves look like small teeth.",
+    "reason": "INCORRECT - The child described the color of the leaves, not their shape, which was the key concept in the fact.",
+    "hint": "Look at the green parts on the ground."
+  }
+]

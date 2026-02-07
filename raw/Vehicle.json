@@ -1,0 +1,5020 @@
+[
+  {
+    "id": "vehicles_car",
+    "name": "Car",
+    "aliases": [
+      "vehicle",
+      "auto",
+      "automobile",
+      "ride"
+    ],
+    "domain": "vehicles",
+    "category": [
+      "vehicle",
+      "transport",
+      "machine"
+    ],
+    "visual_features": {
+      "colors": [
+        "red",
+        "blue",
+        "black",
+        "white",
+        "silver",
+        "yellow",
+        "green"
+      ],
+      "shapes": [
+        "long box",
+        "round wheels",
+        "square windows",
+        "curvy lines"
+      ],
+      "size": "Bigger than a person, but smaller than a bus",
+      "textures": [
+        "smooth",
+        "hard",
+        "shiny",
+        "bumpy"
+      ],
+      "distinctive_parts": [
+        "wheels",
+        "doors",
+        "windows",
+        "headlights",
+        "steering wheel",
+        "seats"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look, a car!",
+        "Do you see that car?",
+        "Let's learn about a car.",
+        "A car goes vroom vroom.",
+        "Here comes a big car."
+      ],
+      "facts": [
+        {
+          "id": "car_tier1_f1",
+          "text": "A car has four wheels.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "car_tier1_f2",
+          "text": "A car horn goes beep beep.",
+          "category": "sound",
+          "wonder_score": 5
+        },
+        {
+          "id": "car_tier1_f3",
+          "text": "Cars can be red, blue, or green.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "car_tier1_f4",
+          "text": "A car moves on the road.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "car_tier1_f5",
+          "text": "A car has doors to get in.",
+          "category": "body",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "car_tier1_q1",
+          "text": "How many wheels does a car have?",
+          "type": "direct",
+          "expected_answer": "Four",
+          "hint": "Let's count them on the car."
+        },
+        {
+          "id": "car_tier1_q2",
+          "text": "What sound does a car horn make?",
+          "type": "direct",
+          "expected_answer": "Beep beep",
+          "hint": "It is a loud sound it makes."
+        },
+        {
+          "id": "car_tier1_q3",
+          "text": "What is a color a car can be?",
+          "type": "direct",
+          "expected_answer": "Red, blue, or green",
+          "hint": "Look at the cars on the street."
+        },
+        {
+          "id": "car_tier1_q4",
+          "text": "Where does a car move?",
+          "type": "direct",
+          "expected_answer": "On the road",
+          "hint": "It is a long, flat path for cars."
+        },
+        {
+          "id": "car_tier1_q5",
+          "text": "What helps you get in a car?",
+          "type": "direct",
+          "expected_answer": "Doors",
+          "hint": "You can open and close them."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "A car is a fun way to go to new places.",
+        "Do you like to ride in a car with your family?",
+        "Let's learn about cars that go vroom vroom.",
+        "Cars have wheels that spin and take you on a trip.",
+        "Look outside and you might see a car drive by."
+      ],
+      "facts": [
+        {
+          "id": "car_tier2_f1",
+          "text": "A car can take people from one place to another.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "car_tier2_f2",
+          "text": "Most cars have four wheels that help them roll on roads.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "car_tier2_f3",
+          "text": "When you press the horn, it makes a loud honking sound.",
+          "category": "sound",
+          "wonder_score": 5
+        },
+        {
+          "id": "car_tier2_f4",
+          "text": "A car is much smaller than a big bus or a long train.",
+          "category": "relationship",
+          "wonder_score": 3
+        },
+        {
+          "id": "car_tier2_f5",
+          "text": "Cars can be many colors, like red, blue, or yellow.",
+          "category": "appearance",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "car_tier2_q1",
+          "text": "What does a car help people do?",
+          "type": "open-ended",
+          "expected_answer": "It takes them from one place to another.",
+          "hint": "Think about going to the store or school in one."
+        },
+        {
+          "id": "car_tier2_q2",
+          "text": "How many wheels do most cars have?",
+          "type": "open-ended",
+          "expected_answer": "Four wheels.",
+          "hint": "It is the number after one, two, three."
+        },
+        {
+          "id": "car_tier2_q3",
+          "text": "What sound does a car's horn make?",
+          "type": "open-ended",
+          "expected_answer": "A loud honking sound.",
+          "hint": "It goes 'honk, honk' to tell others it is there."
+        },
+        {
+          "id": "car_tier2_q4",
+          "text": "Is a car bigger or smaller than a bus?",
+          "type": "open-ended",
+          "expected_answer": "Smaller.",
+          "hint": "Think about which one can hold your whole class."
+        },
+        {
+          "id": "car_tier2_q5",
+          "text": "What is a color that a car can be?",
+          "type": "open-ended",
+          "expected_answer": "Red, blue, or yellow.",
+          "hint": "Think of a color you might see in a rainbow."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "A car is a machine with wheels that takes you to different places.",
+        "Many families use a car to go on trips or to the grocery store.",
+        "Cars can be many different colors, fun shapes, and various sizes.",
+        "Vroom, vroom! Let's learn all about the amazing and useful car.",
+        "Cars help people travel quickly on roads all over the entire world."
+      ],
+      "facts": [
+        {
+          "id": "car_tier3_f1",
+          "text": "The very first cars were invented over one hundred years ago.",
+          "category": "fact",
+          "wonder_score": 4
+        },
+        {
+          "id": "car_tier3_f2",
+          "text": "An engine burns fuel to create power that makes the wheels spin.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "car_tier3_f3",
+          "text": "Most cars have four wheels, but some special cars only have three.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "car_tier3_f4",
+          "text": "A car's horn makes a loud 'beep' sound to warn other drivers.",
+          "category": "sound",
+          "wonder_score": 2
+        },
+        {
+          "id": "car_tier3_f5",
+          "text": "Electric cars run on power from big batteries instead of using gasoline.",
+          "category": "function",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "car_tier3_q1",
+          "text": "About how long ago were the very first cars invented?",
+          "type": "text",
+          "expected_answer": "Over one hundred years ago.",
+          "hint": "Think about a number that is much bigger than your grandparents' age."
+        },
+        {
+          "id": "car_tier3_q2",
+          "text": "What does an engine do to get the power to make wheels spin?",
+          "type": "text",
+          "expected_answer": "It burns fuel.",
+          "hint": "It's like how a campfire uses wood to make heat and light."
+        },
+        {
+          "id": "car_tier3_q3",
+          "text": "Do all cars have the exact same number of wheels?",
+          "type": "text",
+          "expected_answer": "No, some special cars have only three wheels.",
+          "hint": "Think about if there are any cars that look a little different."
+        },
+        {
+          "id": "car_tier3_q4",
+          "text": "Why does a car make a loud 'beep' sound with its horn?",
+          "type": "text",
+          "expected_answer": "To warn other drivers.",
+          "hint": "It is a way for a car to say, 'Watch out, I am here!'"
+        },
+        {
+          "id": "car_tier3_q5",
+          "text": "Instead of gasoline, what do electric cars use for power?",
+          "type": "text",
+          "expected_answer": "They use power from big batteries.",
+          "hint": "It is the same kind of power source your toys might use, but bigger."
+        }
+      ]
+    }
+  },
+  {
+    "id": "vehicles_bus",
+    "name": "Bus",
+    "aliases": [
+      "shuttle",
+      "school bus",
+      "city bus",
+      "big ride"
+    ],
+    "domain": "vehicles",
+    "category": [
+      "vehicle",
+      "transport",
+      "public transport"
+    ],
+    "visual_features": {
+      "colors": [
+        "yellow",
+        "white",
+        "blue",
+        "red",
+        "silver"
+      ],
+      "shapes": [
+        "long rectangle",
+        "square windows",
+        "round wheels"
+      ],
+      "size": "Much bigger than a person or a car",
+      "textures": [
+        "smooth",
+        "hard",
+        "bumpy"
+      ],
+      "distinctive_parts": [
+        "many windows in a row",
+        "big wheels",
+        "folding door",
+        "stop sign"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look at the big bus.",
+        "Here comes the bus now.",
+        "A bus is on the road.",
+        "Do you see the bus?",
+        "It's a big, long bus."
+      ],
+      "facts": [
+        {
+          "id": "bus_tier1_f1",
+          "text": "A bus has big black wheels.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "bus_tier1_f2",
+          "text": "The bus horn goes beep beep.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "bus_tier1_f3",
+          "text": "A bus takes people to places.",
+          "category": "function",
+          "wonder_score": 5
+        },
+        {
+          "id": "bus_tier1_f4",
+          "text": "A bus has many glass windows.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "bus_tier1_f5",
+          "text": "The bus stops to let us on.",
+          "category": "behavior",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "bus_tier1_q1",
+          "text": "What color are the bus wheels?",
+          "type": "identification",
+          "expected_answer": "Black",
+          "hint": "They are the same color as night."
+        },
+        {
+          "id": "bus_tier1_q2",
+          "text": "What sound does the bus horn make?",
+          "type": "sound",
+          "expected_answer": "Beep beep",
+          "hint": "It is a short, loud sound."
+        },
+        {
+          "id": "bus_tier1_q3",
+          "text": "What does a bus do for people?",
+          "type": "function",
+          "expected_answer": "It takes them to places.",
+          "hint": "It helps us go far away."
+        },
+        {
+          "id": "bus_tier1_q4",
+          "text": "What does a bus have many of?",
+          "type": "observation",
+          "expected_answer": "Windows",
+          "hint": "You can look out of them."
+        },
+        {
+          "id": "bus_tier1_q5",
+          "text": "Why does the bus stop for us?",
+          "type": "behavior",
+          "expected_answer": "To let us on.",
+          "hint": "So we can get inside."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn all about the big, long bus today.",
+        "Have you ever seen a bus drive down the street?",
+        "A bus is a special kind of big car for people.",
+        "We can learn about the bus and what it does.",
+        "The bus goes 'beep beep' and takes us on a trip."
+      ],
+      "facts": [
+        {
+          "id": "bus_tier2_f1",
+          "text": "A bus carries many people from one place to another.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "bus_tier2_f2",
+          "text": "A bus is much bigger than a regular family car.",
+          "category": "relationship",
+          "wonder_score": 4
+        },
+        {
+          "id": "bus_tier2_f3",
+          "text": "A school bus is often a very bright yellow color.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "bus_tier2_f4",
+          "text": "A bus has many windows for people to look outside.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "bus_tier2_f5",
+          "text": "The bus stops to let people get on and get off.",
+          "category": "behavior",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "bus_tier2_q1",
+          "text": "What does a bus do for all the people inside it?",
+          "type": "open_ended",
+          "expected_answer": "It carries them from one place to another.",
+          "hint": "Think about where the bus takes you on a trip."
+        },
+        {
+          "id": "bus_tier2_q2",
+          "text": "Is a bus bigger or smaller than your family's car?",
+          "type": "open_ended",
+          "expected_answer": "A bus is much bigger than a car.",
+          "hint": "Think about how many people can fit in each one."
+        },
+        {
+          "id": "bus_tier2_q3",
+          "text": "What color is a bus that takes kids to school?",
+          "type": "open_ended",
+          "expected_answer": "A school bus is often a bright yellow color.",
+          "hint": "It is the same color as a banana or the sun."
+        },
+        {
+          "id": "bus_tier2_q4",
+          "text": "What does a bus have so that people can see outside?",
+          "type": "open_ended",
+          "expected_answer": "A bus has many windows.",
+          "hint": "They are made of glass and you can see through them."
+        },
+        {
+          "id": "bus_tier2_q5",
+          "text": "Why does the bus make stops along its way?",
+          "type": "open_ended",
+          "expected_answer": "It stops so people can get on and get off.",
+          "hint": "What happens when the bus doors open at a bus stop?"
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "A bus is like a very long car that carries lots of people.",
+        "Have you ever ridden on a big, yellow school bus to get to school?",
+        "Buses help people travel around a city or even to other towns.",
+        "Let's learn about the big vehicles that stop to pick people up.",
+        "Some buses are powered by electricity, just like some toys you have."
+      ],
+      "facts": [
+        {
+          "id": "bus_tier3_f1",
+          "text": "Most school buses are painted bright yellow so other cars can see them easily.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "bus_tier3_f2",
+          "text": "The very first buses long ago were actually big carriages pulled by horses.",
+          "category": "fact",
+          "wonder_score": 4
+        },
+        {
+          "id": "bus_tier3_f3",
+          "text": "Some cities have special double-decker buses with two floors for sitting.",
+          "category": "appearance",
+          "wonder_score": 5
+        },
+        {
+          "id": "bus_tier3_f4",
+          "text": "Many new buses run on electricity, which helps to keep our air clean.",
+          "category": "ability",
+          "wonder_score": 4
+        },
+        {
+          "id": "bus_tier3_f5",
+          "text": "Buses have a special cord or button for you to signal your stop.",
+          "category": "function",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "bus_tier3_q1",
+          "text": "Why are school buses usually painted a bright yellow color?",
+          "type": "open-ended",
+          "expected_answer": "They are yellow so other cars on the road can see them easily.",
+          "hint": "Think about how bright colors help you notice things from far away."
+        },
+        {
+          "id": "bus_tier3_q2",
+          "text": "What pulled the very first buses before they had engines?",
+          "type": "open-ended",
+          "expected_answer": "The first buses were pulled by horses.",
+          "hint": "It was an animal that people used for travel long ago."
+        },
+        {
+          "id": "bus_tier3_q3",
+          "text": "What are the special buses with two floors for sitting called?",
+          "type": "open-ended",
+          "expected_answer": "They are called double-decker buses.",
+          "hint": "The name sounds like it has 'two' of something."
+        },
+        {
+          "id": "bus_tier3_q4",
+          "text": "What kind of power helps new buses keep our air clean?",
+          "type": "open-ended",
+          "expected_answer": "New buses use electricity to help keep the air clean.",
+          "hint": "It is the same power that lights up your house and charges a phone."
+        },
+        {
+          "id": "bus_tier3_q5",
+          "text": "How can you let the bus driver know that you want to get off?",
+          "type": "open-ended",
+          "expected_answer": "You can pull a special cord or push a button to signal your stop.",
+          "hint": "You use your hand to press something or pull something on the bus."
+        }
+      ]
+    }
+  },
+  {
+    "id": "vehicles_bicycle",
+    "name": "Bicycle",
+    "aliases": [
+      "cycle",
+      "two-wheeler",
+      "bike",
+      "ride"
+    ],
+    "domain": "vehicles",
+    "category": [
+      "vehicle",
+      "transport",
+      "toy",
+      "outdoor toy"
+    ],
+    "visual_features": {
+      "colors": [
+        "red",
+        "blue",
+        "green",
+        "pink",
+        "black",
+        "yellow",
+        "white"
+      ],
+      "shapes": [
+        "circles",
+        "triangles",
+        "lines"
+      ],
+      "size": "Smaller than a person, but some are bigger than a small child",
+      "textures": [
+        "hard",
+        "smooth",
+        "rubbery",
+        "bumpy"
+      ],
+      "distinctive_parts": [
+        "two wheels",
+        "pedals",
+        "handlebars",
+        "seat",
+        "chain",
+        "frame"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look, a bike!",
+        "Here is a bike.",
+        "Let's learn about a bike.",
+        "Do you see this bike?",
+        "This is a fun bike."
+      ],
+      "facts": [
+        {
+          "id": "bicycle_tier1_f1",
+          "text": "A bike has two wheels.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "bicycle_tier1_f2",
+          "text": "A bike has a small seat.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "bicycle_tier1_f3",
+          "text": "You hold the long handle bars.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "bicycle_tier1_f4",
+          "text": "The bell goes ding ding ding.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "bicycle_tier1_f5",
+          "text": "You can ride a bike outside.",
+          "category": "function",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "bicycle_tier1_q1",
+          "text": "How many wheels does a bike have?",
+          "type": "quantity",
+          "expected_answer": "Two",
+          "hint": "Count the round parts on the bike."
+        },
+        {
+          "id": "bicycle_tier1_q2",
+          "text": "What part of the bike do you sit on?",
+          "type": "identification",
+          "expected_answer": "The seat",
+          "hint": "You sit on it when you ride."
+        },
+        {
+          "id": "bicycle_tier1_q3",
+          "text": "What do you hold with your hands?",
+          "type": "identification",
+          "expected_answer": "The handle bars",
+          "hint": "You use them to steer the bike."
+        },
+        {
+          "id": "bicycle_tier1_q4",
+          "text": "What sound does the bike bell make?",
+          "type": "identification",
+          "expected_answer": "Ding ding ding",
+          "hint": "It is a happy, high sound."
+        },
+        {
+          "id": "bicycle_tier1_q5",
+          "text": "Where can you ride a bike?",
+          "type": "location",
+          "expected_answer": "Outside",
+          "hint": "Not inside the house."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn all about the fun bicycle.",
+        "Do you know about the amazing bicycle?",
+        "A bicycle is so much fun to ride.",
+        "Here are some cool facts about a bicycle.",
+        "What is a bicycle and what does it do?"
+      ],
+      "facts": [
+        {
+          "id": "bicycle_tier2_f1",
+          "text": "A bicycle has two wheels to help it roll along.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "bicycle_tier2_f2",
+          "text": "You can ride a bike to go to many new places.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "bicycle_tier2_f3",
+          "text": "A bicycle bell makes a happy, ringing sound.",
+          "category": "sound",
+          "wonder_score": 3
+        },
+        {
+          "id": "bicycle_tier2_f4",
+          "text": "You push the pedals with your feet to make it move.",
+          "category": "function",
+          "wonder_score": 2
+        },
+        {
+          "id": "bicycle_tier2_f5",
+          "text": "A bicycle is much smaller than a big, fast car.",
+          "category": "relationship",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "bicycle_tier2_q1",
+          "text": "How many wheels does a bicycle have to help it roll?",
+          "type": "open_ended",
+          "expected_answer": "Two wheels",
+          "hint": "Count them! It's one more than one."
+        },
+        {
+          "id": "bicycle_tier2_q2",
+          "text": "What can you do with a bike to go to new places?",
+          "type": "open_ended",
+          "expected_answer": "Ride it",
+          "hint": "It is an action you do sitting on the seat."
+        },
+        {
+          "id": "bicycle_tier2_q3",
+          "text": "What sound does a little bicycle bell make?",
+          "type": "open_ended",
+          "expected_answer": "A ringing sound",
+          "hint": "It sounds like 'ring, ring!' to say hello."
+        },
+        {
+          "id": "bicycle_tier2_q4",
+          "text": "What do you push with your feet to make a bike move?",
+          "type": "open_ended",
+          "expected_answer": "The pedals",
+          "hint": "They are the parts that go round and round."
+        },
+        {
+          "id": "bicycle_tier2_q5",
+          "text": "Is a bicycle bigger or smaller than a fast car?",
+          "type": "open_ended",
+          "expected_answer": "Smaller",
+          "hint": "Think about which one can fit in your house."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Did you know that a bicycle is also called a bike?",
+        "Let's learn about the amazing bicycle and how it works.",
+        "Bicycles are a fun way to ride around your neighborhood.",
+        "You can ride a bicycle to school or to visit your friends.",
+        "Have you ever wondered why a bicycle does not fall over?"
+      ],
+      "facts": [
+        {
+          "id": "bicycle_tier3_f1",
+          "text": "Early bicycles did not have pedals, so people pushed them with their feet.",
+          "category": "fact",
+          "wonder_score": 4
+        },
+        {
+          "id": "bicycle_tier3_f2",
+          "text": "Brakes on a bicycle help you slow down and stop safely by squeezing the wheels.",
+          "category": "function",
+          "wonder_score": 2
+        },
+        {
+          "id": "bicycle_tier3_f3",
+          "text": "Pushing the pedals makes a chain turn, which then spins the back wheel.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "bicycle_tier3_f4",
+          "text": "Riding a bicycle is a type of exercise that helps keep your body strong.",
+          "category": "relationship",
+          "wonder_score": 2
+        },
+        {
+          "id": "bicycle_tier3_f5",
+          "text": "A bicycle stays balanced and upright more easily when it is moving forward.",
+          "category": "ability",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "bicycle_tier3_q1",
+          "text": "How did people move the first bicycles that did not have any pedals?",
+          "type": "recall",
+          "expected_answer": "People pushed them with their feet.",
+          "hint": "They used the same body parts you use for walking to move the bike."
+        },
+        {
+          "id": "bicycle_tier3_q2",
+          "text": "What part of a bicycle helps you stop safely by squeezing the wheels?",
+          "type": "recall",
+          "expected_answer": "The brakes.",
+          "hint": "You pull levers on the handlebars to use this part."
+        },
+        {
+          "id": "bicycle_tier3_q3",
+          "text": "What part of the bike spins when you push the pedals and turn the chain?",
+          "type": "recall",
+          "expected_answer": "The back wheel.",
+          "hint": "The chain connects your pedaling to one of the two wheels."
+        },
+        {
+          "id": "bicycle_tier3_q4",
+          "text": "Why is riding a bicycle a good thing for your body?",
+          "type": "recall",
+          "expected_answer": "It is exercise that helps keep your body strong.",
+          "hint": "It is a fun activity that makes your muscles work hard."
+        },
+        {
+          "id": "bicycle_tier3_q5",
+          "text": "When does a bicycle stay balanced most easily?",
+          "type": "recall",
+          "expected_answer": "When it is moving forward.",
+          "hint": "Is it easier to balance when stopped or when you are riding?"
+        }
+      ]
+    }
+  },
+  {
+    "id": "vehicles_train",
+    "name": "Train",
+    "aliases": [
+      "railcar",
+      "locomotive",
+      "choo-choo",
+      "engine"
+    ],
+    "domain": "vehicles",
+    "category": [
+      "vehicle",
+      "transport",
+      "public transport",
+      "machine"
+    ],
+    "visual_features": {
+      "colors": [
+        "red",
+        "blue",
+        "green",
+        "black",
+        "silver",
+        "yellow"
+      ],
+      "shapes": [
+        "long body",
+        "big boxy cars",
+        "round wheels",
+        "square windows"
+      ],
+      "size": "Very long and tall, much bigger than a car",
+      "textures": [
+        "hard",
+        "smooth",
+        "bumpy",
+        "metallic"
+      ],
+      "distinctive_parts": [
+        "engine",
+        "train cars",
+        "wheels on tracks",
+        "headlight",
+        "smokestack"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look! It is a big train.",
+        "Let's learn all about trains.",
+        "Do you see the long train?",
+        "Here comes a train on a track.",
+        "What does a train say?"
+      ],
+      "facts": [
+        {
+          "id": "train_tier1_f1",
+          "text": "A train says choo choo.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "train_tier1_f2",
+          "text": "A train has many wheels.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "train_tier1_f3",
+          "text": "A train goes on a track.",
+          "category": "behavior",
+          "wonder_score": 5
+        },
+        {
+          "id": "train_tier1_f4",
+          "text": "A train can be red or blue.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "train_tier1_f5",
+          "text": "A train has many cars.",
+          "category": "body",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "train_tier1_q1",
+          "text": "What sound does a train make?",
+          "type": "open_ended",
+          "expected_answer": "choo choo",
+          "hint": "It is a fun sound to say."
+        },
+        {
+          "id": "train_tier1_q2",
+          "text": "What does a train have lots of?",
+          "type": "open_ended",
+          "expected_answer": "wheels",
+          "hint": "They are round and help it go."
+        },
+        {
+          "id": "train_tier1_q3",
+          "text": "Where does a train go?",
+          "type": "open_ended",
+          "expected_answer": "on a track",
+          "hint": "It is a long path for the train."
+        },
+        {
+          "id": "train_tier1_q4",
+          "text": "What color can a train be?",
+          "type": "open_ended",
+          "expected_answer": "red or blue",
+          "hint": "Think of an apple or the sky."
+        },
+        {
+          "id": "train_tier1_q5",
+          "text": "What does a long train pull?",
+          "type": "open_ended",
+          "expected_answer": "many cars",
+          "hint": "They are like boxes in a line."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Do you know about the long, chugging train?",
+        "Let's learn all about the train on the tracks.",
+        "A train is a fun way to go on a trip.",
+        "Have you ever seen a big, powerful train?",
+        "The train goes choo-choo down the long line."
+      ],
+      "facts": [
+        {
+          "id": "train_tier2_f1",
+          "text": "A train carries people and things to far places.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "train_tier2_f2",
+          "text": "A train is made of many cars linked up together.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "train_tier2_f3",
+          "text": "The train makes a loud 'choo-choo' sound on the tracks.",
+          "category": "sound",
+          "wonder_score": 5
+        },
+        {
+          "id": "train_tier2_f4",
+          "text": "A train moves on special metal paths called train tracks.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "train_tier2_f5",
+          "text": "Trains are much longer and bigger than any car or bus.",
+          "category": "relationship",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "train_tier2_q1",
+          "text": "What does a train carry to places that are far away?",
+          "type": "open_ended",
+          "expected_answer": "People and things",
+          "hint": "It can take you and your toys on a long trip."
+        },
+        {
+          "id": "train_tier2_q2",
+          "text": "What is a long train made of?",
+          "type": "open_ended",
+          "expected_answer": "Many cars linked together",
+          "hint": "It is not just one part, but many parts in a row."
+        },
+        {
+          "id": "train_tier2_q3",
+          "text": "What loud sound does a train make on the tracks?",
+          "type": "open_ended",
+          "expected_answer": "A 'choo-choo' sound",
+          "hint": "It sounds like a word that you can say two times."
+        },
+        {
+          "id": "train_tier2_q4",
+          "text": "What special paths does a train move on?",
+          "type": "open_ended",
+          "expected_answer": "Metal paths called train tracks",
+          "hint": "These paths are shiny and help the train roll along."
+        },
+        {
+          "id": "train_tier2_q5",
+          "text": "Is a train bigger or smaller than a car?",
+          "type": "open_ended",
+          "expected_answer": "Much bigger and longer",
+          "hint": "Think about how many people can fit in a car and a train."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Choo-choo! Let's learn about trains, one of the biggest machines on land.",
+        "Imagine a long line of cars all connected and pulled by a powerful engine.",
+        "Have you ever seen a long vehicle moving on its own special road?",
+        "Trains are like a moving city on wheels, taking us on amazing adventures.",
+        "Let's learn about trains, which can carry people and many heavy things."
+      ],
+      "facts": [
+        {
+          "id": "train_tier3_f1",
+          "text": "The very first trains used steam from hot, boiling water to move.",
+          "category": "fact",
+          "wonder_score": 4
+        },
+        {
+          "id": "train_tier3_f2",
+          "text": "A train is made of many cars linked together in a long line.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "train_tier3_f3",
+          "text": "Trains run on special metal tracks that act as a guide for their wheels.",
+          "category": "relationship",
+          "wonder_score": 3
+        },
+        {
+          "id": "train_tier3_f4",
+          "text": "A train's loud horn warns people and animals that it is getting close.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "train_tier3_f5",
+          "text": "Some super-fast trains use magnets to float right above their tracks.",
+          "category": "ability",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "train_tier3_q1",
+          "text": "What gave the very first trains the power to move on the tracks?",
+          "type": "open_ended",
+          "expected_answer": "They used steam from hot, boiling water to move.",
+          "hint": "It is what comes out of a teapot when the water gets very hot."
+        },
+        {
+          "id": "train_tier3_q2",
+          "text": "How does a train become so long?",
+          "type": "open_ended",
+          "expected_answer": "A train is made of many cars linked together in a long line.",
+          "hint": "It is not one giant vehicle, but many smaller ones connected."
+        },
+        {
+          "id": "train_tier3_q3",
+          "text": "Why do trains need special metal tracks to run on?",
+          "type": "open_ended",
+          "expected_answer": "The tracks act as a guide for the train's wheels.",
+          "hint": "They help the train know where to go and keep it from going off course."
+        },
+        {
+          "id": "train_tier3_q4",
+          "text": "Why does a train make a loud 'choo-choo' or horn sound?",
+          "type": "open_ended",
+          "expected_answer": "The horn warns people and animals that the train is close.",
+          "hint": "It is a way for the train to say 'watch out, I'm here!'"
+        },
+        {
+          "id": "train_tier3_q5",
+          "text": "How do some special, fast trains move without touching the tracks?",
+          "type": "open_ended",
+          "expected_answer": "They use magnets to float just above the tracks.",
+          "hint": "They use the same force that sticks things to your refrigerator."
+        }
+      ]
+    }
+  },
+  {
+    "id": "vehicles_plane",
+    "name": "Plane",
+    "aliases": [
+      "flyer",
+      "airplane",
+      "airliner",
+      "jet"
+    ],
+    "domain": "vehicles",
+    "category": [
+      "vehicle",
+      "transport",
+      "flying machine"
+    ],
+    "visual_features": {
+      "colors": [
+        "white",
+        "grey",
+        "blue",
+        "red",
+        "silver"
+      ],
+      "shapes": [
+        "long tube body",
+        "wide flat wings",
+        "pointy nose",
+        "tall tail"
+      ],
+      "size": "Very big, longer than a bus",
+      "textures": [
+        "smooth",
+        "hard",
+        "metal"
+      ],
+      "distinctive_parts": [
+        "wings",
+        "engines",
+        "tail",
+        "cockpit windows",
+        "wheels"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look up! It's a plane.",
+        "Do you see the big plane?",
+        "Here comes the big plane.",
+        "A plane flies in the sky.",
+        "Let's talk all about planes."
+      ],
+      "facts": [
+        {
+          "id": "plane_tier1_f1",
+          "text": "A plane has two big wings.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "plane_tier1_f2",
+          "text": "The plane flies high up in the sky.",
+          "category": "ability",
+          "wonder_score": 5
+        },
+        {
+          "id": "plane_tier1_f3",
+          "text": "A plane is very, very big.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "plane_tier1_f4",
+          "text": "The plane has wheels to roll fast.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "plane_tier1_f5",
+          "text": "A plane makes a loud vroom sound.",
+          "category": "sound",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "plane_tier1_q1",
+          "text": "How many wings does a plane have?",
+          "type": "simple_choice",
+          "expected_answer": "Two",
+          "hint": "It's one, and one more."
+        },
+        {
+          "id": "plane_tier1_q2",
+          "text": "Where does the plane fly?",
+          "type": "simple_choice",
+          "expected_answer": "High up in the sky",
+          "hint": "Look way, way up to find it."
+        },
+        {
+          "id": "plane_tier1_q3",
+          "text": "Is a plane big or small?",
+          "type": "simple_choice",
+          "expected_answer": "Big",
+          "hint": "It's not small like your toy car."
+        },
+        {
+          "id": "plane_tier1_q4",
+          "text": "What helps the plane roll fast?",
+          "type": "simple_choice",
+          "expected_answer": "Wheels",
+          "hint": "They are round things on the bottom."
+        },
+        {
+          "id": "plane_tier1_q5",
+          "text": "What sound does a plane make?",
+          "type": "simple_choice",
+          "expected_answer": "A loud vroom sound",
+          "hint": "It is not a quiet meow sound."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Did you ever see a plane in the sky?",
+        "A plane is a big machine that can fly.",
+        "Planes help us go to places far away.",
+        "Let's learn about the amazing plane.",
+        "Look up! Maybe you will see a plane."
+      ],
+      "facts": [
+        {
+          "id": "plane_tier2_f1",
+          "text": "A plane helps people travel very far and fast.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "plane_tier2_f2",
+          "text": "Planes have long wings to help them stay up.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "plane_tier2_f3",
+          "text": "A plane is much bigger than a car or bus.",
+          "category": "relationship",
+          "wonder_score": 3
+        },
+        {
+          "id": "plane_tier2_f4",
+          "text": "Planes make a very loud 'vroom' sound when they fly.",
+          "category": "sound",
+          "wonder_score": 2
+        },
+        {
+          "id": "plane_tier2_f5",
+          "text": "Some planes can fly high above the big white clouds.",
+          "category": "ability",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "plane_tier2_q1",
+          "text": "What does a plane help people do?",
+          "type": "open_ended",
+          "expected_answer": "Travel far and fast",
+          "hint": "Think about going on a long trip to another city."
+        },
+        {
+          "id": "plane_tier2_q2",
+          "text": "What body part helps a plane stay up in the air?",
+          "type": "open_ended",
+          "expected_answer": "Wings",
+          "hint": "Birds have them too, and they use them to fly."
+        },
+        {
+          "id": "plane_tier2_q3",
+          "text": "Is a plane bigger or smaller than a car?",
+          "type": "open_ended",
+          "expected_answer": "Bigger",
+          "hint": "Think about how many people can fit in each one."
+        },
+        {
+          "id": "plane_tier2_q4",
+          "text": "What kind of sound does a plane make when it flies?",
+          "type": "open_ended",
+          "expected_answer": "A loud vroom sound",
+          "hint": "It is not a quiet sound like a whisper."
+        },
+        {
+          "id": "plane_tier2_q5",
+          "text": "Where can some planes fly that is very high up?",
+          "type": "open_ended",
+          "expected_answer": "Above the clouds",
+          "hint": "They look like big fluffy cotton balls in the sky."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Did you know a plane is like a giant metal bird that carries people?",
+        "Planes can fly very high up in the sky, even above the clouds.",
+        "Let's learn about the amazing machines that soar through the air.",
+        "Planes help us travel to faraway places much faster than a car can.",
+        "Have you ever seen a plane leave a long white trail behind it?"
+      ],
+      "facts": [
+        {
+          "id": "plane_tier3_f1",
+          "text": "A plane's wings are specially shaped to create lift and hold it up.",
+          "category": "ability",
+          "wonder_score": 5
+        },
+        {
+          "id": "plane_tier3_f2",
+          "text": "Powerful engines push planes forward through the air at very high speeds.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "plane_tier3_f3",
+          "text": "A pilot flies the plane from a special room at the front called a cockpit.",
+          "category": "relationship",
+          "wonder_score": 4
+        },
+        {
+          "id": "plane_tier3_f4",
+          "text": "The Wright brothers built and flew the very first successful airplane long ago.",
+          "category": "fact",
+          "wonder_score": 3
+        },
+        {
+          "id": "plane_tier3_f5",
+          "text": "The biggest planes can carry more than five hundred people on one single trip.",
+          "category": "ability",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "plane_tier3_q1",
+          "text": "What part of a plane is shaped to hold it up in the air?",
+          "type": "fill_in_the_blank",
+          "expected_answer": "The wings",
+          "hint": "These parts stick out from the sides of the plane, like arms."
+        },
+        {
+          "id": "plane_tier3_q2",
+          "text": "What powerful parts of a plane push it forward through the air?",
+          "type": "fill_in_the_blank",
+          "expected_answer": "The engines",
+          "hint": "They are very loud and are often found under the plane's wings."
+        },
+        {
+          "id": "plane_tier3_q3",
+          "text": "What is the name of the special room where a pilot flies the plane?",
+          "type": "fill_in_the_blank",
+          "expected_answer": "The cockpit",
+          "hint": "This room is at the very front and has lots of buttons and controls."
+        },
+        {
+          "id": "plane_tier3_q4",
+          "text": "Who were the famous brothers that built the first successful airplane?",
+          "type": "fill_in_the_blank",
+          "expected_answer": "The Wright brothers",
+          "hint": "Their last name is Wright, and they made something that could fly."
+        },
+        {
+          "id": "plane_tier3_q5",
+          "text": "How many people can the biggest airplanes carry on a single trip?",
+          "type": "fill_in_the_blank",
+          "expected_answer": "More than five hundred people",
+          "hint": "It's a very big number, more than all the kids in a big school."
+        }
+      ]
+    }
+  },
+  {
+    "id": "vehicles_boat",
+    "name": "Boat",
+    "aliases": [
+      "water vehicle",
+      "ship",
+      "ferry",
+      "motorboat",
+      "sailboat"
+    ],
+    "domain": "vehicles",
+    "category": [
+      "vehicle",
+      "water transport",
+      "toy"
+    ],
+    "visual_features": {
+      "colors": [
+        "white",
+        "blue",
+        "red",
+        "brown",
+        "yellow"
+      ],
+      "shapes": [
+        "long and pointy",
+        "bowl shape",
+        "tall pole",
+        "box shape"
+      ],
+      "size": "As small as a toy or as big as a building",
+      "textures": [
+        "smooth",
+        "hard",
+        "bumpy",
+        "rough"
+      ],
+      "distinctive_parts": [
+        "hull",
+        "sail",
+        "mast",
+        "anchor",
+        "deck",
+        "propeller"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look, a boat!",
+        "Do you see the boat?",
+        "Here comes a boat.",
+        "A boat is on the sea.",
+        "Let's learn about boats."
+      ],
+      "facts": [
+        {
+          "id": "boat_tier1_f1",
+          "text": "A boat floats on the water.",
+          "category": "function",
+          "wonder_score": 5
+        },
+        {
+          "id": "boat_tier1_f2",
+          "text": "Some boats have big white sails.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "boat_tier1_f3",
+          "text": "A boat can be red or blue.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "boat_tier1_f4",
+          "text": "Big boats can make a toot sound.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "boat_tier1_f5",
+          "text": "A boat can carry people.",
+          "category": "function",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "boat_tier1_q1",
+          "text": "Where does a boat float?",
+          "type": "direct_recall",
+          "expected_answer": "On the water",
+          "hint": "It is wet and blue."
+        },
+        {
+          "id": "boat_tier1_q2",
+          "text": "What do some boats have?",
+          "type": "direct_recall",
+          "expected_answer": "Big white sails",
+          "hint": "The wind blows them to go."
+        },
+        {
+          "id": "boat_tier1_q3",
+          "text": "What color can a boat be?",
+          "type": "direct_recall",
+          "expected_answer": "Red or blue",
+          "hint": "One color is like a fire truck."
+        },
+        {
+          "id": "boat_tier1_q4",
+          "text": "What sound does a big boat make?",
+          "type": "direct_recall",
+          "expected_answer": "A toot sound",
+          "hint": "It is a loud noise."
+        },
+        {
+          "id": "boat_tier1_q5",
+          "text": "What can a boat carry?",
+          "type": "direct_recall",
+          "expected_answer": "People",
+          "hint": "You and I can ride on it."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn all about a fun thing called a boat.",
+        "Have you ever seen a big boat floating on the water?",
+        "Boats can take us on adventures across lakes and seas.",
+        "Some boats are small and some boats are very, very big.",
+        "A boat is a special way to travel on the water."
+      ],
+      "facts": [
+        {
+          "id": "boat_tier2_f1",
+          "text": "A boat helps people travel and move things over water.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "boat_tier2_f2",
+          "text": "Boats are a type of vehicle that floats on the water.",
+          "category": "fact",
+          "wonder_score": 2
+        },
+        {
+          "id": "boat_tier2_f3",
+          "text": "Some boats use sails to move, and some use motors.",
+          "category": "ability",
+          "wonder_score": 4
+        },
+        {
+          "id": "boat_tier2_f4",
+          "text": "Many boats have a pointy front part called a bow.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "boat_tier2_f5",
+          "text": "Boats can float because of their special hollow shape.",
+          "category": "behavior",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "boat_tier2_q1",
+          "text": "What do boats help people do on the water?",
+          "type": "open-ended",
+          "expected_answer": "They help people travel and move things.",
+          "hint": "Think about going from one place to another on a lake."
+        },
+        {
+          "id": "boat_tier2_q2",
+          "text": "What kind of thing is a boat that stays on water?",
+          "type": "open-ended",
+          "expected_answer": "A boat is a type of vehicle.",
+          "hint": "It is like a car or a bus, but for water."
+        },
+        {
+          "id": "boat_tier2_q3",
+          "text": "What are two things that can make a boat move?",
+          "type": "open-ended",
+          "expected_answer": "Sails and motors can make a boat move.",
+          "hint": "One uses wind, and the other makes a humming sound."
+        },
+        {
+          "id": "boat_tier2_q4",
+          "text": "What is the pointy front part of many boats called?",
+          "type": "open-ended",
+          "expected_answer": "The pointy front part is called a bow.",
+          "hint": "It rhymes with 'now' and helps cut through the water."
+        },
+        {
+          "id": "boat_tier2_q5",
+          "text": "Why are boats able to float on top of the water?",
+          "type": "open-ended",
+          "expected_answer": "They can float because of their special hollow shape.",
+          "hint": "Think about what is inside the boat. Is it full or empty?"
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Boats help us travel across rivers, lakes, and even big oceans.",
+        "Did you know some boats are so big they look like floating cities?",
+        "Let's learn about the wonderful world of boats and how they float.",
+        "From tiny kayaks to huge ships, boats come in many different shapes.",
+        "People have used boats for thousands of years to explore the world."
+      ],
+      "facts": [
+        {
+          "id": "boat_tier3_f1",
+          "text": "A boat floats because its big, curved shape pushes water out of the way.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "boat_tier3_f2",
+          "text": "The very first boats were simple logs or bundles of reeds tied together.",
+          "category": "fact",
+          "wonder_score": 3
+        },
+        {
+          "id": "boat_tier3_f3",
+          "text": "Some boats use large sails to catch the wind and move across the water.",
+          "category": "ability",
+          "wonder_score": 3
+        },
+        {
+          "id": "boat_tier3_f4",
+          "text": "An anchor is a heavy metal object that holds a boat in one place.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "boat_tier3_f5",
+          "text": "A submarine is a special kind of boat that travels deep under the water.",
+          "category": "function",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "boat_tier3_q1",
+          "text": "Why does a boat stay on top of the water instead of sinking?",
+          "type": "open_ended",
+          "expected_answer": "It floats because its large shape pushes enough water out of the way.",
+          "hint": "Think about what the bottom of the boat does to the water around it."
+        },
+        {
+          "id": "boat_tier3_q2",
+          "text": "What were the earliest boats made from a very long time ago?",
+          "type": "open_ended",
+          "expected_answer": "The first boats were made from logs or reeds that were tied together.",
+          "hint": "People used things they could find in nature, like from trees or plants."
+        },
+        {
+          "id": "boat_tier3_q3",
+          "text": "How do some boats use the power of the wind to move?",
+          "type": "open_ended",
+          "expected_answer": "They use large sails to catch the wind, which pushes the boat forward.",
+          "hint": "Look for a big piece of cloth on some boats that seems to blow."
+        },
+        {
+          "id": "boat_tier3_q4",
+          "text": "What heavy object is used to stop a boat from floating away?",
+          "type": "open_ended",
+          "expected_answer": "An anchor is a heavy metal object used to hold a boat in place.",
+          "hint": "It is dropped to the bottom of the water to keep the boat from moving."
+        },
+        {
+          "id": "boat_tier3_q5",
+          "text": "What kind of special boat is able to travel deep underwater?",
+          "type": "open_ended",
+          "expected_answer": "A submarine is a special boat that can travel deep under the water.",
+          "hint": "This boat can explore the ocean from below the surface, not just on top."
+        }
+      ]
+    }
+  },
+  {
+    "id": "vehicles_motorcycle",
+    "name": "Motorcycle",
+    "aliases": [
+      "chopper",
+      "motorbike",
+      "moto",
+      "bike"
+    ],
+    "domain": "vehicles",
+    "category": [
+      "vehicle",
+      "transport",
+      "ride"
+    ],
+    "visual_features": {
+      "colors": [
+        "black",
+        "red",
+        "blue",
+        "silver",
+        "green",
+        "white"
+      ],
+      "shapes": [
+        "round wheels",
+        "long seat",
+        "curved handlebars",
+        "big engine"
+      ],
+      "size": "Bigger than a bicycle, smaller than a car",
+      "textures": [
+        "smooth metal",
+        "soft seat",
+        "bumpy tire",
+        "hard plastic"
+      ],
+      "distinctive_parts": [
+        "two wheels",
+        "engine",
+        "handlebars",
+        "exhaust pipe",
+        "headlight"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look at the motorcycle!",
+        "Here is a fast bike.",
+        "Do you see the motorcycle?",
+        "Vroom vroom! A motorcycle!",
+        "Let's learn about this bike."
+      ],
+      "facts": [
+        {
+          "id": "motorcycle_tier1_f1",
+          "text": "A motorcycle has two wheels.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "motorcycle_tier1_f2",
+          "text": "It can go very fast.",
+          "category": "ability",
+          "wonder_score": 4
+        },
+        {
+          "id": "motorcycle_tier1_f3",
+          "text": "A motorcycle makes a loud sound.",
+          "category": "sound",
+          "wonder_score": 5
+        },
+        {
+          "id": "motorcycle_tier1_f4",
+          "text": "A person sits on the seat.",
+          "category": "function",
+          "wonder_score": 2
+        },
+        {
+          "id": "motorcycle_tier1_f5",
+          "text": "Some motorcycles are bright red.",
+          "category": "appearance",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "motorcycle_tier1_q1",
+          "text": "How many wheels does it have?",
+          "type": "open_ended",
+          "expected_answer": "Two",
+          "hint": "Let's count them: one, ..."
+        },
+        {
+          "id": "motorcycle_tier1_q2",
+          "text": "Does a motorcycle go fast or slow?",
+          "type": "multiple_choice",
+          "expected_answer": "Fast",
+          "hint": "It can zoom down the road."
+        },
+        {
+          "id": "motorcycle_tier1_q3",
+          "text": "What does the motorcycle say?",
+          "type": "open_ended",
+          "expected_answer": "A loud sound",
+          "hint": "It goes vroom vroom!"
+        },
+        {
+          "id": "motorcycle_tier1_q4",
+          "text": "Where does the person sit?",
+          "type": "open_ended",
+          "expected_answer": "On the seat",
+          "hint": "It is a comfy spot to ride."
+        },
+        {
+          "id": "motorcycle_tier1_q5",
+          "text": "What color can a motorcycle be?",
+          "type": "open_ended",
+          "expected_answer": "Red",
+          "hint": "It is the color of a yummy apple."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "A motorcycle is a type of vehicle with two wheels.",
+        "Let's learn about the cool and speedy motorcycle.",
+        "Have you ever seen a big bike zoom down the street?",
+        "A motorcycle is like a bike but with a motor.",
+        "Vroom! A motorcycle is coming down the road."
+      ],
+      "facts": [
+        {
+          "id": "motorcycle_tier2_f1",
+          "text": "A motorcycle has two wheels, just like a bicycle does.",
+          "category": "relationship",
+          "wonder_score": 2
+        },
+        {
+          "id": "motorcycle_tier2_f2",
+          "text": "A person rides a motorcycle to travel from place to place.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "motorcycle_tier2_f3",
+          "text": "Motorcycles have handlebars to help the rider to steer.",
+          "category": "body",
+          "wonder_score": 1
+        },
+        {
+          "id": "motorcycle_tier2_f4",
+          "text": "A motorcycle makes a loud vroom-vroom sound when it goes.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "motorcycle_tier2_f5",
+          "text": "Motorcycles can go much faster than a person can run.",
+          "category": "ability",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "motorcycle_tier2_q1",
+          "text": "What does a motorcycle have that is also on a bicycle?",
+          "type": "direct",
+          "expected_answer": "Two wheels",
+          "hint": "They are round and help the bike roll on the ground."
+        },
+        {
+          "id": "motorcycle_tier2_q2",
+          "text": "Why does a person ride on a motorcycle?",
+          "type": "direct",
+          "expected_answer": "To travel from place to place",
+          "hint": "It helps them go somewhere new or far away."
+        },
+        {
+          "id": "motorcycle_tier2_q3",
+          "text": "What part helps the rider to steer the motorcycle?",
+          "type": "direct",
+          "expected_answer": "The handlebars",
+          "hint": "You hold onto this part with your hands to turn."
+        },
+        {
+          "id": "motorcycle_tier2_q4",
+          "text": "What loud sound does a motorcycle make when it is on?",
+          "type": "direct",
+          "expected_answer": "A vroom-vroom sound",
+          "hint": "It is a deep noise that sounds like the engine."
+        },
+        {
+          "id": "motorcycle_tier2_q5",
+          "text": "What is a motorcycle much faster than?",
+          "type": "direct",
+          "expected_answer": "A person running",
+          "hint": "It is an action you do with your legs to move fast."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "A motorcycle is like a bicycle but with a powerful engine.",
+        "Have you ever seen a fast motorcycle zooming down the road?",
+        "Motorcycles, also called bikes, have two big wheels and an engine.",
+        "People ride motorcycles for fun, for racing, or to get to places.",
+        "Let's learn about these cool machines with two wheels and a motor."
+      ],
+      "facts": [
+        {
+          "id": "motorcycle_tier3_f1",
+          "text": "The engine makes a loud 'vroom' sound when the motorcycle starts.",
+          "category": "sound",
+          "wonder_score": 3
+        },
+        {
+          "id": "motorcycle_tier3_f2",
+          "text": "A motorcycle uses a handlebar to steer, not a steering wheel like cars.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "motorcycle_tier3_f3",
+          "text": "The first motorcycles were just bicycles with a small engine attached.",
+          "category": "relationship",
+          "wonder_score": 5
+        },
+        {
+          "id": "motorcycle_tier3_f4",
+          "text": "To be safe, riders wear a strong helmet to protect their heads.",
+          "category": "behavior",
+          "wonder_score": 2
+        },
+        {
+          "id": "motorcycle_tier3_f5",
+          "text": "Some motorcycles have a small sidecar attached for an extra passenger.",
+          "category": "appearance",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "motorcycle_tier3_q1",
+          "text": "What loud sound does a motorcycle's engine make when it starts?",
+          "type": "",
+          "expected_answer": "A 'vroom' sound",
+          "hint": "It is a fun sound word that starts with the letter 'v'."
+        },
+        {
+          "id": "motorcycle_tier3_q2",
+          "text": "What does a rider use to steer a motorcycle instead of a wheel?",
+          "type": "",
+          "expected_answer": "A handlebar",
+          "hint": "It looks like the bars you hold on a regular bicycle."
+        },
+        {
+          "id": "motorcycle_tier3_q3",
+          "text": "What did the very first motorcycles look like?",
+          "type": "",
+          "expected_answer": "Bicycles with a small engine",
+          "hint": "They were like a common two-wheeled ride but with a motor."
+        },
+        {
+          "id": "motorcycle_tier3_q4",
+          "text": "What do riders wear on their heads to keep them safe?",
+          "type": "",
+          "expected_answer": "A helmet",
+          "hint": "It is a hard hat made especially for riding."
+        },
+        {
+          "id": "motorcycle_tier3_q5",
+          "text": "What is the small attached seat on a motorcycle for a passenger called?",
+          "type": "",
+          "expected_answer": "A sidecar",
+          "hint": "Its name sounds like a car that sits on the side."
+        }
+      ]
+    }
+  },
+  {
+    "id": "vehicles_subway",
+    "name": "Subway",
+    "aliases": [
+      "underground train",
+      "train",
+      "metro",
+      "subway train"
+    ],
+    "domain": "vehicles",
+    "category": [
+      "vehicle",
+      "transport",
+      "public transport",
+      "train"
+    ],
+    "visual_features": {
+      "colors": [
+        "silver",
+        "white",
+        "grey",
+        "red",
+        "blue",
+        "green"
+      ],
+      "shapes": [
+        "long box",
+        "rectangle",
+        "square windows",
+        "round wheels"
+      ],
+      "size": "very long, like many buses put together",
+      "textures": [
+        "smooth",
+        "hard",
+        "cool"
+      ],
+      "distinctive_parts": [
+        "sliding doors",
+        "long rows of windows",
+        "connected cars",
+        "wheels on a track",
+        "lights on the front"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look, a big subway train!",
+        "This is a very long train.",
+        "The subway goes so fast.",
+        "It runs under the ground.",
+        "Here comes the subway!"
+      ],
+      "facts": [
+        {
+          "id": "subway_tier1_f1",
+          "text": "A long train has many wheels.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "subway_tier1_f2",
+          "text": "The subway moves on two tracks.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "subway_tier1_f3",
+          "text": "The doors open and let people in.",
+          "category": "function",
+          "wonder_score": 2
+        },
+        {
+          "id": "subway_tier1_f4",
+          "text": "The subway can be very loud.",
+          "category": "sound",
+          "wonder_score": 2
+        },
+        {
+          "id": "subway_tier1_f5",
+          "text": "The train has lots of windows.",
+          "category": "appearance",
+          "wonder_score": 1
+        }
+      ],
+      "questions": [
+        {
+          "id": "subway_tier1_q1",
+          "text": "What does a long train have many of?",
+          "type": "open-ended",
+          "expected_answer": "wheels",
+          "hint": "They are round and they spin."
+        },
+        {
+          "id": "subway_tier1_q2",
+          "text": "What does the subway move on?",
+          "type": "open-ended",
+          "expected_answer": "two tracks",
+          "hint": "They are long metal lines on the ground."
+        },
+        {
+          "id": "subway_tier1_q3",
+          "text": "Who do the doors let in?",
+          "type": "open-ended",
+          "expected_answer": "people",
+          "hint": "They are moms, dads, and kids."
+        },
+        {
+          "id": "subway_tier1_q4",
+          "text": "How does the subway sound?",
+          "type": "open-ended",
+          "expected_answer": "very loud",
+          "hint": "You might cover your ears when it comes."
+        },
+        {
+          "id": "subway_tier1_q5",
+          "text": "What does the train have lots of?",
+          "type": "open-ended",
+          "expected_answer": "windows",
+          "hint": "You can look out of them."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Do you know about the fast train called the subway?",
+        "Let's learn about a special kind of city train.",
+        "Some trains go under the ground in big tunnels.",
+        "A subway helps people travel all around the city.",
+        "Next stop is fun facts about the subway train!"
+      ],
+      "facts": [
+        {
+          "id": "subway_tier2_f1",
+          "text": "A subway is a train that carries people around a city.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "subway_tier2_f2",
+          "text": "Subways travel under the ground through long dark tunnels.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "subway_tier2_f3",
+          "text": "The subway is often faster than driving a car or bus.",
+          "category": "ability",
+          "wonder_score": 4
+        },
+        {
+          "id": "subway_tier2_f4",
+          "text": "You can hear a loud rumbling sound when the train comes near.",
+          "category": "sound",
+          "wonder_score": 3
+        },
+        {
+          "id": "subway_tier2_f5",
+          "text": "A subway is made of many train cars joined together.",
+          "category": "appearance",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "subway_tier2_q1",
+          "text": "What does a subway do for people in a big city?",
+          "type": "text",
+          "expected_answer": "It carries people around the city.",
+          "hint": "Think about how it helps people get from place to place."
+        },
+        {
+          "id": "subway_tier2_q2",
+          "text": "Where do subways often travel when they are in a city?",
+          "type": "text",
+          "expected_answer": "Under the ground in tunnels.",
+          "hint": "They are not on the streets with the cars and buses."
+        },
+        {
+          "id": "subway_tier2_q3",
+          "text": "Is a subway faster or slower than a car or bus?",
+          "type": "text",
+          "expected_answer": "Faster",
+          "hint": "It does not get stuck in traffic like cars do."
+        },
+        {
+          "id": "subway_tier2_q4",
+          "text": "What kind of sound does a subway make when it gets close?",
+          "type": "text",
+          "expected_answer": "A loud rumbling sound.",
+          "hint": "It sounds like a low, deep noise that shakes a little."
+        },
+        {
+          "id": "subway_tier2_q5",
+          "text": "What is a long subway train made of?",
+          "type": "text",
+          "expected_answer": "Many train cars joined together.",
+          "hint": "It is not just one big piece, but many smaller parts."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Imagine a long train that zooms through tunnels deep under the ground.",
+        "Some big cities have secret trains that help people travel very fast.",
+        "Let's learn about a special train that is also called the metro or tube.",
+        "A subway is a great way to travel around a busy city without traffic.",
+        "Have you ever wondered what is below the busy streets of a big city?"
+      ],
+      "facts": [
+        {
+          "id": "subway_tier3_f1",
+          "text": "Subways help people travel quickly because they run in tunnels under the streets.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "subway_tier3_f2",
+          "text": "The very first subway in the world was built in London over 150 years ago.",
+          "category": "fact",
+          "wonder_score": 4
+        },
+        {
+          "id": "subway_tier3_f3",
+          "text": "Subway trains make a loud rumbling sound as their wheels roll on metal tracks.",
+          "category": "sound",
+          "wonder_score": 2
+        },
+        {
+          "id": "subway_tier3_f4",
+          "text": "Subways use electricity from a special third rail to power their engines.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "subway_tier3_f5",
+          "text": "Subway maps use many bright colors to show the different train routes.",
+          "category": "appearance",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "subway_tier3_q1",
+          "text": "Why do subways help people travel quickly through a city?",
+          "type": "open_ended",
+          "expected_answer": "Because they run in tunnels under the streets.",
+          "hint": "Think about where the subway trains travel compared to cars on the road."
+        },
+        {
+          "id": "subway_tier3_q2",
+          "text": "In which city can you find the world's very first subway system?",
+          "type": "open_ended",
+          "expected_answer": "The first subway was in London.",
+          "hint": "This city is famous for its red buses and a big clock tower."
+        },
+        {
+          "id": "subway_tier3_q3",
+          "text": "What kind of sound does a subway train make when it moves?",
+          "type": "open_ended",
+          "expected_answer": "It makes a loud rumbling sound.",
+          "hint": "It's the noise the wheels make on the metal path."
+        },
+        {
+          "id": "subway_tier3_q4",
+          "text": "What gives a subway train the power it needs to move?",
+          "type": "open_ended",
+          "expected_answer": "Electricity from a special third rail.",
+          "hint": "It's not gas, but a type of energy that comes from a special rail."
+        },
+        {
+          "id": "subway_tier3_q5",
+          "text": "Why do subway maps have so many different colors on them?",
+          "type": "open_ended",
+          "expected_answer": "The colors show the different train routes.",
+          "hint": "Each color helps you follow a specific path on the map."
+        }
+      ]
+    }
+  },
+  {
+    "id": "vehicles_truck",
+    "name": "Truck",
+    "aliases": [
+      "semi",
+      "lorry",
+      "big rig",
+      "hauler"
+    ],
+    "domain": "vehicles",
+    "category": [
+      "vehicle",
+      "transport",
+      "machine"
+    ],
+    "visual_features": {
+      "colors": [
+        "red",
+        "yellow",
+        "blue",
+        "white",
+        "black",
+        "silver"
+      ],
+      "shapes": [
+        "big box shape",
+        "round wheels",
+        "square windows",
+        "long body"
+      ],
+      "size": "Much bigger than a car",
+      "textures": [
+        "hard",
+        "smooth",
+        "bumpy"
+      ],
+      "distinctive_parts": [
+        "very big wheels",
+        "a large bed or container",
+        "a tall cab for the driver",
+        "a big front grill",
+        "tall pipes (smokestacks)"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look, a big truck!",
+        "Do you see the truck?",
+        "Let's learn about trucks.",
+        "A truck is on the road.",
+        "Here comes a strong truck."
+      ],
+      "facts": [
+        {
+          "id": "truck_tier1_f1",
+          "text": "A truck is big and long.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "truck_tier1_f2",
+          "text": "Trucks have lots of big wheels.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "truck_tier1_f3",
+          "text": "A truck can carry many things.",
+          "category": "function",
+          "wonder_score": 5
+        },
+        {
+          "id": "truck_tier1_f4",
+          "text": "The truck's horn goes 'honk honk'.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "truck_tier1_f5",
+          "text": "Some trucks are red or blue.",
+          "category": "appearance",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "truck_tier1_q1",
+          "text": "What size is a truck?",
+          "type": "recall",
+          "expected_answer": "Big and long.",
+          "hint": "Think if it is small like a cat."
+        },
+        {
+          "id": "truck_tier1_q2",
+          "text": "What do trucks have lots of?",
+          "type": "recall",
+          "expected_answer": "Big wheels.",
+          "hint": "They are round and help it go."
+        },
+        {
+          "id": "truck_tier1_q3",
+          "text": "What can a truck do?",
+          "type": "recall",
+          "expected_answer": "Carry many things.",
+          "hint": "It helps move toys or food."
+        },
+        {
+          "id": "truck_tier1_q4",
+          "text": "What sound does a truck's horn make?",
+          "type": "recall",
+          "expected_answer": "Honk honk.",
+          "hint": "It is a loud sound to say 'move'."
+        },
+        {
+          "id": "truck_tier1_q5",
+          "text": "What colors can trucks be?",
+          "type": "recall",
+          "expected_answer": "Red or blue.",
+          "hint": "Think of a fire truck's color."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "A truck is a big car with a large space in back.",
+        "Let's learn about the big and strong trucks on the road.",
+        "Do you see that big truck? It can carry many things.",
+        "Trucks help us move things from one place to another.",
+        "Some trucks are very long and have many big wheels."
+      ],
+      "facts": [
+        {
+          "id": "truck_tier2_f1",
+          "text": "Trucks carry big and heavy things for us.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "truck_tier2_f2",
+          "text": "A truck is much bigger than a small family car.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "truck_tier2_f3",
+          "text": "There are many kinds of trucks, like dump trucks.",
+          "category": "relationship",
+          "wonder_score": 5
+        },
+        {
+          "id": "truck_tier2_f4",
+          "text": "Trucks have many big wheels to help them move.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "truck_tier2_f5",
+          "text": "A truck can make a very loud honk sound.",
+          "category": "sound",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "truck_tier2_q1",
+          "text": "What do trucks carry for us?",
+          "type": "text",
+          "expected_answer": "Big and heavy things",
+          "hint": "Think about what fits in the back of a large truck."
+        },
+        {
+          "id": "truck_tier2_q2",
+          "text": "Is a truck bigger or smaller than a family car?",
+          "type": "text",
+          "expected_answer": "Bigger",
+          "hint": "Look at how high a truck is off the ground."
+        },
+        {
+          "id": "truck_tier2_q3",
+          "text": "Can you name one kind of truck?",
+          "type": "text",
+          "expected_answer": "Dump truck",
+          "hint": "One type of truck can dump dirt or sand."
+        },
+        {
+          "id": "truck_tier2_q4",
+          "text": "What helps a big truck move on the road?",
+          "type": "text",
+          "expected_answer": "Many big wheels",
+          "hint": "They are round and there are more than four of them."
+        },
+        {
+          "id": "truck_tier2_q5",
+          "text": "What kind of sound can a truck make?",
+          "type": "text",
+          "expected_answer": "A very loud honk sound",
+          "hint": "It is a noise a driver makes to warn people."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Did you know that trucks are like the strong helpers of our roads?",
+        "Let's learn about big, powerful trucks and the important jobs they do.",
+        "Have you ever seen a giant truck carrying things on the highway?",
+        "Trucks are amazing machines that help move almost everything you own.",
+        "Imagine a world without trucks! Let's see why they are so useful."
+      ],
+      "facts": [
+        {
+          "id": "truck_tier3_f1",
+          "text": "Trucks are used to carry very heavy things over very long distances.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "truck_tier3_f2",
+          "text": "Many trucks have a big engine in the front to pull the heavy loads.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "truck_tier3_f3",
+          "text": "The back part of a big truck is often called a trailer or a semi-trailer.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "truck_tier3_f4",
+          "text": "Trucks have many wheels to help spread out their very heavy weight.",
+          "category": "ability",
+          "wonder_score": 5
+        },
+        {
+          "id": "truck_tier3_f5",
+          "text": "Big trucks can make a very loud honking sound to warn other cars.",
+          "category": "sound",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "truck_tier3_q1",
+          "text": "What special job do trucks do that can involve long trips?",
+          "type": "free_text",
+          "expected_answer": "They carry very heavy things over long distances.",
+          "hint": "Think about what is inside a truck's big container on the highway."
+        },
+        {
+          "id": "truck_tier3_q2",
+          "text": "Why do many trucks have a large engine at the very front?",
+          "type": "free_text",
+          "expected_answer": "To pull the heavy loads.",
+          "hint": "The engine's job is like a strong animal leading a heavy cart."
+        },
+        {
+          "id": "truck_tier3_q3",
+          "text": "What is the name for the big boxy part at the back of a truck?",
+          "type": "free_text",
+          "expected_answer": "It is called a trailer or a semi-trailer.",
+          "hint": "This part 'trails' behind the main part of the truck, called the cab."
+        },
+        {
+          "id": "truck_tier3_q4",
+          "text": "Why do big trucks need so many wheels to drive on the road?",
+          "type": "free_text",
+          "expected_answer": "To spread out their very heavy weight.",
+          "hint": "It helps protect the road from the heavy things the truck carries."
+        },
+        {
+          "id": "truck_tier3_q5",
+          "text": "What loud sound do big trucks make to let others know they are near?",
+          "type": "free_text",
+          "expected_answer": "A very loud honking sound.",
+          "hint": "It's a sound you can sometimes hear from far away on the highway."
+        }
+      ]
+    }
+  },
+  {
+    "id": "vehicles_helicopter",
+    "name": "Helicopter",
+    "aliases": [
+      "copter",
+      "whirlybird",
+      "chopper",
+      "heli"
+    ],
+    "domain": "vehicles",
+    "category": [
+      "vehicle",
+      "transport",
+      "flying machine"
+    ],
+    "visual_features": {
+      "colors": [
+        "red",
+        "blue",
+        "green",
+        "white",
+        "black",
+        "yellow"
+      ],
+      "shapes": [
+        "long body",
+        "round front window",
+        "thin tail"
+      ],
+      "size": "Bigger than a car",
+      "textures": [
+        "smooth",
+        "hard",
+        "bumpy"
+      ],
+      "distinctive_parts": [
+        "big blades on top",
+        "small blades on the tail",
+        "landing skids",
+        "long tail"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look up! It's a helicopter!",
+        "What is that flying thing?",
+        "Let's learn about the helicopter.",
+        "See the big helicopter.",
+        "A helicopter is in the sky."
+      ],
+      "facts": [
+        {
+          "id": "helicopter_tier1_f1",
+          "text": "The big blades spin round and round.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "helicopter_tier1_f2",
+          "text": "A helicopter makes a loud noise.",
+          "category": "sound",
+          "wonder_score": 3
+        },
+        {
+          "id": "helicopter_tier1_f3",
+          "text": "A helicopter can go straight up.",
+          "category": "ability",
+          "wonder_score": 5
+        },
+        {
+          "id": "helicopter_tier1_f4",
+          "text": "A helicopter has a long tail.",
+          "category": "body",
+          "wonder_score": 2
+        },
+        {
+          "id": "helicopter_tier1_f5",
+          "text": "A helicopter can carry people.",
+          "category": "function",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "helicopter_tier1_q1",
+          "text": "What do the big blades do?",
+          "type": "open_ended",
+          "expected_answer": "They spin round and round.",
+          "hint": "They go in a circle, very fast."
+        },
+        {
+          "id": "helicopter_tier1_q2",
+          "text": "What sound does a helicopter make?",
+          "type": "open_ended",
+          "expected_answer": "A loud noise.",
+          "hint": "It is not quiet."
+        },
+        {
+          "id": "helicopter_tier1_q3",
+          "text": "Which way can a helicopter go?",
+          "type": "open_ended",
+          "expected_answer": "Straight up.",
+          "hint": "It goes up to the sky."
+        },
+        {
+          "id": "helicopter_tier1_q4",
+          "text": "What does a helicopter have at the back?",
+          "type": "open_ended",
+          "expected_answer": "A long tail.",
+          "hint": "It is like what a cat has."
+        },
+        {
+          "id": "helicopter_tier1_q5",
+          "text": "What can a helicopter carry?",
+          "type": "open_ended",
+          "expected_answer": "People.",
+          "hint": "It can carry you and me inside."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "A helicopter is a very special kind of flying machine.",
+        "Have you ever seen a helicopter high up in the sky?",
+        "The helicopter has big blades that spin very fast.",
+        "Let's learn about what a helicopter can do for us.",
+        "This cool machine can fly up, down, and all around."
+      ],
+      "facts": [
+        {
+          "id": "helicopter_tier2_f1",
+          "text": "A helicopter has large blades on top that spin around.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "helicopter_tier2_f2",
+          "text": "It can stay in one spot in the air without moving.",
+          "category": "ability",
+          "wonder_score": 5
+        },
+        {
+          "id": "helicopter_tier2_f3",
+          "text": "Helicopters make a loud whirring sound when they fly by.",
+          "category": "sound",
+          "wonder_score": 3
+        },
+        {
+          "id": "helicopter_tier2_f4",
+          "text": "Some helicopters help rescue people from mountains or the sea.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "helicopter_tier2_f5",
+          "text": "A helicopter can land in very small spots, unlike an airplane.",
+          "category": "fact",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "helicopter_tier2_q1",
+          "text": "What does a helicopter have on its top that spins around?",
+          "type": "open_ended_text",
+          "expected_answer": "Large blades",
+          "hint": "They look like big fans on top of the helicopter."
+        },
+        {
+          "id": "helicopter_tier2_q2",
+          "text": "What special thing can a helicopter do while in the air?",
+          "type": "open_ended_text",
+          "expected_answer": "Stay in one spot",
+          "hint": "It does not have to keep moving forward like an airplane."
+        },
+        {
+          "id": "helicopter_tier2_q3",
+          "text": "What kind of sound does a helicopter make when it flies?",
+          "type": "open_ended_text",
+          "expected_answer": "A loud whirring sound",
+          "hint": "It is a noise that goes whump, whump, whump."
+        },
+        {
+          "id": "helicopter_tier2_q4",
+          "text": "How do some helicopters help people who are in trouble?",
+          "type": "open_ended_text",
+          "expected_answer": "They rescue them from mountains or the sea",
+          "hint": "They can fly to places that are very hard to reach."
+        },
+        {
+          "id": "helicopter_tier2_q5",
+          "text": "Where can a helicopter land that an airplane cannot?",
+          "type": "open_ended_text",
+          "expected_answer": "In very small spots",
+          "hint": "Think about a tiny space on a building or a boat."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Guess what can fly straight up into the air?",
+        "This amazing machine has spinning blades on top.",
+        "A helicopter can hover in the sky like a dragonfly.",
+        "Let's learn about the super useful helicopter!",
+        "Have you ever heard a chop-chop-chop sound in the sky?"
+      ],
+      "facts": [
+        {
+          "id": "helicopter_tier3_f1",
+          "text": "A helicopter's large top blades spin fast to lift it straight into the air.",
+          "category": "ability",
+          "wonder_score": 5
+        },
+        {
+          "id": "helicopter_tier3_f2",
+          "text": "The small tail rotor stops the helicopter's body from spinning around in circles.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "helicopter_tier3_f3",
+          "text": "Helicopters can hover in one spot, and also fly backwards or sideways.",
+          "category": "ability",
+          "wonder_score": 4
+        },
+        {
+          "id": "helicopter_tier3_f4",
+          "text": "The name helicopter comes from old words that mean 'spiral wing'.",
+          "category": "fact",
+          "wonder_score": 3
+        },
+        {
+          "id": "helicopter_tier3_f5",
+          "text": "Rescue helicopters can lift people to safety from mountains or the sea.",
+          "category": "function",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "helicopter_tier3_q1",
+          "text": "What part of a helicopter spins to lift it up into the air?",
+          "type": "direct_recall",
+          "expected_answer": "The large top blades",
+          "hint": "Look at the very top of the helicopter."
+        },
+        {
+          "id": "helicopter_tier3_q2",
+          "text": "What does the small rotor on the helicopter's tail do?",
+          "type": "direct_recall",
+          "expected_answer": "It stops the helicopter's body from spinning.",
+          "hint": "It helps keep the pilot pointing forward instead of going in circles."
+        },
+        {
+          "id": "helicopter_tier3_q3",
+          "text": "What are some special ways a helicopter can fly?",
+          "type": "direct_recall",
+          "expected_answer": "They can hover in one spot, or fly backwards or sideways.",
+          "hint": "Think of movements that a normal airplane cannot do."
+        },
+        {
+          "id": "helicopter_tier3_q4",
+          "text": "What is the meaning of the old words that make up the name helicopter?",
+          "type": "direct_recall",
+          "expected_answer": "Spiral wing",
+          "hint": "The name describes the shape and movement of its blades."
+        },
+        {
+          "id": "helicopter_tier3_q5",
+          "text": "How do special helicopters help people who are in danger?",
+          "type": "direct_recall",
+          "expected_answer": "They can lift people to safety.",
+          "hint": "They can get to places that are hard to reach, like a tall mountain."
+        }
+      ]
+    }
+  },
+  {
+    "id": "vehicles_streetcar",
+    "name": "Streetcar",
+    "aliases": [
+      "street train",
+      "trolley",
+      "cable car",
+      "tram"
+    ],
+    "domain": "vehicles",
+    "category": [
+      "vehicle",
+      "public transport",
+      "train"
+    ],
+    "visual_features": {
+      "colors": [
+        "red",
+        "yellow",
+        "blue",
+        "white",
+        "silver"
+      ],
+      "shapes": [
+        "long box",
+        "rectangle",
+        "square",
+        "wheels"
+      ],
+      "size": "Much longer than a car or a bus",
+      "textures": [
+        "smooth",
+        "hard",
+        "cool"
+      ],
+      "distinctive_parts": [
+        "metal tracks on the street",
+        "pole on top that touches a wire",
+        "many windows in a row",
+        "doors that slide open",
+        "bendy middle part"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look, a streetcar!",
+        "Here comes a big streetcar.",
+        "A streetcar is like a bus.",
+        "Let's learn about the streetcar.",
+        "See the fun, red streetcar."
+      ],
+      "facts": [
+        {
+          "id": "streetcar_tier1_f1",
+          "text": "A streetcar rides on metal tracks.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "streetcar_tier1_f2",
+          "text": "The streetcar makes a ding sound.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "streetcar_tier1_f3",
+          "text": "Some streetcars are bright red.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "streetcar_tier1_f4",
+          "text": "It has many big windows.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "streetcar_tier1_f5",
+          "text": "People can ride in the streetcar.",
+          "category": "function",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "streetcar_tier1_q1",
+          "text": "What does a streetcar ride on?",
+          "type": "open",
+          "expected_answer": "Metal tracks",
+          "hint": "They are long lines on the road."
+        },
+        {
+          "id": "streetcar_tier1_q2",
+          "text": "What sound does the streetcar make?",
+          "type": "open",
+          "expected_answer": "A ding sound",
+          "hint": "It sounds like a little bell."
+        },
+        {
+          "id": "streetcar_tier1_q3",
+          "text": "What color can a streetcar be?",
+          "type": "open",
+          "expected_answer": "Red",
+          "hint": "It is the color of a stop sign."
+        },
+        {
+          "id": "streetcar_tier1_q4",
+          "text": "What does a streetcar have to see out?",
+          "type": "open",
+          "expected_answer": "Many big windows",
+          "hint": "They are made of clear glass."
+        },
+        {
+          "id": "streetcar_tier1_q5",
+          "text": "Who can ride in the streetcar?",
+          "type": "open",
+          "expected_answer": "People",
+          "hint": "You and I are people."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn about a streetcar!",
+        "Do you know what a streetcar is?",
+        "A streetcar is a fun way to travel.",
+        "Have you ever seen a real streetcar?",
+        "A streetcar is like a bus on a track."
+      ],
+      "facts": [
+        {
+          "id": "streetcar_tier2_f1",
+          "text": "A streetcar helps carry many people around a city.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "streetcar_tier2_f2",
+          "text": "A streetcar rides on special metal tracks in the street.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "streetcar_tier2_f3",
+          "text": "A streetcar looks a lot like a long bus.",
+          "category": "relationship",
+          "wonder_score": 3
+        },
+        {
+          "id": "streetcar_tier2_f4",
+          "text": "A streetcar can ring a loud bell, 'ding ding!'.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "streetcar_tier2_f5",
+          "text": "A streetcar gets its power from a wire up high.",
+          "category": "ability",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "streetcar_tier2_q1",
+          "text": "What does a streetcar help do in a city?",
+          "type": "open_ended",
+          "expected_answer": "It helps carry many people.",
+          "hint": "Think about what a bus or a train does for people."
+        },
+        {
+          "id": "streetcar_tier2_q2",
+          "text": "What does a streetcar ride on in the street?",
+          "type": "open_ended",
+          "expected_answer": "Special metal tracks",
+          "hint": "It is not a normal road for cars."
+        },
+        {
+          "id": "streetcar_tier2_q3",
+          "text": "What big ride does a streetcar look like?",
+          "type": "open_ended",
+          "expected_answer": "A long bus",
+          "hint": "It is something yellow you might ride to school."
+        },
+        {
+          "id": "streetcar_tier2_q4",
+          "text": "What sound does a streetcar make with its bell?",
+          "type": "open_ended",
+          "expected_answer": "'Ding ding!'",
+          "hint": "It's the sound a little bell makes when you shake it."
+        },
+        {
+          "id": "streetcar_tier2_q5",
+          "text": "Where does a streetcar get its power from?",
+          "type": "open_ended",
+          "expected_answer": "A wire up high",
+          "hint": "Look up above the streetcar to see it."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Let's learn about the amazing streetcar, a special kind of city train.",
+        "A streetcar is like a bus that runs on special tracks in the street.",
+        "Have you ever seen a long car that rides on rails with other cars?",
+        "Streetcars are a fun way for people to travel all around a big city.",
+        "Imagine a train that shares the road; that's a streetcar!"
+      ],
+      "facts": [
+        {
+          "id": "streetcar_tier3_f1",
+          "text": "Streetcars get their power from a wire that runs high above the street.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "streetcar_tier3_f2",
+          "text": "A streetcar follows special metal tracks that are built right into the road.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "streetcar_tier3_f3",
+          "text": "Before most people had cars, cities used streetcars for getting around.",
+          "category": "fact",
+          "wonder_score": 3
+        },
+        {
+          "id": "streetcar_tier3_f4",
+          "text": "Streetcars often use a ringing bell to let people know they are coming.",
+          "category": "sound",
+          "wonder_score": 2
+        },
+        {
+          "id": "streetcar_tier3_f5",
+          "text": "They are also called trolleys, and they connect different parts of a city.",
+          "category": "relationship",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "streetcar_tier3_q1",
+          "text": "Where do streetcars get the power they need to move through the city?",
+          "type": "open_ended",
+          "expected_answer": "They get power from a wire that runs high above the street.",
+          "hint": "Look up! The power source is not on the ground."
+        },
+        {
+          "id": "streetcar_tier3_q2",
+          "text": "What special path does a streetcar follow so it does not get lost?",
+          "type": "open_ended",
+          "expected_answer": "It follows special metal tracks that are built into the road.",
+          "hint": "It's like a train track, but you can see it in the street with cars."
+        },
+        {
+          "id": "streetcar_tier3_q3",
+          "text": "When were streetcars a very popular way for people to travel?",
+          "type": "open_ended",
+          "expected_answer": "Before most people had cars.",
+          "hint": "Think about a time long ago, before everyone drove their own car."
+        },
+        {
+          "id": "streetcar_tier3_q4",
+          "text": "What sound does a streetcar make to warn people that it is nearby?",
+          "type": "open_ended",
+          "expected_answer": "A ringing bell.",
+          "hint": "It's not a loud horn like a train, but a 'ding-ding' sound."
+        },
+        {
+          "id": "streetcar_tier3_q5",
+          "text": "What is another name for a streetcar?",
+          "type": "open_ended",
+          "expected_answer": "Trolleys.",
+          "hint": "It's a fun word that also means a type of cart."
+        }
+      ]
+    }
+  },
+  {
+    "id": "vehicles_scooter",
+    "name": "Scooter",
+    "aliases": [
+      "ride-on",
+      "kick scooter",
+      "push scooter"
+    ],
+    "domain": "vehicles",
+    "category": [
+      "vehicle",
+      "toy",
+      "ride-on toy"
+    ],
+    "visual_features": {
+      "colors": [
+        "red",
+        "blue",
+        "green",
+        "pink",
+        "black",
+        "purple"
+      ],
+      "shapes": [
+        "circle",
+        "T-shape",
+        "long rectangle"
+      ],
+      "size": "About as tall as a child's waist",
+      "textures": [
+        "smooth",
+        "hard",
+        "grippy",
+        "bumpy"
+      ],
+      "distinctive_parts": [
+        "wheels",
+        "handlebars",
+        "deck",
+        "brake"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look at this scooter!",
+        "Do you see the scooter?",
+        "Let's learn about a scooter.",
+        "A scooter is a fun toy.",
+        "Here is a cool scooter."
+      ],
+      "facts": [
+        {
+          "id": "scooter_tier1_f1",
+          "text": "A scooter has two wheels.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "scooter_tier1_f2",
+          "text": "You put one foot on the board.",
+          "category": "function",
+          "wonder_score": 2
+        },
+        {
+          "id": "scooter_tier1_f3",
+          "text": "It has long bars to hold.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "scooter_tier1_f4",
+          "text": "Some scooters are bright blue.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "scooter_tier1_f5",
+          "text": "You push with one foot to go.",
+          "category": "behavior",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "scooter_tier1_q1",
+          "text": "How many wheels does a scooter have?",
+          "type": "direct_input",
+          "expected_answer": "Two",
+          "hint": "Count the round things on the bottom."
+        },
+        {
+          "id": "scooter_tier1_q2",
+          "text": "What do you put on the scooter board?",
+          "type": "direct_input",
+          "expected_answer": "One foot",
+          "hint": "It is at the end of your leg."
+        },
+        {
+          "id": "scooter_tier1_q3",
+          "text": "What do you hold with your hands?",
+          "type": "direct_input",
+          "expected_answer": "Long bars",
+          "hint": "They are up high on the scooter."
+        },
+        {
+          "id": "scooter_tier1_q4",
+          "text": "What color can a scooter be?",
+          "type": "direct_input",
+          "expected_answer": "Blue",
+          "hint": "This color is like the big sky."
+        },
+        {
+          "id": "scooter_tier1_q5",
+          "text": "How do you make the scooter go?",
+          "type": "direct_input",
+          "expected_answer": "Push with one foot",
+          "hint": "You use your leg to move forward."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn about a cool toy you can ride.",
+        "Have you ever seen someone ride a scooter?",
+        "A scooter is a fun way to get around.",
+        "Wheels, a board, and bars make a scooter.",
+        "Get ready to learn all about the scooter."
+      ],
+      "facts": [
+        {
+          "id": "scooter_tier2_f1",
+          "text": "A scooter is a fun toy you can ride on.",
+          "category": "function",
+          "wonder_score": 2
+        },
+        {
+          "id": "scooter_tier2_f2",
+          "text": "Scooters have two wheels and a long, flat board.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "scooter_tier2_f3",
+          "text": "You hold onto the handlebars to help you steer.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "scooter_tier2_f4",
+          "text": "You push with one foot to make the scooter go.",
+          "category": "ability",
+          "wonder_score": 4
+        },
+        {
+          "id": "scooter_tier2_f5",
+          "text": "Riding a scooter is much faster than just walking.",
+          "category": "relationship",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "scooter_tier2_q1",
+          "text": "What is a scooter used for?",
+          "type": "open-ended",
+          "expected_answer": "Riding on for fun.",
+          "hint": "It is a fun activity you can do outside."
+        },
+        {
+          "id": "scooter_tier2_q2",
+          "text": "What parts does a scooter have on the bottom?",
+          "type": "open-ended",
+          "expected_answer": "Two wheels and a long, flat board.",
+          "hint": "They help it roll and give you a place to stand."
+        },
+        {
+          "id": "scooter_tier2_q3",
+          "text": "What part do you hold to steer the scooter?",
+          "type": "open-ended",
+          "expected_answer": "The handlebars.",
+          "hint": "They are at the top and you use your hands."
+        },
+        {
+          "id": "scooter_tier2_q4",
+          "text": "How do you make a scooter move forward?",
+          "type": "open-ended",
+          "expected_answer": "You push with one foot.",
+          "hint": "Think about what you do with your legs to start."
+        },
+        {
+          "id": "scooter_tier2_q5",
+          "text": "Is riding a scooter faster than walking?",
+          "type": "yes-no",
+          "expected_answer": "Yes",
+          "hint": "Think about which one helps you move more quickly."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "A scooter is a fun way for you to ride around your neighborhood.",
+        "Let's learn about the zippy vehicle you can ride called a scooter.",
+        "Some scooters are powered by your foot, and others use a motor.",
+        "A scooter has wheels, a flat board to stand on, and a handlebar.",
+        "Have you ever seen someone glide by on a cool two-wheeled scooter?"
+      ],
+      "facts": [
+        {
+          "id": "scooter_tier3_f1",
+          "text": "You push off the ground with one foot to make a kick scooter move forward.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "scooter_tier3_f2",
+          "text": "The very first scooters were made from wood and parts from old roller skates.",
+          "category": "fact",
+          "wonder_score": 5
+        },
+        {
+          "id": "scooter_tier3_f3",
+          "text": "You hold the handlebar to balance and steer the scooter where you want to go.",
+          "category": "function",
+          "wonder_score": 2
+        },
+        {
+          "id": "scooter_tier3_f4",
+          "text": "Electric scooters use a motor and a battery to move without any foot pushing.",
+          "category": "relationship",
+          "wonder_score": 4
+        },
+        {
+          "id": "scooter_tier3_f5",
+          "text": "Most common scooters have two wheels, but some have three wheels for better balance.",
+          "category": "appearance",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "scooter_tier3_q1",
+          "text": "How do you make a kick scooter start moving and go forward?",
+          "type": "open_ended",
+          "expected_answer": "You push off the ground with one foot.",
+          "hint": "It is an action you do with your leg to get it started."
+        },
+        {
+          "id": "scooter_tier3_q2",
+          "text": "What materials were the very first scooters made from long ago?",
+          "type": "open_ended",
+          "expected_answer": "They were made from wood and parts from old roller skates.",
+          "hint": "One material grows on trees and the other is part of a shoe with wheels."
+        },
+        {
+          "id": "scooter_tier3_q3",
+          "text": "What part of the scooter do you hold to help you turn and stay balanced?",
+          "type": "open_ended",
+          "expected_answer": "You hold the handlebar.",
+          "hint": "It is the part that you hold with both of your hands."
+        },
+        {
+          "id": "scooter_tier3_q4",
+          "text": "What does an electric scooter use for power so you do not have to push?",
+          "type": "open_ended",
+          "expected_answer": "It uses a motor and a battery.",
+          "hint": "It is like how many of your electronic toys get their energy."
+        },
+        {
+          "id": "scooter_tier3_q5",
+          "text": "Besides the common two-wheel scooter, how many wheels do some other scooters have?",
+          "type": "open_ended",
+          "expected_answer": "Some scooters have three wheels.",
+          "hint": "This number of wheels makes it easier for little kids to balance."
+        }
+      ]
+    }
+  },
+  {
+    "id": "vehicles_skateboard",
+    "name": "Skateboard",
+    "aliases": [
+      "skate",
+      "deck",
+      "board",
+      "ride"
+    ],
+    "domain": "vehicles",
+    "category": [
+      "vehicle",
+      "toy",
+      "sports equipment",
+      "ride-on toy"
+    ],
+    "visual_features": {
+      "colors": [
+        "black",
+        "blue",
+        "red",
+        "green",
+        "yellow",
+        "colorful"
+      ],
+      "shapes": [
+        "long oval",
+        "rectangle with rounded ends",
+        "circle"
+      ],
+      "size": "Shorter than a grown-up's leg",
+      "textures": [
+        "rough",
+        "sandy",
+        "smooth",
+        "hard"
+      ],
+      "distinctive_parts": [
+        "four wheels",
+        "flat board",
+        "rough top",
+        "pictures on the bottom"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look, it's a skateboard!",
+        "Do you see this toy?",
+        "Let's talk about skateboards.",
+        "A skateboard is fun.",
+        "What is this thing?"
+      ],
+      "facts": [
+        {
+          "id": "skateboard_tier1_f1",
+          "text": "A skateboard has four wheels.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "skateboard_tier1_f2",
+          "text": "The board is long and flat.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "skateboard_tier1_f3",
+          "text": "You can stand on the board.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "skateboard_tier1_f4",
+          "text": "The wheels help it roll fast.",
+          "category": "ability",
+          "wonder_score": 5
+        },
+        {
+          "id": "skateboard_tier1_f5",
+          "text": "The wheels can make a rolling sound.",
+          "category": "sound",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "skateboard_tier1_q1",
+          "text": "How many wheels does it have?",
+          "type": "open_ended",
+          "expected_answer": "Four",
+          "hint": "Count the small round parts."
+        },
+        {
+          "id": "skateboard_tier1_q2",
+          "text": "What does the top of the board look like?",
+          "type": "open_ended",
+          "expected_answer": "Long and flat",
+          "hint": "Is it bumpy or straight?"
+        },
+        {
+          "id": "skateboard_tier1_q3",
+          "text": "What do you do on a skateboard?",
+          "type": "open_ended",
+          "expected_answer": "Stand on it",
+          "hint": "You use your feet on the top part."
+        },
+        {
+          "id": "skateboard_tier1_q4",
+          "text": "Do skateboards roll slow or fast?",
+          "type": "open_ended",
+          "expected_answer": "Fast",
+          "hint": "The wheels make it go zoom!"
+        },
+        {
+          "id": "skateboard_tier1_q5",
+          "text": "What sound do the wheels make?",
+          "type": "open_ended",
+          "expected_answer": "A rolling sound",
+          "hint": "It sounds like 'whirr whirr'."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Do you know about the fun toy called a skateboard?",
+        "Let's learn all about the super cool skateboard.",
+        "A skateboard is a board with four wheels on it.",
+        "You can ride on a skateboard to go fast.",
+        "Have you seen someone roll by on a skateboard?"
+      ],
+      "facts": [
+        {
+          "id": "skateboard_tier2_f1",
+          "text": "A skateboard is something you can ride on for fun.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "skateboard_tier2_f2",
+          "text": "It has a flat board for your feet to stand on.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "skateboard_tier2_f3",
+          "text": "A skateboard has four small wheels that help it roll.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "skateboard_tier2_f4",
+          "text": "The wheels make a rumbling sound on the hard ground.",
+          "category": "sound",
+          "wonder_score": 3
+        },
+        {
+          "id": "skateboard_tier2_f5",
+          "text": "You push with one foot to make the skateboard go.",
+          "category": "ability",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "skateboard_tier2_q1",
+          "text": "What can you do with a skateboard for fun?",
+          "type": "open_ended",
+          "expected_answer": "Ride on it",
+          "hint": "It is an action you do with your whole body."
+        },
+        {
+          "id": "skateboard_tier2_q2",
+          "text": "What part of the skateboard do your feet stand on?",
+          "type": "open_ended",
+          "expected_answer": "The flat board",
+          "hint": "It is the big, main part of the skateboard."
+        },
+        {
+          "id": "skateboard_tier2_q3",
+          "text": "How many wheels does a skateboard have on it?",
+          "type": "open_ended",
+          "expected_answer": "Four",
+          "hint": "Count the fingers on your hand, but one less."
+        },
+        {
+          "id": "skateboard_tier2_q4",
+          "text": "What kind of sound do the wheels make on the ground?",
+          "type": "open_ended",
+          "expected_answer": "A rumbling sound",
+          "hint": "It sounds a bit like a low, rolling noise."
+        },
+        {
+          "id": "skateboard_tier2_q5",
+          "text": "How do you make a skateboard start to move forward?",
+          "type": "open_ended",
+          "expected_answer": "You push with one foot",
+          "hint": "You use part of your leg to get it going."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Have you ever seen someone zip by on a board with four wheels?",
+        "Let's learn about the super cool skateboard and how it works.",
+        "A skateboard is like a mini surfboard for riding on sidewalks and streets.",
+        "Did you know skateboards were made by surfers who wanted to ride waves on land?",
+        "Get ready to roll into some awesome and fun facts about skateboards!"
+      ],
+      "facts": [
+        {
+          "id": "skateboard_tier3_f1",
+          "text": "Surfers first made skateboards to practice when the ocean waves were flat.",
+          "category": "relationship",
+          "wonder_score": 4
+        },
+        {
+          "id": "skateboard_tier3_f2",
+          "text": "The rough top part, called grip tape, helps your feet stick to the board.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "skateboard_tier3_f3",
+          "text": "The metal parts under the board are called trucks and help you turn.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "skateboard_tier3_f4",
+          "text": "The bottom of a skateboard deck often has colorful art and cool designs.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "skateboard_tier3_f5",
+          "text": "Riders can do amazing tricks, like making the board jump into the air.",
+          "category": "ability",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "skateboard_tier3_q1",
+          "text": "Who first invented skateboards to practice when they could not surf?",
+          "type": "open_ended",
+          "expected_answer": "Surfers",
+          "hint": "These people love to ride waves in the ocean."
+        },
+        {
+          "id": "skateboard_tier3_q2",
+          "text": "Why is the top of a skateboard rough and sandy?",
+          "type": "open_ended",
+          "expected_answer": "To help your feet stick to the board.",
+          "hint": "It stops your shoes from slipping off while you are riding."
+        },
+        {
+          "id": "skateboard_tier3_q3",
+          "text": "What are the metal parts that help a skateboard steer called?",
+          "type": "open_ended",
+          "expected_answer": "Trucks",
+          "hint": "These parts are underneath the board and hold the wheels."
+        },
+        {
+          "id": "skateboard_tier3_q4",
+          "text": "What can you usually find on the bottom of a skateboard?",
+          "type": "open_ended",
+          "expected_answer": "Colorful art and cool designs",
+          "hint": "It's what makes each person's board look special and unique."
+        },
+        {
+          "id": "skateboard_tier3_q5",
+          "text": "What is an amazing trick a person can do on a skateboard?",
+          "type": "open_ended",
+          "expected_answer": "Make the board jump into the air.",
+          "hint": "This move makes it look like the rider and board are flying."
+        }
+      ]
+    }
+  },
+  {
+    "id": "vehicles_ambulance",
+    "name": "Ambulance",
+    "aliases": [
+      "siren truck",
+      "rescue vehicle",
+      "hospital van",
+      "emergency car"
+    ],
+    "domain": "vehicles",
+    "category": [
+      "vehicle",
+      "emergency vehicle",
+      "truck",
+      "transport"
+    ],
+    "visual_features": {
+      "colors": [
+        "white",
+        "red",
+        "blue",
+        "yellow"
+      ],
+      "shapes": [
+        "big box",
+        "circles",
+        "rectangles",
+        "squares"
+      ],
+      "size": "Much bigger than a car, like a large van",
+      "textures": [
+        "smooth",
+        "hard",
+        "bumpy",
+        "rubbery"
+      ],
+      "distinctive_parts": [
+        "flashing lights on top",
+        "siren on the roof",
+        "big back doors",
+        "red cross symbol",
+        "blue star symbol",
+        "stretcher inside"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look, an ambulance!",
+        "Here comes a big car.",
+        "It is a big white truck.",
+        "Do you see the ambulance?",
+        "This is a helper car."
+      ],
+      "facts": [
+        {
+          "id": "ambulance_tier1_f1",
+          "text": "An ambulance is white and red.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "ambulance_tier1_f2",
+          "text": "An ambulance has four big wheels.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "ambulance_tier1_f3",
+          "text": "It makes a wee-woo sound.",
+          "category": "sound",
+          "wonder_score": 5
+        },
+        {
+          "id": "ambulance_tier1_f4",
+          "text": "The ambulance goes very fast.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "ambulance_tier1_f5",
+          "text": "It has lights that flash on top.",
+          "category": "appearance",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "ambulance_tier1_q1",
+          "text": "What colors are on the car?",
+          "type": "",
+          "expected_answer": "white and red",
+          "hint": "Look for a bright color and a light color."
+        },
+        {
+          "id": "ambulance_tier1_q2",
+          "text": "How many wheels does it have?",
+          "type": "",
+          "expected_answer": "four",
+          "hint": "Let's count them. One, two..."
+        },
+        {
+          "id": "ambulance_tier1_q3",
+          "text": "What sound does the car make?",
+          "type": "",
+          "expected_answer": "wee-woo",
+          "hint": "It is a loud sound to say 'move'."
+        },
+        {
+          "id": "ambulance_tier1_q4",
+          "text": "Does the ambulance go slow?",
+          "type": "",
+          "expected_answer": "no",
+          "hint": "It has to get there in a big rush!"
+        },
+        {
+          "id": "ambulance_tier1_q5",
+          "text": "What does the ambulance have on top?",
+          "type": "",
+          "expected_answer": "lights",
+          "hint": "They blink on and off."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn about the big, fast ambulance.",
+        "Have you ever seen an ambulance drive by?",
+        "An ambulance is a very important car.",
+        "Wee-woo! Here comes an ambulance to help.",
+        "Do you know what an ambulance does all day?"
+      ],
+      "facts": [
+        {
+          "id": "ambulance_tier2_f1",
+          "text": "An ambulance takes sick people to the hospital.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "ambulance_tier2_f2",
+          "text": "It makes a loud siren sound, wee-woo wee-woo.",
+          "category": "sound",
+          "wonder_score": 5
+        },
+        {
+          "id": "ambulance_tier2_f3",
+          "text": "An ambulance has bright flashing lights on top.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "ambulance_tier2_f4",
+          "text": "An ambulance is a special truck that helps people.",
+          "category": "relationship",
+          "wonder_score": 3
+        },
+        {
+          "id": "ambulance_tier2_f5",
+          "text": "It is often white with red signs on it.",
+          "category": "appearance",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "ambulance_tier2_q1",
+          "text": "What does an ambulance do for people who are sick?",
+          "type": "open_ended",
+          "expected_answer": "It takes them to the hospital.",
+          "hint": "It takes them to a place with doctors."
+        },
+        {
+          "id": "ambulance_tier2_q2",
+          "text": "What kind of sound does an ambulance make?",
+          "type": "open_ended",
+          "expected_answer": "It makes a loud siren sound.",
+          "hint": "It sounds like 'wee-woo wee-woo' when it rushes by."
+        },
+        {
+          "id": "ambulance_tier2_q3",
+          "text": "What special things are on top of an ambulance?",
+          "type": "open_ended",
+          "expected_answer": "Bright flashing lights.",
+          "hint": "They help other cars see it coming."
+        },
+        {
+          "id": "ambulance_tier2_q4",
+          "text": "An ambulance is a special truck that does what?",
+          "type": "open_ended",
+          "expected_answer": "It helps people.",
+          "hint": "It comes when someone needs help very fast."
+        },
+        {
+          "id": "ambulance_tier2_q5",
+          "text": "What color are the signs on a white ambulance?",
+          "type": "open_ended",
+          "expected_answer": "Red.",
+          "hint": "It is the same color as a ripe strawberry."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "An ambulance is a special van that helps people who are sick or hurt.",
+        "Have you ever seen a fast vehicle with flashing lights and a loud siren?",
+        "Ambulances are like hospitals on wheels, rushing to help people in need.",
+        "These important vehicles carry helpers and special tools to save lives.",
+        "Let's learn about the life-saving vehicle called an ambulance."
+      ],
+      "facts": [
+        {
+          "id": "ambulance_tier3_f1",
+          "text": "Ambulances use a loud siren so other cars will move out of the way.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "ambulance_tier3_f2",
+          "text": "The word AMBULANCE is often written backwards on the front of the vehicle.",
+          "category": "appearance",
+          "wonder_score": 5
+        },
+        {
+          "id": "ambulance_tier3_f3",
+          "text": "A blue star with six points, the Star of Life, is on many ambulances.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "ambulance_tier3_f4",
+          "text": "Long ago, the very first ambulances were carts pulled by strong horses.",
+          "category": "fact",
+          "wonder_score": 4
+        },
+        {
+          "id": "ambulance_tier3_f5",
+          "text": "Inside an ambulance, there is a bed and special medical tools for patients.",
+          "category": "body",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "ambulance_tier3_q1",
+          "text": "Why do ambulances make a loud siren sound when they are driving fast?",
+          "type": "cause_and_effect",
+          "expected_answer": "They use a siren so other cars will move out of the way.",
+          "hint": "Think about how other drivers know to let the ambulance pass."
+        },
+        {
+          "id": "ambulance_tier3_q2",
+          "text": "How is the word AMBULANCE often written on the front so drivers can see it?",
+          "type": "feature_description",
+          "expected_answer": "The word AMBULANCE is often written backwards.",
+          "hint": "The word looks strange so drivers can read it in their car mirrors."
+        },
+        {
+          "id": "ambulance_tier3_q3",
+          "text": "What special blue symbol with six points can you find on many ambulances?",
+          "type": "feature_description",
+          "expected_answer": "The Star of Life is a blue star with six points on many ambulances.",
+          "hint": "It is a shape that looks like a star and represents emergency help."
+        },
+        {
+          "id": "ambulance_tier3_q4",
+          "text": "What pulled the very first ambulances a long time ago before cars existed?",
+          "type": "historical_fact",
+          "expected_answer": "The first ambulances were carts pulled by strong horses.",
+          "hint": "These animals were often used to pull carts and wagons."
+        },
+        {
+          "id": "ambulance_tier3_q5",
+          "text": "What can you find inside an ambulance to help take care of a patient?",
+          "type": "feature_description",
+          "expected_answer": "There is a bed and special medical tools inside.",
+          "hint": "It has things to make a patient comfortable and to help them get better."
+        }
+      ]
+    }
+  },
+  {
+    "id": "vehicles_police_car",
+    "name": "Police Car",
+    "aliases": [
+      "patrol car",
+      "squad car",
+      "cruiser",
+      "cop car"
+    ],
+    "domain": "vehicles",
+    "category": [
+      "vehicle",
+      "car",
+      "emergency vehicle"
+    ],
+    "visual_features": {
+      "colors": [
+        "blue",
+        "white",
+        "black",
+        "red"
+      ],
+      "shapes": [
+        "box shape",
+        "round wheels",
+        "square windows"
+      ],
+      "size": "as big as a family car",
+      "textures": [
+        "smooth",
+        "hard",
+        "bumpy"
+      ],
+      "distinctive_parts": [
+        "flashing lights on top",
+        "siren speaker",
+        "words on the side",
+        "badge picture"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look at the police car.",
+        "Here comes a police car.",
+        "Do you see this big car?",
+        "Wow, a fast police car!",
+        "I see a car with lights."
+      ],
+      "facts": [
+        {
+          "id": "police_car_tier1_f1",
+          "text": "The car is blue and white.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "police_car_tier1_f2",
+          "text": "It makes a loud sound.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "police_car_tier1_f3",
+          "text": "It has red and blue lights.",
+          "category": "appearance",
+          "wonder_score": 5
+        },
+        {
+          "id": "police_car_tier1_f4",
+          "text": "A police car has four wheels.",
+          "category": "body",
+          "wonder_score": 1
+        },
+        {
+          "id": "police_car_tier1_f5",
+          "text": "The car helps the police.",
+          "category": "function",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "police_car_tier1_q1",
+          "text": "What colors are on the car?",
+          "type": "",
+          "expected_answer": "Blue and white",
+          "hint": "Look at the big spots of color on the car."
+        },
+        {
+          "id": "police_car_tier1_q2",
+          "text": "What does the police car make?",
+          "type": "",
+          "expected_answer": "A loud sound",
+          "hint": "Listen! It's not a quiet sound."
+        },
+        {
+          "id": "police_car_tier1_q3",
+          "text": "What flashes on the top?",
+          "type": "",
+          "expected_answer": "Red and blue lights",
+          "hint": "They blink on and off to get your attention."
+        },
+        {
+          "id": "police_car_tier1_q4",
+          "text": "How many wheels does it have?",
+          "type": "",
+          "expected_answer": "Four",
+          "hint": "Let's count them: one, two..."
+        },
+        {
+          "id": "police_car_tier1_q5",
+          "text": "Who does the police car help?",
+          "type": "",
+          "expected_answer": "The police",
+          "hint": "They drive the car to go help people."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn about the fast police car.",
+        "Have you ever seen a police car zoom by?",
+        "Here comes a car that helps people in town.",
+        "This special car has bright flashing lights.",
+        "Do you know what a police car can do?"
+      ],
+      "facts": [
+        {
+          "id": "police_car_tier2_f1",
+          "text": "A police car has red and blue flashing lights.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "police_car_tier2_f2",
+          "text": "The police car can make a very loud siren sound.",
+          "category": "sound",
+          "wonder_score": 5
+        },
+        {
+          "id": "police_car_tier2_f3",
+          "text": "Police officers drive the car to help people fast.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "police_car_tier2_f4",
+          "text": "The word 'POLICE' is written on the car's side.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "police_car_tier2_f5",
+          "text": "A police car is a special type of vehicle.",
+          "category": "relationship",
+          "wonder_score": 1
+        }
+      ],
+      "questions": [
+        {
+          "id": "police_car_tier2_q1",
+          "text": "What colors are the flashing lights on a police car?",
+          "type": "",
+          "expected_answer": "Red and blue",
+          "hint": "They are bright colors you can see from far away."
+        },
+        {
+          "id": "police_car_tier2_q2",
+          "text": "What loud sound can a police car make?",
+          "type": "",
+          "expected_answer": "A siren sound",
+          "hint": "It makes a 'wee-woo' noise to clear the road."
+        },
+        {
+          "id": "police_car_tier2_q3",
+          "text": "Who drives the police car to help people?",
+          "type": "",
+          "expected_answer": "Police officers",
+          "hint": "These people wear a special uniform and badge."
+        },
+        {
+          "id": "police_car_tier2_q4",
+          "text": "What special word is written on the side of the car?",
+          "type": "",
+          "expected_answer": "POLICE",
+          "hint": "It's the name for the job of the people who drive it."
+        },
+        {
+          "id": "police_car_tier2_q5",
+          "text": "Is a police car a normal car or a special vehicle?",
+          "type": "",
+          "expected_answer": "A special type of vehicle",
+          "hint": "It has special tools that other cars do not have."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Let's learn about the special cars that police officers drive to help people.",
+        "Have you ever seen a car with flashing lights and a loud siren?",
+        "Police cars are important tools that help keep our neighborhoods safe.",
+        "These cars are much more than just for driving; they are a mobile office.",
+        "Find out some cool things about the fast and helpful police car."
+      ],
+      "facts": [
+        {
+          "id": "police_car_tier3_f1",
+          "text": "Police cars use loud sirens so other cars will quickly move out of the way.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "police_car_tier3_f2",
+          "text": "The flashing red and blue lights help everyone see the police car is coming.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "police_car_tier3_f3",
+          "text": "A special radio inside lets officers talk to other police stations and cars.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "police_car_tier3_f4",
+          "text": "Many police cars have a strong screen separating the front and back seats.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "police_car_tier3_f5",
+          "text": "The stripes and words on the side show that it is an official police car.",
+          "category": "appearance",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "police_car_tier3_q1",
+          "text": "Why does a police car use a loud siren when it is driving fast?",
+          "type": "open_ended",
+          "expected_answer": "So other cars will quickly move out of the way.",
+          "hint": "Think about what a loud noise makes other drivers do on the road."
+        },
+        {
+          "id": "police_car_tier3_q2",
+          "text": "What is the reason for the flashing red and blue lights on a police car?",
+          "type": "open_ended",
+          "expected_answer": "They help everyone see the police car is coming.",
+          "hint": "The colors are very bright and easy to spot from far away."
+        },
+        {
+          "id": "police_car_tier3_q3",
+          "text": "How do police officers in their cars talk to other officers who are far away?",
+          "type": "open_ended",
+          "expected_answer": "They use a special radio inside the car.",
+          "hint": "It is a piece of equipment used for long-distance talking."
+        },
+        {
+          "id": "police_car_tier3_q4",
+          "text": "What special feature is sometimes found between a police car's front and back seats?",
+          "type": "open_ended",
+          "expected_answer": "A strong screen.",
+          "hint": "It is like a wall that can be see-through in some parts."
+        },
+        {
+          "id": "police_car_tier3_q5",
+          "text": "How can you tell if a car is a real, official police car?",
+          "type": "open_ended",
+          "expected_answer": "By the stripes and words on its side.",
+          "hint": "Look at the special designs painted on the outside of the car."
+        }
+      ]
+    }
+  },
+  {
+    "id": "vehicles_fire_engine",
+    "name": "Fire Engine",
+    "aliases": [
+      "hook and ladder",
+      "emergency vehicle",
+      "big red truck",
+      "fire truck"
+    ],
+    "domain": "vehicles",
+    "category": [
+      "vehicle",
+      "truck",
+      "emergency vehicle"
+    ],
+    "visual_features": {
+      "colors": [
+        "red",
+        "white",
+        "silver",
+        "yellow"
+      ],
+      "shapes": [
+        "big box",
+        "long rectangle",
+        "round wheels"
+      ],
+      "size": "Very long and tall, much bigger than a car",
+      "textures": [
+        "smooth",
+        "hard",
+        "bumpy"
+      ],
+      "distinctive_parts": [
+        "long ladder",
+        "flashing lights",
+        "siren on top",
+        "big water hose",
+        "lots of doors"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look at the big fire truck.",
+        "Here comes a fire en-gine.",
+        "Do you see the fire truck?",
+        "Let's learn a-bout fire trucks.",
+        "A fire truck is a big red truck."
+      ],
+      "facts": [
+        {
+          "id": "fire_engine_tier1_f1",
+          "text": "The fire truck is red.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "fire_engine_tier1_f2",
+          "text": "It has a very long ladder.",
+          "category": "body",
+          "wonder_score": 5
+        },
+        {
+          "id": "fire_engine_tier1_f3",
+          "text": "The truck makes a loud sound.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "fire_engine_tier1_f4",
+          "text": "It has big wheels that spin.",
+          "category": "body",
+          "wonder_score": 3
+        },
+        {
+          "id": "fire_engine_tier1_f5",
+          "text": "The truck sprays lots of water.",
+          "category": "function",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "fire_engine_tier1_q1",
+          "text": "What color is the fire truck?",
+          "type": "word",
+          "expected_answer": "Red",
+          "hint": "It is the same as a ripe ap-ple."
+        },
+        {
+          "id": "fire_engine_tier1_q2",
+          "text": "What long thing does it have?",
+          "type": "word",
+          "expected_answer": "A ladder",
+          "hint": "It helps fire-men go up high."
+        },
+        {
+          "id": "fire_engine_tier1_q3",
+          "text": "What does the fire truck make?",
+          "type": "phrase",
+          "expected_answer": "A loud sound",
+          "hint": "You can hear it from far a-way."
+        },
+        {
+          "id": "fire_engine_tier1_q4",
+          "text": "What round parts help it move?",
+          "type": "word",
+          "expected_answer": "Wheels",
+          "hint": "They go round and round and round."
+        },
+        {
+          "id": "fire_engine_tier1_q5",
+          "text": "What does the fire truck spray?",
+          "type": "word",
+          "expected_answer": "Water",
+          "hint": "It helps to stop the fire."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Let's learn all about a big red fire engine.",
+        "Have you seen a fire engine race down the street?",
+        "A fire engine is a very special kind of truck.",
+        "Do you know what a fire engine does all day?",
+        "Nee-naw, nee-naw! Here comes the fast fire engine."
+      ],
+      "facts": [
+        {
+          "id": "fire_engine_tier2_f1",
+          "text": "A fire engine helps to put out very big fires.",
+          "category": "function",
+          "wonder_score": 5
+        },
+        {
+          "id": "fire_engine_tier2_f2",
+          "text": "It carries a very long ladder on its top.",
+          "category": "body",
+          "wonder_score": 4
+        },
+        {
+          "id": "fire_engine_tier2_f3",
+          "text": "A fire engine makes a very loud siren sound.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "fire_engine_tier2_f4",
+          "text": "Most fire engines are a bright and shiny red color.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "fire_engine_tier2_f5",
+          "text": "It can spray lots of water from a big hose.",
+          "category": "ability",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "fire_engine_tier2_q1",
+          "text": "What big job does a fire engine help us with?",
+          "type": "open_ended",
+          "expected_answer": "It helps to put out very big fires.",
+          "hint": "It has to do with something hot and bright."
+        },
+        {
+          "id": "fire_engine_tier2_q2",
+          "text": "What long thing does a fire engine carry on top?",
+          "type": "open_ended",
+          "expected_answer": "A very long ladder.",
+          "hint": "You can use it to climb up high to a window."
+        },
+        {
+          "id": "fire_engine_tier2_q3",
+          "text": "What kind of sound does a fire engine make?",
+          "type": "open_ended",
+          "expected_answer": "A very loud siren sound.",
+          "hint": "It's a sound that tells cars to move out of the way."
+        },
+        {
+          "id": "fire_engine_tier2_q4",
+          "text": "What is the most common color of a fire engine?",
+          "type": "open_ended",
+          "expected_answer": "Bright and shiny red.",
+          "hint": "It is the same color as a juicy red apple."
+        },
+        {
+          "id": "fire_engine_tier2_q5",
+          "text": "What does a fire engine spray from its big hose?",
+          "type": "open_ended",
+          "expected_answer": "Lots of water.",
+          "hint": "It is wet and helps to stop hot flames."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Have you ever seen a big, red truck with a loud siren?",
+        "A fire engine is a special truck that helps firefighters do their job.",
+        "When there is an emergency, a fire engine races to the rescue.",
+        "This amazing vehicle carries many important tools to fight fires.",
+        "Let's learn about the big, red truck that helps keep us safe."
+      ],
+      "facts": [
+        {
+          "id": "fire_engine_tier3_f1",
+          "text": "Fire engines are bright red so that other cars can see them coming.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "fire_engine_tier3_f2",
+          "text": "A fire engine's loud siren tells other cars to move out of the way.",
+          "category": "sound",
+          "wonder_score": 4
+        },
+        {
+          "id": "fire_engine_tier3_f3",
+          "text": "Fire engines carry very long hoses to spray water from far away.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "fire_engine_tier3_f4",
+          "text": "Some fire engines have a huge ladder to rescue people from tall buildings.",
+          "category": "ability",
+          "wonder_score": 5
+        },
+        {
+          "id": "fire_engine_tier3_f5",
+          "text": "Long ago, horses pulled special wagons with water pumps to fight fires.",
+          "category": "fact",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "fire_engine_tier3_q1",
+          "text": "Why are fire engines usually painted a bright red color?",
+          "type": "direct",
+          "expected_answer": "They are bright red so that other cars can see them easily.",
+          "hint": "Think about how you notice a very bright color on the street."
+        },
+        {
+          "id": "fire_engine_tier3_q2",
+          "text": "What does a fire engine's loud siren tell other cars to do?",
+          "type": "direct",
+          "expected_answer": "It tells other cars to move out of the way.",
+          "hint": "The sound is a warning to clear the road for an emergency."
+        },
+        {
+          "id": "fire_engine_tier3_q3",
+          "text": "What tool does a fire engine use to spray water from a distance?",
+          "type": "direct",
+          "expected_answer": "They use very long hoses.",
+          "hint": "It is like a really, really long tube for water."
+        },
+        {
+          "id": "fire_engine_tier3_q4",
+          "text": "How do some fire engines help people who are high up in tall buildings?",
+          "type": "direct",
+          "expected_answer": "They use a huge ladder to rescue them.",
+          "hint": "It is a tool that helps firefighters climb up very high."
+        },
+        {
+          "id": "fire_engine_tier3_q5",
+          "text": "Before there were trucks, what animals pulled the wagons used for fighting fires?",
+          "type": "direct",
+          "expected_answer": "Horses pulled the wagons.",
+          "hint": "This strong animal was often used to pull carts and wagons."
+        }
+      ]
+    }
+  },
+  {
+    "id": "vehicles_taxi",
+    "name": "Taxi",
+    "aliases": [
+      "yellow car",
+      "taxicab",
+      "cab",
+      "ride"
+    ],
+    "domain": "vehicles",
+    "category": [
+      "vehicle",
+      "transport",
+      "car"
+    ],
+    "visual_features": {
+      "colors": [
+        "yellow",
+        "black",
+        "white",
+        "orange"
+      ],
+      "shapes": [
+        "long box shape",
+        "round wheels",
+        "square windows",
+        "rectangular doors"
+      ],
+      "size": "Bigger than a person, smaller than a bus",
+      "textures": [
+        "smooth",
+        "hard",
+        "shiny",
+        "bumpy"
+      ],
+      "distinctive_parts": [
+        "light on the roof",
+        "meter inside",
+        "checkered stripe",
+        "numbers on the side"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look! A taxi!",
+        "Do you see the taxi?",
+        "Let's learn about a taxi.",
+        "A taxi is a car.",
+        "Here comes a taxi car."
+      ],
+      "facts": [
+        {
+          "id": "taxi_tier1_f1",
+          "text": "A taxi is a yellow car.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "taxi_tier1_f2",
+          "text": "A taxi has four wheels.",
+          "category": "body",
+          "wonder_score": 1
+        },
+        {
+          "id": "taxi_tier1_f3",
+          "text": "A taxi takes people to a place.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "taxi_tier1_f4",
+          "text": "A taxi can honk its horn.",
+          "category": "sound",
+          "wonder_score": 3
+        },
+        {
+          "id": "taxi_tier1_f5",
+          "text": "A taxi has a sign on top.",
+          "category": "appearance",
+          "wonder_score": 5
+        }
+      ],
+      "questions": [
+        {
+          "id": "taxi_tier1_q1",
+          "text": "What color is a taxi?",
+          "type": "direct",
+          "expected_answer": "Yellow",
+          "hint": "It is the same color as the sun."
+        },
+        {
+          "id": "taxi_tier1_q2",
+          "text": "How many wheels does a taxi have?",
+          "type": "direct",
+          "expected_answer": "Four",
+          "hint": "Count them: one, two, three, ___."
+        },
+        {
+          "id": "taxi_tier1_q3",
+          "text": "Who does a taxi take to a place?",
+          "type": "direct",
+          "expected_answer": "People",
+          "hint": "It takes you and me to the store."
+        },
+        {
+          "id": "taxi_tier1_q4",
+          "text": "What sound does a taxi horn make?",
+          "type": "direct",
+          "expected_answer": "Honk",
+          "hint": "The car horn goes beep or ___."
+        },
+        {
+          "id": "taxi_tier1_q5",
+          "text": "What does a taxi have on top?",
+          "type": "direct",
+          "expected_answer": "A sign",
+          "hint": "It is a light on the roof."
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "Have you ever seen a special car called a taxi?",
+        "Let's learn all about the car we call a taxi.",
+        "A taxi is a special car that can give you a ride.",
+        "Many taxis are bright yellow cars that drive on roads.",
+        "You can find lots of taxis driving in big cities."
+      ],
+      "facts": [
+        {
+          "id": "taxi_tier2_f1",
+          "text": "A taxi driver takes you to the place you want to go.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "taxi_tier2_f2",
+          "text": "A taxi is a car with a special light on its roof.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "taxi_tier2_f3",
+          "text": "You pay the driver money for your ride in the taxi.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "taxi_tier2_f4",
+          "text": "You can call a taxi by waving your hand up high.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "taxi_tier2_f5",
+          "text": "A bus is bigger than a taxi and holds more people.",
+          "category": "relationship",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "taxi_tier2_q1",
+          "text": "What does a taxi driver do for you?",
+          "type": "",
+          "expected_answer": "They take you to the place you want to go.",
+          "hint": "Think about where you go when you are in a car."
+        },
+        {
+          "id": "taxi_tier2_q2",
+          "text": "What special thing might a taxi have on its roof?",
+          "type": "",
+          "expected_answer": "A special light.",
+          "hint": "It helps you see the taxi from far away."
+        },
+        {
+          "id": "taxi_tier2_q3",
+          "text": "What do you give the driver for your ride in a taxi?",
+          "type": "",
+          "expected_answer": "You give the driver money.",
+          "hint": "It is something you use to buy toys or snacks."
+        },
+        {
+          "id": "taxi_tier2_q4",
+          "text": "How can you show a taxi driver you want a ride?",
+          "type": "",
+          "expected_answer": "By waving your hand up high.",
+          "hint": "It is like saying 'hello' from far away with your arm."
+        },
+        {
+          "id": "taxi_tier2_q5",
+          "text": "What is a big vehicle that holds more people than a taxi?",
+          "type": "",
+          "expected_answer": "A bus.",
+          "hint": "It is long and has many seats and windows."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "Have you ever seen a bright yellow car driving around a busy city?",
+        "Let's learn about a special car that can take you almost anywhere you want.",
+        "A taxi is a car service you can hire for a short trip to a new place.",
+        "Imagine you need a ride and don't have a car, you could use a taxi!",
+        "These helpful cars have drivers who know all the streets and roads in town."
+      ],
+      "facts": [
+        {
+          "id": "taxi_tier3_f1",
+          "text": "Many taxis are painted bright yellow so they are easy to spot on streets.",
+          "category": "appearance",
+          "wonder_score": 4
+        },
+        {
+          "id": "taxi_tier3_f2",
+          "text": "A special machine called a taximeter shows how much your ride is going to cost.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "taxi_tier3_f3",
+          "text": "The light on top of a taxi shows if the car is free to pick someone up.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "taxi_tier3_f4",
+          "text": "In London, the famous taxis are special tall black cars called 'black cabs'.",
+          "category": "fact",
+          "wonder_score": 5
+        },
+        {
+          "id": "taxi_tier3_f5",
+          "text": "You can get a taxi by waving your hand or calling for one on the phone.",
+          "category": "behavior",
+          "wonder_score": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "taxi_tier3_q1",
+          "text": "Why are so many taxis painted a bright yellow color?",
+          "type": "cause_and_effect",
+          "expected_answer": "They are painted yellow so they are easy to spot on the streets.",
+          "hint": "Think about what color is easiest to see in a crowd of cars."
+        },
+        {
+          "id": "taxi_tier3_q2",
+          "text": "What does the machine called a taximeter do in a taxi?",
+          "type": "concept_definition",
+          "expected_answer": "A taximeter shows how much your ride is going to cost.",
+          "hint": "This machine helps you know how much money to pay the driver."
+        },
+        {
+          "id": "taxi_tier3_q3",
+          "text": "What does the light on top of a taxi tell you?",
+          "type": "concept_definition",
+          "expected_answer": "The light shows if the car is free to pick someone up.",
+          "hint": "If the light is on, the taxi is looking for a new passenger."
+        },
+        {
+          "id": "taxi_tier3_q4",
+          "text": "What do the famous taxis in the city of London look like?",
+          "type": "description",
+          "expected_answer": "They are special tall black cars called 'black cabs'.",
+          "hint": "These taxis are not yellow, but a different dark color."
+        },
+        {
+          "id": "taxi_tier3_q5",
+          "text": "What is one way to get a taxi to stop for you?",
+          "type": "procedure",
+          "expected_answer": "You can get a taxi by waving your hand.",
+          "hint": "You can use your arm to get the driver's attention on the street."
+        }
+      ]
+    }
+  },
+  {
+    "id": "vehicles_ferry",
+    "name": "Ferry",
+    "aliases": [
+      "ferry boat",
+      "big boat",
+      "water bus",
+      "car boat"
+    ],
+    "domain": "vehicles",
+    "category": [
+      "vehicle",
+      "boat",
+      "transport",
+      "public transport"
+    ],
+    "visual_features": {
+      "colors": [
+        "white",
+        "blue",
+        "red",
+        "green",
+        "black"
+      ],
+      "shapes": [
+        "long body",
+        "flat top",
+        "pointy front",
+        "big box"
+      ],
+      "size": "Much bigger than a bus and can hold many cars",
+      "textures": [
+        "hard",
+        "smooth",
+        "bumpy floor",
+        "cold"
+      ],
+      "distinctive_parts": [
+        "big open deck",
+        "ramp for cars",
+        "railings",
+        "rows of windows",
+        "smokestack"
+      ]
+    },
+    "tier1": {
+      "intro_templates": [
+        "Look, a ferry!",
+        "Do you see the big ferry?",
+        "Here comes a ferry boat.",
+        "Let's learn about the ferry.",
+        "A ferry is a big boat."
+      ],
+      "facts": [
+        {
+          "id": "ferry_tier1_f1",
+          "text": "A ferry is a big, long boat.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "ferry_tier1_f2",
+          "text": "A ferry floats on the water.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "ferry_tier1_f3",
+          "text": "It can carry people and cars.",
+          "category": "function",
+          "wonder_score": 5
+        },
+        {
+          "id": "ferry_tier1_f4",
+          "text": "It has lots of big windows.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "ferry_tier1_f5",
+          "text": "It makes a loud horn sound.",
+          "category": "sound",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "ferry_tier1_q1",
+          "text": "What kind of boat is a ferry?",
+          "type": "free_text",
+          "expected_answer": "A big, long boat",
+          "hint": "It is not a small boat."
+        },
+        {
+          "id": "ferry_tier1_q2",
+          "text": "Where does a ferry float?",
+          "type": "free_text",
+          "expected_answer": "On the water",
+          "hint": "It does not float in the sky."
+        },
+        {
+          "id": "ferry_tier1_q3",
+          "text": "What can a ferry carry?",
+          "type": "free_text",
+          "expected_answer": "People and cars",
+          "hint": "It can carry you and your toy car."
+        },
+        {
+          "id": "ferry_tier1_q4",
+          "text": "What does a ferry have lots of?",
+          "type": "free_text",
+          "expected_answer": "Lots of big windows",
+          "hint": "You can look out of them."
+        },
+        {
+          "id": "ferry_tier1_q5",
+          "text": "What sound does a ferry make?",
+          "type": "free_text",
+          "expected_answer": "A loud horn sound",
+          "hint": "It is like a big toot!"
+        }
+      ]
+    },
+    "tier2": {
+      "intro_templates": [
+        "A ferry is a big boat that moves people and cars.",
+        "Let's learn about a special boat called a ferry.",
+        "Some boats carry cars across the water. They are ferries.",
+        "A ferry helps us cross a river, a lake, or a sea.",
+        "Have you ever seen a boat that looks like a flat bridge?"
+      ],
+      "facts": [
+        {
+          "id": "ferry_tier2_f1",
+          "text": "A ferry carries people and cars across the water.",
+          "category": "function",
+          "wonder_score": 3
+        },
+        {
+          "id": "ferry_tier2_f2",
+          "text": "A ferry is a big boat that is often flat on top.",
+          "category": "appearance",
+          "wonder_score": 2
+        },
+        {
+          "id": "ferry_tier2_f3",
+          "text": "Ferries have big doors that open and close for cars.",
+          "category": "behavior",
+          "wonder_score": 4
+        },
+        {
+          "id": "ferry_tier2_f4",
+          "text": "It is like a floating bridge that moves on the water.",
+          "category": "relationship",
+          "wonder_score": 5
+        },
+        {
+          "id": "ferry_tier2_f5",
+          "text": "Ferries travel on the same path back and forth each day.",
+          "category": "behavior",
+          "wonder_score": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "ferry_tier2_q1",
+          "text": "What does a ferry carry across the water?",
+          "type": "open",
+          "expected_answer": "People and cars",
+          "hint": "It carries riders and also their four-wheeled rides."
+        },
+        {
+          "id": "ferry_tier2_q2",
+          "text": "What shape is the top of a ferry often like?",
+          "type": "open",
+          "expected_answer": "Flat",
+          "hint": "It's not pointy, so cars have a place to park."
+        },
+        {
+          "id": "ferry_tier2_q3",
+          "text": "What part of a ferry opens and closes for cars?",
+          "type": "open",
+          "expected_answer": "Big doors",
+          "hint": "Cars drive through these to get on and off the boat."
+        },
+        {
+          "id": "ferry_tier2_q4",
+          "text": "What is a ferry like that floats on the water?",
+          "type": "open",
+          "expected_answer": "A floating bridge",
+          "hint": "It helps you cross water, just like a thing for roads."
+        },
+        {
+          "id": "ferry_tier2_q5",
+          "text": "How does a ferry travel each day?",
+          "type": "open",
+          "expected_answer": "On the same path back and forth",
+          "hint": "It goes one way, and then it comes back the same way."
+        }
+      ]
+    },
+    "tier3": {
+      "intro_templates": [
+        "A ferry is a special boat that carries people and cars across the water.",
+        "You can drive your car right onto a big ferry for a short water trip.",
+        "Ferries are like floating buses that travel back and forth on a set water path.",
+        "These boats help us cross wide rivers or travel from the land to an island.",
+        "Some big ferries have restaurants and shops inside them for the passengers."
+      ],
+      "facts": [
+        {
+          "id": "ferry_tier3_f1",
+          "text": "Ferries can carry many cars, trucks, and people at the same time.",
+          "category": "function",
+          "wonder_score": 4
+        },
+        {
+          "id": "ferry_tier3_f2",
+          "text": "Some ferries have open decks where you can feel the wind and see the water.",
+          "category": "appearance",
+          "wonder_score": 3
+        },
+        {
+          "id": "ferry_tier3_f3",
+          "text": "Some ferries look the same at both ends so they don't need to turn around.",
+          "category": "ability",
+          "wonder_score": 5
+        },
+        {
+          "id": "ferry_tier3_f4",
+          "text": "Ferries travel along the same path over and over again, like a water bus.",
+          "category": "behavior",
+          "wonder_score": 3
+        },
+        {
+          "id": "ferry_tier3_f5",
+          "text": "The first ferries were small boats powered by people rowing with long oars.",
+          "category": "fact",
+          "wonder_score": 4
+        }
+      ],
+      "questions": [
+        {
+          "id": "ferry_tier3_q1",
+          "text": "What can a ferry carry that has wheels and an engine?",
+          "type": "fill_in_the_blank",
+          "expected_answer": "Cars and trucks",
+          "hint": "You see these vehicles driving on roads and highways."
+        },
+        {
+          "id": "ferry_tier3_q2",
+          "text": "On a ferry's open deck, you can feel the wind and see the what?",
+          "type": "fill_in_the_blank",
+          "expected_answer": "water",
+          "hint": "It's the big blue thing the ferry is floating on."
+        },
+        {
+          "id": "ferry_tier3_q3",
+          "text": "Why do some ferries look identical at the front and the back?",
+          "type": "multiple_choice",
+          "expected_answer": "So they don't need to turn around",
+          "hint": "This special design helps the boat move more quickly on its route."
+        },
+        {
+          "id": "ferry_tier3_q4",
+          "text": "A ferry is like a water bus because it travels along the same _______ again and again.",
+          "type": "fill_in_the_blank",
+          "expected_answer": "path",
+          "hint": "It is another word for a route or a way."
+        },
+        {
+          "id": "ferry_tier3_q5",
+          "text": "Long ago, before engines, what did people use to move the first ferries?",
+          "type": "multiple_choice",
+          "expected_answer": "Oars",
+          "hint": "They are long wooden sticks used to push against the water."
+        }
+      ]
+    }
+  }
+]
